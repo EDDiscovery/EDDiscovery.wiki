@@ -1,6 +1,6 @@
 The commodities count panel shows the current state and number of known commodities recorded by the Journal, at the [[history cursor|Using the History Grid]] position.
 
-![Commodities](http://i.imgur.com/pD4BTlc.png)
+![Commodities](https://i.imgur.com/5yDi6SY.png)
 
 At each game start, and as each Commodity is bought, sold or ejected, Elite Dangerous places a entry in the journal indicating this.
 
@@ -12,7 +12,9 @@ As you scroll the cursor through the entries, the table updates to show you the 
 
 EDDiscovery monitors all usage of commodities.
 
-From 2.3, ED gives us the total of the commodities at game start, so the previous method of manually entering totals is removed in 6.2 onwards.
+The commodity panel shows the name and type of the commodity. It gives the number of items you have.  It also gives you the average price seen of the item.
+
+The final column shows the recipes that use that commodity. You can either hover over this for a pop out to expand the recipe list, or single click on the recipe entry cell to expand the row. Double click on the row to open a pop up window with the recipe list. Finally, if you prefer all recipes to be expanded by default, un-click Truncate Text.
 
 # Auto Removing Commodities with zero count
 
