@@ -17,7 +17,7 @@ You can manually delete a commander. Note if the journal is scanned with the com
 
 Clicking on Edit or Add will take you to the settings screen
 
-![](https://i.imgur.com/gkwZp6N.png)
+![](https://i.imgur.com/ejKb07u.png)
 
 Here you can configure:
 
