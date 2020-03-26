@@ -1,6 +1,6 @@
 The materials count panel shows the current state and number of known materials recorded by the Journal, at the history cursor position.
 
-![Materials](http://i.imgur.com/AJF2CFm.png)
+![Materials](https://i.imgur.com/frkZTyf.png)
 
 At game start, and as each Material is collected, used or discarded, Elite Dangerous places a entry in the journal indicating this.
 
