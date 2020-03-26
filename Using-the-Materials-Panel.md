@@ -10,7 +10,9 @@ EDDiscovery counts these instances and provides you with totals at the point the
 
 EDDiscovery monitors all usage and collection of materials.
 
-From 2.3, ED gives us the total of the materials at game start, so the previous method of manually entering totals is removed in 6.2 onwards.
+The material panel shows the name, its ED abbreviation, the category and type of the material.  It gives the number of items you have.  
+
+The final column shows the recipes that use that material. You can either hover over this for a pop out to expand the recipe list, or single click on the receipe entry cell to expand the row.  Double click on the row to open a pop up window with the recipe list.  Finally, if you prefer all recipes to be expanded by default, unclick Truncate Text.
 
 # Auto Removing Materials with zero count
 
