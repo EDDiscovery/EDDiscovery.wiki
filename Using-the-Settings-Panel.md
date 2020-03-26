@@ -27,7 +27,7 @@ Here you can configure:
 
 * EDDN Integration: Select if you want to send information to the EDDN network (which you probably do if you like using EDDB etc since they rely on our data feeds)
 
-* EGO Integration: If you want to automatically send discoveries to EGO, you need to enter your EGO login and API key [[EGO Integration|EGO integration with EDDiscovery]], and choose the sync directions you want to use.
+* IGAU Integration: If you want to automatically send codex information to IGAU, you need to tick the box to allow this data to be sent.
 
 * Inara Integration: To integrate EDD with [[Inara|Inara integration with EDDiscovery]], fill out this section. 
 
