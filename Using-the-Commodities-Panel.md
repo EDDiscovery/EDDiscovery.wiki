@@ -14,7 +14,7 @@ EDDiscovery monitors all usage of commodities.
 
 The commodity panel shows the name and type of the commodity. It gives the number of items you have.  It also gives you the average price seen of the item.
 
-The final column shows the recipes that use that commodity. You can either hover over this for a pop out to expand the recipe list, or single click on the recipe entry cell to expand the row. Double click on the row to open a pop up window with the recipe list. Finally, if you prefer all recipes to be expanded by default, un-click Truncate Text.
+The final column shows the recipes that use that commodity. You can either hover over this for a pop out to expand the recipe list, or double click on the recipe entry cell to expand the row.  Right click on the row and select show recipe in pop up to open a pop up window with the recipe list.  Finally, if you prefer all recipes to be expanded by default, un-click Truncate Text.
 
 # Auto Removing Commodities with zero count
 
