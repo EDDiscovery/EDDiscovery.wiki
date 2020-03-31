@@ -40,9 +40,21 @@ git submodule init
 git submodule update
 ```
 
-The submodules are now at the tip, master commit, but in the detacted head state.  If you wish to change them, you'll need to first switch into the submodules folder (actionlanguage, extendedcontrols, baseutilities) and do git checkout master.
+The submodules are now at the tip, master commit, but in the detached head state.  If you wish to change them, you'll need to first switch into the submodules folder (actionlanguage, extendedcontrols, baseutilities) and do git checkout master.
 
 An alternative is use the git desktop app and it will do the above work for you.
+
+# Building EDD
+
+To build EDD, install visual studio community editions (2017,2019 at this point in March 2020) with c# as one of the options. Open the .sln file you will find in the eddiscovery folder.  
+
+EDDiscovery should be the startup project. Right click on it if its not and select "Set as startup project"
+
+Go to Nuget package manager, in Tools | Nuget packet manager | Manage Nuget Packages for Solution.
+
+Hit the restore button on the very top line. This should get you the packages that you need to build EDD.
+
+Hit F7 to build the solution.  You may have to exit VS and reenter to get it to build properly first time.
 
 # Create a feature branch
 
