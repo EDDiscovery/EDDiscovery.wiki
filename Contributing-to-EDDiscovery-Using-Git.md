@@ -20,19 +20,13 @@ https://github.com/YOUR_GITHUB_NAME_HERE/EDDiscovery
 
 * In windows, execute:
 
-md \code
-
-cd \code
-
-git clone https://github.com/YOUR_GITHUB_NAME_HERE/EDDiscovery.git
-
-cd EDDiscovery
-
-git remote add upstream https://github.com/EDDiscovery/EDDiscovery.git
-
-git submodule init
-
-git submodule update
+`md \code`
+`cd \code`
+`git clone https://github.com/YOUR_GITHUB_NAME_HERE/EDDiscovery.git`
+`cd EDDiscovery`
+`git remote add upstream https://github.com/EDDiscovery/EDDiscovery.git`
+`git submodule init`
+`git submodule update`
 
 Check the remote points by git remove -v . You should have an upstream (to eddiscovery) and origin (to you).
 
