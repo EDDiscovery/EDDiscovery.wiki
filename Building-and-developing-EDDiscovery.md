@@ -52,9 +52,11 @@ EDDiscovery should be the startup project. Right click on it if its not and sele
 
 Go to Nuget package manager, in Tools | Nuget packet manager | Manage Nuget Packages for Solution.
 
-Hit the restore button on the very top line. This should get you the packages that you need to build EDD.
+Hit the restore button on the very top line. This should get you the packages that you need to build EDD.  There is no command line equivalent that works !
 
-Hit F7 to build the solution.  You may have to exit VS and reenter to get it to build properly first time.
+Right click on EDDiscovery and do rebuild all.  It will fail the first time.  Do it again. It will succeed (!).
+
+Hit F5 to run the program in Debug mode (check the toolbar is should say Debug build).  It will ask for permission to debug. Give it permission, and you should be running.
 
 # Create a feature branch
 
