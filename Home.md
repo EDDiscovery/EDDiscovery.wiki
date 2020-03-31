@@ -33,7 +33,7 @@ EDDiscovery gives you the following major features:
 * [[Plan your Exploration|Using the Exploration Panel]]
 * [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM and EDDB to aid your journey through the Elite Dangerous galaxy.
 * [[2D map|Using the 2D Map]] 
-* [[Web browser support|Web Server]] - use your tablet to display status and control the ship using a Roccat type grid.
+* [[Roccat Style grid/Web browser support|EDD-Web-Server-(Roccat-Style-Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
 
 EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you the ability to:
 
