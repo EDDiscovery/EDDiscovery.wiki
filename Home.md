@@ -8,7 +8,7 @@ See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]]
 
 [[Get help and advice on our Discord|https://discord.gg/uBq3UHq]]
 
-[[Building EDDiscovery yourself|Building-and-developing-EDDiscovery]]
+For the adventurous, you can find out how to [[Build EDDiscovery yourself|Building-and-developing-EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
 
 # Troubleshooting
 Problems running it? Crashing? See [[Troubleshooting|Troubleshooting]] and check out [[Safe Mode|Safe Mode]] to allow you to fix issues and [[Move the Databases|Move databases]] to another folder.
