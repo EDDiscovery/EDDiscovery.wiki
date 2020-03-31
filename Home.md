@@ -95,7 +95,7 @@ If you have removed the [[Settings|Using the Settings panel]] by accident or jus
 
 # Other Information
 
-[[Configuration Options|Configuration Options]] exist to control how EDDiscovery starts and where data is stored.
+[[Command Line Options|Command Line Options]] exist to control how EDDiscovery starts and where data is stored.
 
 You can learn how [[EDDiscovery works with Elite Dangerous|How EDDiscovery Works]] here.
 
