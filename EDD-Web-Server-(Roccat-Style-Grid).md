@@ -1,4 +1,4 @@
-EDD 11.0 supports a web server.  This can serve pages to your tablet or laptop.
+EDD 11.0+ supports a web server.  This can serve pages to your tablet or laptop.
 
 Enable this feature in [[Settings|Using the Settings Panel]].
 
