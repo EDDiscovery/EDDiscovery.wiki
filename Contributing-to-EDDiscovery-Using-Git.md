@@ -1,4 +1,22 @@
-The best way to contribute to EDDiscovery is to create a fork of the main project, make changes in your local fork and push them back up as Pull Requests using git.
+How to build/contribute to EDD.
+
+# Take a fork
+
+The best way to contribute to EDDiscovery is to create a fork of the main project into your own github account, make changes in your local fork and push them back up as Pull Requests using git.
+
+If you clone it into your own github account, when you check it out, you may need to do the submodule commands below.
+
+# Git Direct checkout
+
+git clone https://github.com/EDDiscovery/EDDiscovery.git
+git submodule init
+git submodule update
+
+The submodules are now at the tip, master commit, but in the detacted head state.  If you wish to change them, you'll need to first switch into the submodules folder (actionlanguage, extendedcontrols, baseutilities) and do git checkout master.
+
+An alternative is use the git desktop app and it will do the above work for you.
+
+# Git
 
 Figuring out Git can be a bit of a challenge to those more familiar with traditional server side SCMs like Subversion. It's probably easiest to try and forget everything you know, start again and work through a good tutorial or screencast. One such example is:
 
