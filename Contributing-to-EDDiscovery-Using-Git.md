@@ -19,60 +19,58 @@ https://github.com/EDDiscovery/EDDiscovery
 https://github.com/YOUR_GITHUB_NAME_HERE/EDDiscovery
 
 * In windows, execute:
-
-`md \code`
-`cd \code`
-`git clone https://github.com/YOUR_GITHUB_NAME_HERE/EDDiscovery.git`
-`cd EDDiscovery`
-`git remote add upstream https://github.com/EDDiscovery/EDDiscovery.git`
-`git submodule init`
-`git submodule update`
+```
+md \code
+cd \code
+git clone https://github.com/YOUR_GITHUB_NAME_HERE/EDDiscovery.git
+cd EDDiscovery
+git remote add upstream https://github.com/EDDiscovery/EDDiscovery.git
+git submodule init
+git submodule update
+```
 
 Check the remote points by git remove -v . You should have an upstream (to eddiscovery) and origin (to you).
 
 
 # Git Direct checkout for just building
 
+```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
-
 git submodule init
-
 git submodule update
+```
 
 The submodules are now at the tip, master commit, but in the detacted head state.  If you wish to change them, you'll need to first switch into the submodules folder (actionlanguage, extendedcontrols, baseutilities) and do git checkout master.
 
 An alternative is use the git desktop app and it will do the above work for you.
 
-* Create a feature branch and checkout onto it using `git checkout -b`:
+# Create a feature branch
 
+```
 git checkout master
-
 git branch New_Feature_Name
+```
 
-* Checking for any updates
-
+# Checking for any updates
+```
 git fetch
-
 git pull origin
+```
+# Other useful commands
 
-* Other useful commands
-
+```
 git log -3
-
 git status
-
 git branch -v
-
 git reset --hard (reset the code to the tip of the current branch losing all edits)
-
-* Push branch back to origin
-
+```
+# Push branch back to origin
+```
 git push origin
-
+```
 # Git Pull Requests
 
 Once you've developed the new feature, and pushed it back to your github, you can, from your github web page, create a PR to get the feature onto the EDDiscovery master branch.
-
 
 # Git
 
