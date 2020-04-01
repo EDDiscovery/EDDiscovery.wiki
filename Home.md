@@ -1,6 +1,6 @@
 # Current Version
 
-11.2.X is out on now.
+11.3.X is out on now.
 
 See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]]
 
