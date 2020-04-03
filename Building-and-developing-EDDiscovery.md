@@ -36,6 +36,7 @@ Check the remote points by git remove -v . You should have an upstream (to eddis
 
 ```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
+cd EDDiscovery
 git submodule init
 git submodule update
 ```
