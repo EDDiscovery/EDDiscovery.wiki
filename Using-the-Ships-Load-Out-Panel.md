@@ -27,3 +27,5 @@ The small ship icon allows you to enter user configuration data on the ship, as 
 
 * Fuel warning level for the trip panel, in % terms.
 
+It also allows you to force a sell of a ship.  This may be useful if you have ships in the list you know you've sold, but for some reason the journal entry is missing from the journal to tell EDD that you've sold it.  It will write a new Shipyard Sell record for that ship now.
+
