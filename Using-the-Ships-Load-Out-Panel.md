@@ -25,7 +25,8 @@ Clicking on the Coriolis or ED Shipyard button sends the loadout (as long as the
 
 The small ship icon allows you to enter user configuration data on the ship, as follows:
 
-* Fuel warning level for the trip panel, in % terms.
+* Fuel warning level for the trip panel, in % terms, for use in various panels.
+* Force sell of a ship.
 
-It also allows you to force a sell of a ship.  This may be useful if you have ships in the list you know you've sold, but for some reason the journal entry is missing from the journal to tell EDD that you've sold it.  It will write a new Shipyard Sell record for that ship now.
+The force sell of a ship is useful if you have ships in the list you know you've sold, but for some reason the journal entry is missing from the journal to tell EDD that you've sold it.  It will write a new Shipyard Sell record for that ship now.
 
