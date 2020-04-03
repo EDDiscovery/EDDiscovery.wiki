@@ -10,6 +10,8 @@ See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]]
 
 For the adventurous, you can find out how to [[Build EDDiscovery yourself|Building-and-developing-EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
 
+Quick link for panel help is [[here|Using Panels]].
+
 # Troubleshooting
 Problems running it? Crashing? See [[Troubleshooting|Troubleshooting]] and check out [[Safe Mode|Safe Mode]] to allow you to fix issues and [[Move the Databases|Move databases]] to another folder.
 
