@@ -22,7 +22,7 @@ Current Stats:
 
 * [[Missions|Using the Missions Panel]]
 
-* [[Load Out|Using the Load Out Panel]]
+* [[Ships and Load Out|Using the Ships/Load Out Panel]]
 
 * [[Statistics panel|Using the Statistics Panel]]
 
