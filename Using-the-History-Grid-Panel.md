@@ -2,7 +2,7 @@ The history grid present a list of events entries.  Each event is named, given a
 
 The grid consists of the following columns:
 
-* Time: (either Game time (UTC) or Time (Local), set this up [[using the settings page|Using the Settings Page]].
+* Time: (either Game time, UTC or Local Time, set this up [[using the settings page|Using the Settings Page]].
 * Event: Icons describing the event, plus other icons for start/stop journey, Map entry colour, etc
 * Description: short description of the event
 * Information: more detailed information about the event
@@ -12,7 +12,7 @@ Hover over an entry to see any expanded information about the event:
 
 ![Hover over](http://i.imgur.com/lm1Kywa.png)
 
-Double click on the event and it will expand the row height and show you all the information it has about the event.
+Double click on the row of the event and it will expand the row height or pop out a panel (dependent on how much text is in the row) and show you all the information it has about the event.
 
 ![Expand rows](http://i.imgur.com/wnpT3Fz.png)
 
@@ -60,8 +60,6 @@ Right click either on a previous selection or a entry and you will be presented 
 * Add To: Add system or systems to one of the trilateration dialogs or to the routing page
 
 * View On EDSM: Open a web page on this system
-
-* Assign New System: **Advanced**. If EDSM and ED disagree about the system, allows you to pick another EDSM system to attach this entry to.  ED has instances of repeated names, so this can correct this.
 
 * Set Start/Stop point for travel calculations: Use to set up travel calculation of distance and time by setting start and end points
 
