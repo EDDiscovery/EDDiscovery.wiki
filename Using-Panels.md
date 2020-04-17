@@ -18,6 +18,8 @@ Current Stats:
 
 * [[Commodities count|Using the Commodities Panel]]
 
+* [[Material Trader|Using the Material Trader Panel]]
+
 * [[Ledger|Using the Ledger Panel]]
 
 * [[Missions|Using the Missions Panel]]
