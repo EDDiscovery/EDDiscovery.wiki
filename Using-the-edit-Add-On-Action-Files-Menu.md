@@ -56,5 +56,10 @@ Along the bottom are some controls for the program:
 * Load : Load a text version of the program
 * Save : Save a text version of the program
 
-The power of this system comes from using the variables defined by events, such as EventClass_Name etc. 
+The power of this system comes from using the variables defined by events, such as EventClass_Name etc. You can find out the variables written by each event using the action document, located here
 
+https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs
+
+Find the lasted .doc called "Action * ED * Version".  
+
+And look at the event list text file for variables written by each unique event.
