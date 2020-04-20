@@ -1,14 +1,14 @@
 # What are Actions and Action Programs and Packs?
 
-The Action system adds the ability to run a small program when an event is received via the journal, or via a keypress, or due to a program event (startup, shutdown, popup etc).
+The Action system adds the ability to run a small program when an event is received via the journal, or via a keypress, or due to a program event (startup, shutdown, popup etc). These programs can trigger program events themselves, say phrases to the windows text to speech engine, play a sound etc.
 
 The action language itself is described in this this folders:
 
 https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs
 
-These programs can trigger program events themselves, say phrases to the windows text to speech engine, play a sound etc.
+Find the lasted .doc called "Action <V> ED <EDD Version>".  Also in this folder is "Event List <date>.txt" which has a list of variables written by each event.
 
-Using Actions makes it possible to make action packs. An action pack is a combination of the event triggers and the programs which support those triggers.  Various action packs are in existance, the most common ones is the voice pack (adding voice output to EDD) and the keyboard pack (adding ctrl and F key presses to EDD).
+Using Actions makes it possible to make action packs. An action pack is a combination of the event triggers and the programs which support those triggers.  Various action packs are in existence, the most common ones is the voice pack (adding voice output to EDD) and the keyboard pack (adding ctrl and F key presses to EDD).
 
 Access to the actions system is via the Add-Ons menu (because these are optional add-ons to the system).  The menu defines:
 
