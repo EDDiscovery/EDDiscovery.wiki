@@ -58,4 +58,3 @@ Along the bottom are some controls for the program:
 
 The power of this system comes from using the variables defined by events, such as EventClass_Name etc. 
 
-This [action program language google document](https://docs.google.com/document/d/1M7ODl9Z68vzKCRFXKD2be3l3747G_rgzM1TnaXOiR0w/edit?usp=sharing) describes the action program language.
