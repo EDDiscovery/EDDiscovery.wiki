@@ -115,6 +115,7 @@ Multipanels:
 * [[Splitter|Using the Splitter]]
 
 #pop-out-panels
+
 All panels can be popped out into their own windows. When so, icons along the top of the panel configure how it is displayed. An example from the summary panel:
 
 ![non transparent](http://i.imgur.com/WTf1jtO.png)
