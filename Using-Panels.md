@@ -1,4 +1,4 @@
-Each panel displays different information to the user. The main history page supports displaying two to many different panels. Panels can be popped out into their own windows to allow more to be shown:
+Each panel displays different information to the user. The main history page supports displaying two to many different panels. Panels can be popped out into their own windows to allow more to be shown, see below.
 
 These panels can be either in a tab, in a splitter or grid within a tab, embedded in the travel history page, or popped out:
 
@@ -130,13 +130,13 @@ T with a box around = Transparent, activates when cursor enters area of panel.
 
 Tc = Transparent, Controls on form will be clickable, to show the panel hold down the activate key defined in the [[Settings|Using the Settings Panel]] panel
 
-Tf = Transparent, Controls on form are not clickable, to show the panel hold down the activate key defined in the [[Settings|Using the Settings Panel]] panel
+Tf = Transparent, Controls on form are not clickable, to show the panel hold down the activate key defined in the [[Settings|Using the Settings Panel]] panel, and then the control icons along the top are now clickable as well so you can turn this mode off.
 
 * C means caption("Summary panel") on/off, 
 
 * The box with dots mean show in taskbar on/off.  
 
-* The empty rectangle is top most on/off
+* The empty rectangle is top most on/off.  Use this, with Elite running in borderless mode, and drag the window over the top of Elite to have an overlay panel.
 
 * Minimise 
 
