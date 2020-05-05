@@ -126,11 +126,13 @@ The icons along the top configure it.
 
 T No box = No transparency
 
-T with a box around = Transparent, activates when cursor enters area of panel.
+T with a box around = Transparent normally, becomes opaque when the cursor enters area of panel.
 
-Tc = Transparent, Controls on form will be clickable, to show the panel hold down the activate key defined in the [[Settings|Using the Settings Panel]] panel
+Tc = Transparent, but the form does not become opaque and activated when you move the cursor into the panel.  Instead you must press the activate key defined in the [[Settings|Using the Settings Panel]] panel to activate it.  All controls within the panel can be clicked when transparent.
 
-Tf = Transparent, Controls on form are not clickable, to show the panel hold down the activate key defined in the [[Settings|Using the Settings Panel]] panel, and then the control icons along the top are now clickable as well so you can turn this mode off.
+Tf = Transparent, but the form does not become opaque and activated when you move the cursor into the panel.  Instead you must press the activate key defined in the [[Settings|Using the Settings Panel]] panel to activate it.  All controls within the panel are inert unless the form is opaque.
+
+Use Tf for panels which are over layed on the Elite screen when it is running in borderless or windowed mode (use the Elite graphics options to configure this).
 
 * C means caption("Summary panel") on/off, 
 
