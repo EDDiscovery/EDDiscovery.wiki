@@ -1,4 +1,4 @@
-Each panel displays different information to the user. The main history page supports displaying two to many different panels. Panels can be popped out into their own windows to allow more to be shown, see below.
+Each panel displays different information to the user. The main history page supports displaying two to many different panels. Panels can be popped out into their own windows to allow more to be shown, [see below](#pop-out-panels)
 
 These panels can be either in a tab, in a splitter or grid within a tab, embedded in the travel history page, or popped out:
 
@@ -114,8 +114,7 @@ Multipanels:
 
 * [[Splitter|Using the Splitter]]
 
-# Pop Out Panels
-
+#pop-out-panels
 All panels can be popped out into their own windows. When so, icons along the top of the panel configure how it is displayed. An example from the summary panel:
 
 ![non transparent](http://i.imgur.com/WTf1jtO.png)
