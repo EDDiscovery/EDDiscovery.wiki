@@ -114,6 +114,8 @@ Multipanels:
 
 * [[Splitter|Using the Splitter]]
 
+# Pop Out Panels
+
 #pop-out-panels
 
 All panels can be popped out into their own windows. When so, icons along the top of the panel configure how it is displayed. An example from the summary panel:
