@@ -2,7 +2,7 @@
 
 The Action system adds the ability to run a small program when an event is received via the journal, or via a keypress, or due to a program event (startup, shutdown, popup etc). These programs can trigger program events themselves, say phrases to the windows text to speech engine, play a sound etc.
 
-The action language itself is described in this this folders:
+The action language itself is described in this folder:
 
 https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs
 
