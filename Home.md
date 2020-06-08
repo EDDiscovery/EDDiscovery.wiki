@@ -1,8 +1,6 @@
 # Current Version
 
-11.4.X is out on now.
-
-See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]]
+See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for the latest release.
 
 [[Download the latest version|https://github.com/EDDiscovery/EDDiscovery/releases/latest]] (Scroll down to the bottom of the page, and download the .exe version normally, unless you want to install to a non standard place and then you can just unzip the .zip version into your chosen folder).
 
