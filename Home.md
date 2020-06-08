@@ -1,8 +1,8 @@
 # Current Version
 
-See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for the latest release information.
+To get the latest release, click on [[Download the latest version|https://github.com/EDDiscovery/EDDiscovery/releases/latest]] and scroll down to the bottom of the page, and download the .exe installer version (unless you want to have your program and data in the same place, in which case you can just unzip the .zip version into your chosen folder).
 
-To obtain the release, [[Download the latest version|https://github.com/EDDiscovery/EDDiscovery/releases/latest]] and scroll down to the bottom of the page, and download the .exe installer version (unless you want to have your program and data in the same place, in which case you can just unzip the .zip version into your chosen folder).
+See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for the release history. 
 
 [[Get help and advice on our Discord|https://discord.gg/uBq3UHq]]
 
