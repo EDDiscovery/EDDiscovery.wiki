@@ -6,6 +6,8 @@ To get the latest release, click on [[Download the latest version|https://github
 
 See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for the release history. 
 
+[[Click here for an install video on how to install EDD|https://youtu.be/gQZCNC5Amn0]]
+
 [[Get help and advice on our Discord|https://discord.gg/uBq3UHq]]
 
 For the adventurous, you can find out how to [[Build EDDiscovery yourself|Building-and-developing-EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
