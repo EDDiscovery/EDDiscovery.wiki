@@ -1,6 +1,6 @@
 # Current Version
 
-New! Check out our [[youtube|videos at https://www.youtube.com/channel/UC6CMbualdRleR47ocYPnokg]]
+New! Check out our [[Youtube Videos for help|https://www.youtube.com/channel/UC6CMbualdRleR47ocYPnokg]]
 
 To get the latest release, click on [[Download the latest version|https://github.com/EDDiscovery/EDDiscovery/releases/latest]] and scroll down to the bottom of the page, and download the .exe installer version (unless you want to have your program and data in the same place, in which case you can just unzip the .zip version into your chosen folder).
 
