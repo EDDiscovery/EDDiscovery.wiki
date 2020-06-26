@@ -3,7 +3,7 @@
 * From EDD 10.1, EDD supports loading a 3rd party standard DLL (Dynamic Link Library, a form of portable application extensions)
 * From EDD 11.6, and EDDLite 1.0.0, EDD supports loading c# assemblies and their dependencies DLLs.
 
-DLLs are loaded from the appdata's DLL folder (%%LOCALAPPDATA%% \ <programname>\DLL).  You can remove the DLL either by deleting the action pack that it came with, deleting all files in this folder, or using [[Safe Mode|Safe Mode]] to delete all DLLs.
+DLLs are loaded from the appdata's DLL folder (%%LOCALAPPDATA%% \ programname \DLL).  You can remove the DLL either by deleting the action pack that it came with, deleting all files in this folder, or using [[Safe Mode|Safe Mode]] to delete all DLLs.
 
 Any new DLLS loaded by EDD/EDDLite are confirmed for use by a pop up dialog asking the user if it is safe to use them. Users must be aware of where the DLL comes from and use their own judgement if to use it.
 
