@@ -54,6 +54,7 @@ EDDiscovery integrates with our partner Elite 3rd party developer tools:
 
 * [[EDSM|EDSM integration with EDDiscovery]]
 * [[Inara|Inara integration with EDDiscovery]]
+* [[Spansh|Spansh Intergration with EDDiscovery]]
 * [[IGAU|IGAU integration with EDDiscovery]]
 * [[EDDB|EDDB integration with EDDiscovery]]
 * [[Coriolis|Coriolis integration with EDDiscovery]]
