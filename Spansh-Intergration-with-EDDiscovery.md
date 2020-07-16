@@ -1,0 +1,1 @@
+EDD supports, on the [[Ships/Loadout panel|Using the Ships Load Out Panel]] and the [[Sysinfo|Using the system information panel]] integration with Spansh.  Click on the button to see information on your system or station from the Spansh web pages.
