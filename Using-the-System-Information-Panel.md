@@ -1,6 +1,6 @@
 The system information panel defaults to this view:
 
-![User Controls](http://https://i.imgur.com/tmeLR2z.png)
+![User Controls](https://i.imgur.com/tmeLR2z.png)
 
 The system information panel uses the entry selected by its associated journal or travel grid to select what system to report on.  For the system information panel on the history page, then the main travel grid is used. If on a grid, and a journal or travel grid is shown, it will use that grid to steer which system it is displaying.
 
