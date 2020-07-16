@@ -1,16 +1,16 @@
 The system information panel defaults to this view:
 
-![User Controls](http://i.imgur.com/8Yshpx3.png)
+![User Controls](http://https://i.imgur.com/tmeLR2z.png)
 
 The system information panel uses the entry selected by its associated journal or travel grid to select what system to report on.  For the system information panel on the history page, then the main travel grid is used. If on a grid, and a journal or travel grid is shown, it will use that grid to steer which system it is displaying.
 
-The panel shows information on the system, your credits, your journal notes, the target selection (and allows you to set it), ship information, materials, data and commodity counts at that point in your history.  If you've set up a start and stop points, it will show accumulated travel information.  It will also show game mode and group.  It provides three buttons to jump to EDSM, Ross or EDDB directly.
+The panel shows information on the system, your credits, your journal notes, the target selection (and allows you to set it), ship information, materials, data and commodity counts at that point in your history.  If you've set up a start and stop points, it will show accumulated travel information.  It will also show game mode and group.  It provides buttons to jump to EDSM, Inara, EDDB, Spansh or Ross directly.
 
 If you are sending data to EDSM (see the commanders form on the settings page) and EDSM indicates that the system you just jumped into is unknown to it, you will see a star next to the name of the system showing you discovered the system for EDSM!  This is different to the Frontier first discovered, which occurs when you sell the data to a station.  
 
 Right click on a blank area to get the configuration drop down menu:
 
-![Configuration Menu](http://i.imgur.com/ENkQml0.png)
+![Configuration Menu](https://i.imgur.com/N4p71A7.png)
 
 You can select:
 * Which fields are shown.  
