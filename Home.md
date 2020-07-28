@@ -2,7 +2,7 @@
 
 New! Check out our [[Youtube Videos|https://www.youtube.com/channel/UC6CMbualdRleR47ocYPnokg]] series for help on using EDD. More videos to come!
 
-Note we also produce [[EDDLite|https://github.com/EDDiscovery/EDDLite]] - EDDiscovery's little brothers, which has a targetted set of functionality. Check it out!
+Note we also produce [[EDDLite|https://github.com/EDDiscovery/EDDLite/wiki]] - EDDiscovery's little brothers, which has a targetted set of functionality. Check it out!
 
 To get the latest release, click on [[Download the latest version|https://github.com/EDDiscovery/EDDiscovery/releases/latest]] and scroll down to the bottom of the page, and download the .exe installer version (unless you want to have your program and data in the same place, in which case you can just unzip the .zip version into your chosen folder).
 
