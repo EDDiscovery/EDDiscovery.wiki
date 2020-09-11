@@ -31,3 +31,5 @@ The Excel button will output a CSV file which contains the data that was gathere
 Note you can roll up the toolbar to hide the buttons
 
 ![Mining](https://i.imgur.com/Crm1p9Z.png)
+
+The panel can be popped out and made transparent, and be placed in front of the ED screen for a heads up display.
