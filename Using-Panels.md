@@ -72,6 +72,10 @@ Combat:
 
 * [[Combat Panel|Using the combat panel]]
 
+Mining:
+
+* [[Mining Panel|Using the mining panel]]
+
 Route Planning:
 
 * [[Route Plotting|Using the Route Panel]]
