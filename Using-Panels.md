@@ -118,9 +118,9 @@ Multipanels:
 
 * [[Splitter|Using the Splitter]]
 
-Selector Panel (+)
+Selector Panel (+):
 
-Use this panel to open one of the other panels, either in a Tab or in a pop out window.
+* Use this panel to open one of the other panels, either in a Tab or in a pop out window.
 
 # Pop Out Panels
 
