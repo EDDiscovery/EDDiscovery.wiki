@@ -2,6 +2,10 @@ Each panel displays different information to the user. The main history page sup
 
 These panels can be either in a tab, in a splitter or grid within a tab, embedded in the travel history page, or popped out:
 
+Selector Panel (+):
+
+* Use this panel to open one of the other panels, either in a Tab or in a pop out window.
+
 History:
 
 * [[Log|Using the EDDiscovery Log Panel]]
@@ -117,10 +121,6 @@ Multipanels:
 * [[Grid|Using the Grid]]
 
 * [[Splitter|Using the Splitter]]
-
-Selector Panel (+):
-
-* Use this panel to open one of the other panels, either in a Tab or in a pop out window.
 
 # Pop Out Panels
 
