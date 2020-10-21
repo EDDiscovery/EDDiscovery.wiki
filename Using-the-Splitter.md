@@ -7,3 +7,5 @@ Once created, a splitter panel has a minimum of a single splitter giving two pan
 By using this, changing orientation, etc, you can set up any number of panel windows in different configurations.
 
 Each panel window by default is empty.  Click on the panel selector in the panel (hover over the title area) to select a panel to display in that panel area.
+
+[Click here](https://youtu.be/fSnxTDL90B4?t=209) for a video showing how this works.
