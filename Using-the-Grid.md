@@ -17,3 +17,5 @@ Panels can overlap, select the order of the panels by selecting a panel, it come
 Grids can be popped out and made transparent:
 
 ![Transparent grid](http://i.imgur.com/u6akIoq.png)
+
+[Click Here](https://youtu.be/fSnxTDL90B4?t=346) for a video showing how this works
