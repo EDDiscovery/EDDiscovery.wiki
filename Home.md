@@ -98,6 +98,10 @@ The tab you were on is remembered after exiting the program and selected next ti
 
 If you have removed the [[Settings|Using the Settings panel]] by accident or just want it back, you can either right click the menu bar to add it back on, or using the Tools | Settings option.
 
+# Right Clicks
+
+Using right clicks to configure grids in panels is common on panels.  Not all panels use right clicks, but a lot do.  Also, right clicking on column headers is widely used to allow a column to be hidden.
+
 # Other Information
 
 [[Command Line Options|Command Line Options]] exist to control how EDDiscovery starts and where data is stored.
