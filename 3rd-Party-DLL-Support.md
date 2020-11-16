@@ -83,3 +83,13 @@ Generate an action event name, with the parameters given (in the form x=value,y=
 
 Get the current ship loadout as JSON (name = blank) or a named ship (by type or user ident) [EDD Only]
 
+# Running a Python Plugin
+
+The EDMC harness demonstrates a python plugin.  A C# DLL is written, as in [[here|https://github.com/EDDiscovery/EDD-EDMC/tree/master/PythonHarness]] which implements the c# interface to EDD.
+
+On EDDInitialise, the code searches for the python plugin and runs it, using the python that it can find on the machine.  PythonLauncher.cs shows how the code finds python.   
+
+The code is complicated by the need to be able to run console, windows, run the python .exe or run from script (controlled by runfrom.txt).  A system which just ran python scripts would be simpler.
+
+EDD Refresh, New Journal Entry, UI events etc are fed through to the python plugins via file writes as its transfer medium.
+
