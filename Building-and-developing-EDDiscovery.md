@@ -89,17 +89,11 @@ Once you've developed the new feature, and pushed it back to your github, you ca
 
 # Git
 
-Figuring out Git can be a bit of a challenge to those more familiar with traditional server side SCMs like Subversion. It's probably easiest to try and forget everything you know, start again and work through a good tutorial or screencast. One such example is:
+Figuring out Git can be a bit of a challenge to those more familiar with traditional server side SCMs like Subversion. It's probably easiest to try and forget everything you know, start again and work through a good tutorial.
+
+My normal use is to use GitHub desktop to do most of the work on git in.  Its more intuitive.  I only use Git command line for more complicated things.
+
+An example tutorial is:
 
 http://gitimmersion.com/
-
-A lot of the trickier things you will need to do are commonplace, so here is a cookbook on solving this little problems.
-
-This step is important because now when you make a pull request the branch name will be used. If at any point you want to make a quick pull request for a bug fix you will need to checkout master, pull down the latest from upstream, create a new branch and manage that pull request completely separately. No leakage between feature branches that way!
-
-Off you go. Build something beautiful!
-
-
-
-
 
