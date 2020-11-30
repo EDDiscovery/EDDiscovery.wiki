@@ -32,6 +32,8 @@ Current Stats:
 
 * [[Statistics panel|Using the Statistics Panel]]
 
+* [[Factions panel|Using the Factions Panel]]
+
 Data From where you've been:
 
 * [[Market Data|Using the Market Data Panel]]
