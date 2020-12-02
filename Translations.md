@@ -8,7 +8,16 @@ Not all sections of the program may have all items translated.  There are a very
 
 Then contribute!
 
-Language translation files are simple.  They are found inside (for the release version) the .exe folder (c:\program files\eddiscovery\eddiscovery normally). 
+Language translation files are simple. 
+
+The location on github for them are:
+
+* Master file: [located in the EDD translation folder here](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/Translations)
+* Panel translations are [located here](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/UserControls) 
+* Journal events are [located here in the EliteDangerousCore repo](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/JournalEvents)
+* Elite core translations are [located here in the EliteDangerousCore repo](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/EliteDangerous).
+
+Also, they can be found in the release executable in the same folder where the .exe is (normally c:\program files\eddiscovery\eddiscovery). 
 
 The primary translation for a language is called a .tlf file, and is named languagename-iso 2 or 3 char code.tlf.  For instance italiano-it.tlf.  Any language files found in the .exe folder using the .tlf and this format name will be presented in settings to the user to select.
 
