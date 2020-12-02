@@ -125,7 +125,9 @@ You could also copy all the TLF/TLPs to appdata/eddiscovery/translation folder, 
 
 In debug mode, the translation system writes to appdata/eddiscovery/translator-ids.txt.  This indicates what files it reads and importantly tells you if any IDs are missing from the translation files.  If your based your files off of example-ex you should not have many of them.
 
-# Advanced - use of EDDTest - Slightly Out of Date.  Mainly for Code editors.
+# Advanced - use of EDDTest for code editors.
+
+This is to scan for translations you are making in the designer .cs file, and automatically picked up using BaseUtils.Translator.Instance.Translate(this) during initialisation of a panel.
 
 Compile the EDDTest program, in the EDTools repo https://github.com/EDDiscovery/EDTools 
 
