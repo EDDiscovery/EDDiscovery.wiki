@@ -12,18 +12,20 @@ Language translation files are simple.
 
 The location on github for them are:
 
-* Master file: [located in the EDD translation folder here](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/Translations)
-* Panel translations are [located here](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/UserControls) 
-* Journal events are [located here in the EliteDangerousCore repo](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/JournalEvents)
-* Elite core translations are [located here in the EliteDangerousCore repo](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/EliteDangerous).
+* Master file: [located here in the EDDiscovery Repo as .tlf files](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/Translations)
+* Panel translations are [located here in the EDDiscovery repo, as .tlp files](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/UserControls) 
+* Journal events are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/JournalEvents)
+* Elite core translations are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/EliteDangerous).
 
 Also, they can be found in the release executable in the same folder where the .exe is (normally c:\program files\eddiscovery\eddiscovery). 
 
 The primary translation for a language is called a .tlf file, and is named languagename-iso 2 or 3 char code.tlf.  For instance italiano-it.tlf.  Any language files found in the .exe folder using the .tlf and this format name will be presented in settings to the user to select.
 
-The language .tlf will include other files, called .tlp files.
+Secondary translations files are called a .tlp file, and are included from the .tlf file.
 
 The .tlf and .tlp files together form the translation for a particular language.
+
+You don't need to know how to use .git, GitHub or be able to compile the program to contribute, just download the files and translate away.  Results can be posted back to us on our discord server.
 
 Use notepad++ or visual studio to edit .tlf files (they are in UTF-8-BOM format) as they are Unicode files.  Do not use an ASCII only editor.
 
@@ -109,18 +111,6 @@ The format is:
 Text if false;text is true
 
 Replace the text as appropriate.  The text may be blank, such as for the Wanted entry.
-
-# Structure in the EDD Solution (Visual Studio)
-
-Check out the code in GIT and use visual studio to edit the main SLN file.
-
-In Eddiscovery project, the VS subfolder Translations contains the source controlled TLF files.  
-
-In Eddiscovery project, the [UserControls subfolder](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/UserControls) contains TLP files containing definitions for the User controls (Panels)
-
-In EliteDangerous project, the [EliteDangerous subfolder](https://github.com/EDDiscovery/EDDiscovery/tree/master/EliteDangerous/EliteDangerous) contains TLP files containing definitions for the Materials and other common ED terms.
-
-In EliteDangerous project, the [JournalEvents subfolder](https://github.com/EDDiscovery/EDDiscovery/tree/master/EliteDangerous/JournalEvents) contains TLP files containing definitions for the Journal event names and formatting strings for each event.
 
 # Debugging it
 To use the VS Project translation files directly from the project, define in the EDDiscovery project options -translationfolder folder 2
