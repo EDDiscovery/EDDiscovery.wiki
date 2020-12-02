@@ -8,6 +8,8 @@ Then you can enter systems manually into the System Name Column. As you enter th
 
 Right clicking on an entry in the grid allows you copy, paste, insert and remove row entries. Using this you can re-order the route.
 
+Also you can left click on a row header, then drag up/down to move that row to the place you selected.  Release the left button to reorder.
+
 You can then show the route on the 3D map.
 
 Delete route allows you to remove routes saved.  Reverse route allows you to retrace your steps.
