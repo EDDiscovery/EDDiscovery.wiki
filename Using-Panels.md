@@ -52,8 +52,6 @@ Engineering/Synthesis:
 
 Scans and Stars:
 
-* [[EDSM Panel|Using the EDSM Panel]]
-
 * [[Scan Panel|Using the Scan Panel]]
 
 * [[Scan Grid|Using the Scan Grid]]
@@ -66,13 +64,25 @@ Scans and Stars:
 
 * [[Plot panel|Using the Plot Panel]]
 
-* [[Search Panel|Using the Search Panel]]
-
 * [[Trilateration|Using the Trilateration Panel]]
+
+* [[EDSM Panel|Using the WebView Panels]]
+
+* [[EDDB Panel|Using the WebView Panels]]
+
+* [[Inara Panel|Using the WebView Panels]]
+
+* [[Spansh Panel|Using the WebView Panels]]
+
+Logs and Bookmarks:
 
 * [[Bookmarks panel|Using the Bookmarks Panel]]
 
 * [[Captains Log panel|Using the Captains Log Panel]]
+
+Searching for Stars/Materials/Scans:
+
+* [[Search Panel|Using the Search Panel]]
 
 Combat:
 
@@ -90,7 +100,7 @@ Route Planning:
 
 * [[Exploration|Using the Exploration Panel]]
 
-Info Panels:
+Overlay Panels:
 
 * [[System Information Panel|Using the System Information Panel]]
 
@@ -107,8 +117,6 @@ Info Panels:
 * [[Mission Overlay panel|Using the Mission Overlay Panel]]
 
 * [[Surveyor panel|Using the Surveyor Panel]]
-
-
 
 Settings:
 
