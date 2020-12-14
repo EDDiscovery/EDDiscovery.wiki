@@ -1,4 +1,4 @@
-there are four WebView Panels for each of the major web sites in the EDCD system:
+There are four WebView Panels for each of the major web sites in the EDCD system:
 
 * EDSM
 * EDDB
