@@ -28,7 +28,7 @@ Beware free sound packs - they come in .exe installers and who knows what else i
 
 # Adding more Windows 10 core voices to EDD:
 
-This is a registry hack - **use at your own peril. ** This enables core voices to be shown in SAPI clients like EDD.
+This is a registry hack - ** use at your own peril. ** This enables core voices to be shown in SAPI clients like EDD.
 
 Open regedit in admin mode (windows start, type regedit, right click on registry editor and run as administrator), 
 
@@ -36,7 +36,7 @@ Go to Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech_OneCore\Voices\Token
 
 Export your voice to a .reg file - right click on a node (MSTTS_V110 etc) and export to a file. Call it after the voice name.
 
-Use notepad++ to edit the .reg file, and edit any occurrence of Speech_OneCore in the HKEY_LOCAL_MACHINE lines to  to Speech:
+Use notepad/notepad++ to edit the .reg file, and edit any occurrence of Speech_OneCore in the HKEY_LOCAL_MACHINE lines to Speech (its the word after microsoft):
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\MSTTS_V110_enCA_RichardM]
