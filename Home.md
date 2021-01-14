@@ -35,7 +35,7 @@ EDDiscovery gives you the following major features:
 * [[Shows your current Materials State|Using the Materials Panel]], [[Commodity State|Using the Commodities Panel]], [[Mission Lists|Using the Missions Panel]] and many other [[panels|Using Panels]] exist to provide other information
 * [[Plan your Expeditions|Using the Expeditions Panel]]
 * [[Plan your Exploration|Using the Exploration Panel]]
-* [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM and EDDB to aid your journey through the Elite Dangerous galaxy.
+* [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
 * [[2D map|Using the 2D Map]] 
 * [[Roccat Style grid/Web browser support|EDD-Web-Server-(Roccat-Style-Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
 
@@ -58,7 +58,6 @@ EDDiscovery integrates with our partner Elite 3rd party developer tools:
 * [[Inara|Inara integration with EDDiscovery]]
 * [[Spansh|Spansh Intergration with EDDiscovery]]
 * [[IGAU|IGAU integration with EDDiscovery]]
-* [[EDDB|EDDB integration with EDDiscovery]]
 * [[Coriolis|Coriolis integration with EDDiscovery]]
 * [[ED Shipyard|ED Shipyard integration with EDDiscovery]]
 * [[EDDN Network|EDDN-Integration-with-EDDiscovery]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, EDDB, etc). 
