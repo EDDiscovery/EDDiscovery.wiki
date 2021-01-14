@@ -14,29 +14,29 @@ The menu options, accessible in all pages, is detailed below:
 
 # Admin
 
-* Synchronise with EDDB: Force a manual check of EDDB for station data.
-
 * Synchronise with ESDM: Force a manual check of EDSM for star data.
-
-* Show journal files directory of current commander: Open an explorer on the commanders journal files
-
-* Show Elite Dangerous directory: Open an explorer on the elite dangerous folder
-
-* Reset All History to current Commander: **Advanced** All entries in the database will be reset to the current commander. Use with extreme caution. Should only be used if you have one commander pre 2.2 and you want to move those entries to your 2.2 commander with its new name
-
-* Read 2.1 and former log files: **Advanced** Use to read former netlog files (which must have had verbose logging turned on) and import them into the database. Find them in Elite Folder\Products\elite-dangerous-64\Logs
 
 * Rescan all journal files: **Advanced** Force a rescan of all files previously read to ensure all entries are there. Only use if data has been lost in the past.
 
-* Delete duplicate FSD Jump Entries: **Advanced** If an import of 2.1 and former files caused duplicate jump entries, use this to try and solve it
-
-* Send unsysced EDDN events: Use to send EDDN scan events in the past. Good to use if you did not had EDD running at the time for the scan event.
-
-* Clear EDSM ID assigned to all records for current commander: **Advanced** If you are having problems with notes disappearing, or a system is not matching the EDSM entry (which on an individual basis you can fix using a right click on the travel grid and selecting Assign new system), use this. This will clear the association between a entry and an EDSM star.  EDDiscovery will then when next refreshed or run try and find that association again.  If EDSM ever (unlikely) renumbers stars, then also notes could disappear as they are keyed to the EDSM ID.  This would also solve this.
-
-* Created import file to import your visited systems to Elite Dangerous. This will create an import star list of your current commander to the latest ED visiting systems cache folder.  Then restart Elite and your history should be in its database (Replaced functionality on previous Export/Import tab)
+* Send unsynced EDDN events: Use to send EDDN scan events in the past. Good to use if you did not had EDD running at the time for the scan event.
 
 * Send historic fleet data to [[Inara|Inara Integration with EDDiscovery]]
+
+* Rebuild User DB Indexes - use if you suspect the user DB has become corrupted, EDD is running slow, etc
+
+* Rebuild System DB Indexes - use if you suspect the system DB has become corrupted, EDD is running slow, etc
+
+* Remove all DLL permissions.  Any DLLs that you use will need to be permitted again.
+
+* Update systems with unknown co-ordinates.  Scan through all the entries and try and match ones without co-ordinates (pre 2.1 stars) to EDSM data stored in the system DB
+
+* Show journal files directory of current commander: Open an explorer on the commanders journal files
+
+* Reset All History to current Commander: **Advanced** All entries in the database will be reset to the current commander. Use with extreme caution. Should only be used if you have one commander pre 2.2 and you want to move those entries to your 2.2 commander with its new name
+
+* Delete duplicate FSD Jump Entries: **Advanced** If an import of 2.1 and former files caused duplicate jump entries, use this to try and solve it
+
+* Read 2.1 and former log files: **Advanced** Use to read former netlog files (which must have had verbose logging turned on) and import them into the database. Find them in Elite Folder\Products\elite-dangerous-64\Logs
 
 # Add Ons
 
@@ -53,6 +53,8 @@ The menu options, accessible in all pages, is detailed below:
 * About: Who, what, when.  The credits.
 
 * EDDiscovery Help: This stuff
+
+* EDDiscovery Video Help: Video help from youtube
 
 * GitHub: Open a web page on the EDDiscovery GIT Hub project.
 
