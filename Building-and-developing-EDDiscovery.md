@@ -45,7 +45,7 @@ The submodules are now at the tip, master commit, but in the detached head state
 
 An alternative is use the git desktop app and it will do the above work for you.
 
-# Building EDD
+# Building EDD in Windows
 
 To build EDD, install visual studio community editions (2017,2019 at this point in March 2020) with c# as one of the options. Open the .sln file you will find in the eddiscovery folder.  
 
