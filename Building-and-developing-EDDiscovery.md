@@ -84,6 +84,12 @@ nuget restore
 msbuild /p:Configuration=Release EDDiscovery.sln /p:DefineConstants=NO_SYSTEM_SPEECH
 cd EDDiscovery/bin/Release
 mono EDDiscovery.exe
+
+or
+msbuild /p:Configuration=Debug EDDiscovery.sln /p:DefineConstants=NO_SYSTEM_SPEECH
+cd EDDiscovery/bin/Debug
+mono -debug EDDiscovery.exe
+
 ```
 Note its not perfect under linux.
 
