@@ -52,7 +52,11 @@ Body Status Icons are:
 
 * If a planet has signals : A ~ symbol
 
-* If the planet has been mapped : An outline globe icon
+* If the planet has been mapped by you : An outline globe icon in green
+
+* [11.10+] If the planet has been mapped by others : An outline globe icon in red with a person inside it
+
+* [11.10+] If the planet has been discovered by others : An outline circle in red with a D inside it
 
 The blue line around the planet or moon indicates its land-able.  
 
