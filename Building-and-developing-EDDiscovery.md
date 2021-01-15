@@ -63,7 +63,7 @@ Hit F5 to run the program in Debug mode (check the toolbar is should say Debug b
 
 You need Mono, which is a c# solution for Linux.
 
-From https://www.mono-project.com/download/stable/#download-lin-debian is instructions on how to do this, for Debian:
+From https://www.mono-project.com/download/stable/#download-lin-debian is instructions on how to do this, for Debian. Instructions for other Linuxes are present on this page.
 
 ```
 sudo apt update
@@ -81,22 +81,13 @@ cd EDDiscovery
 git submodule init
 git submodule update
 nuget restore
-msbuild /p:Configuration=Release EDDiscovery.sln /p:DefineConstants=NO_SYSTEM_SPEECH
+chmod /x+ monobuild
+./monobuild
 cd EDDiscovery/bin/Release
-mono EDDiscovery.exe
-
-or
-msbuild /p:Configuration=Debug EDDiscovery.sln /p:DefineConstants=NO_SYSTEM_SPEECH
-cd EDDiscovery/bin/Debug
-mono -debug EDDiscovery.exe
-
+mono --debug EDDiscovery.exe
 ```
-Note its not perfect under linux.
 
-
-
-
-
+Note its not perfect under Linux.  The appfolder is present under ~/.local/share/EDDiscovery
 
 
 # Create a feature branch
