@@ -6,7 +6,7 @@ The voice pack adds on extra menu items to the add-on menu:
 
 * Use the [[Speech Synthesis Settings|Using the Speech Synthesis Settings Menu]] to configure the voice you want to use and apply effects to it.
 
-* Use the [[Configure Voice Parameters|Using the Speech Voice Parameters Menu]] to configure the speech output and set the verbosity.
+* Use the [[Configure Voice Parameters|Using the Voice Pack Configuration Menu]] to configure the speech output and set the verbosity.
 
 * Use the [[Select NPC voices|Using the NPC Voice Select]] to configure which voices the NPCs use.
 
