@@ -11,7 +11,7 @@ It also allows you to edit the configuration of a commander and add or delete co
 
 See the topic [[How EDDiscovery Works|How EDDiscovery Works]] for information on how EDDiscovery discovers and creates new commanders. You can add a new commander manually, but that is not normally required any longer as EDDiscovery will make a new commander if it sees one in your journal logs.
 
-The only use case for adding a commander manually is if you want to scan non standard folders for journal files. 
+You should normally leave the journal location blank. This means it will use the standard journal location to pick up commander information.  You should only fill this in if EDD is running on a second computer, and you need to point EDD at a share so it can see the journal files on the Elite computer.
 
 You can manually delete a commander. Note if the journal is scanned with the commander again, it will be auto recreated.
 
