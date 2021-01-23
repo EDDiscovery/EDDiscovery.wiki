@@ -1,3 +1,7 @@
+EDD will run in Linux, with reservations.  No speech is available. Some UI elements may be a little different.
+
+![](https://i.imgur.com/oFnc39M.png)
+
 # Building EDD on Linux.
 
 You need Mono, which is a c# solution for Linux.
@@ -26,5 +30,5 @@ cd EDDiscovery/bin/Release
 mono --debug EDDiscovery.exe
 ```
 
-Note its not perfect under Linux.  The appfolder is present under ~/.local/share/EDDiscovery
+The appfolder is present under ~/.local/share/EDDiscovery
 
