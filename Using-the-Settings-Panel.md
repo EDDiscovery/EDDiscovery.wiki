@@ -11,9 +11,7 @@ It also allows you to edit the configuration of a commander and add or delete co
 
 See the topic [[How EDDiscovery Works|How EDDiscovery Works]] for information on how EDDiscovery discovers and creates new commanders. You can add a new commander manually, but that is not normally required any longer as EDDiscovery will make a new commander if it sees one in your journal logs.
 
-You should normally leave the journal location blank. This means it will use the standard journal location to pick up commander information.  You should only fill this in if EDD is running on a second computer, and you need to point EDD at a share so it can see the journal files on the Elite computer.
-
-You can manually delete a commander. Note if the journal is scanned with the commander again, it will be auto recreated.
+You can manually delete a commander. Note if a new journal file is scanned and it finds that commander again, it will be auto recreated.
 
 Clicking on Edit or Add will take you to the settings screen
 
@@ -21,7 +19,7 @@ Clicking on Edit or Add will take you to the settings screen
 
 Here you can configure:
 
-* Override Journal Location: Used in the remote EDDiscovery use case where you are running EDDiscovery from another computer and looking at the journal files on a file share. EDDiscovery will scan the folder given and read in all journal files found there.
+* Override Journal Location: You should normally leave the journal location blank. This means it will use the standard journal location to pick up commander information.  You should only fill this in if EDD is running on a second computer, and you need to point EDD at a share so it can see the journal files on the Elite computer.
 
 * EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
 
