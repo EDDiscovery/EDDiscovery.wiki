@@ -6,7 +6,7 @@ Overlay it over ED for up to date survey information as you scan bodies.
 
 Use right click to configure what bodies are shown, you can select to see terraforms, water worlds, etc. You can also make it auto hide when your not in cockpit view.  And also double check EDSM for information on the system.
 
-#11.10+ FSS Signals 
+### FSS Signals (from 11.10+)
 
 These can be searched for and displayed. Right click, select FSS Signals shown, then enter a semi colon separated list of signal text (case insensitive) to search for and display, or a single * for all.  The search allows for partial matches.
 
