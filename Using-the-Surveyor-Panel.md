@@ -4,6 +4,19 @@ The surveyor panel gives you information on the scans you have made in the curre
 
 Overlay it over ED for up to date survey information as you scan bodies. 
 
-Use right click to configure what bodies are shown, you can select to see terraforms, water worlds, etc. 
+Use right click to configure what bodies are shown, you can select to see terraforms, water worlds, etc. You can also make it auto hide when your not in cockpit view.  And also double check EDSM for information on the system.
 
-You can also make it auto hide when your not in cockpit view.  And also double check EDSM for information on the system.
+#11.10+ FSS Signals 
+
+These can be searched for and displayed. Right click, select FSS Signals shown, then enter a semi colon separated list of signal text (case insensitive) to search for and display, or a single * for all.  The search allows for partial matches.
+
+Signal classes can be searched for: Station, Carrier, Installation, NotableStellarPhenomena, ResourceExtraction, USS, ConflictZone, Other
+
+You can use just use 'stellar' or 'extraction' etc due to the partial match find.
+
+it also searches the FD Signal Name, localised signal name, USS fields spawning state localised, spawning faction localised, USS Type localised for matches.
+
+So searching for 'conflict' would find all conflict zones from the localised signal name.
+
+
+
