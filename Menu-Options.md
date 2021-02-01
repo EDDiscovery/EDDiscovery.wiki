@@ -14,11 +14,9 @@ The menu options, accessible in all pages, is detailed below:
 
 # Admin
 
-* Synchronise with ESDM: Force a manual check of EDSM for star data.
+* Synchronise with ESDM: Force a manual update from/to EDSM of either star data or logs from/to.
 
 * Rescan all journal files: **Advanced** Force a rescan of all files previously read to ensure all entries are there. Only use if data has been lost in the past.
-
-* Send unsynced EDDN events: Use to send EDDN scan events in the past. Good to use if you did not had EDD running at the time for the scan event.
 
 * Send historic fleet data to [[Inara|Inara Integration with EDDiscovery]]
 
