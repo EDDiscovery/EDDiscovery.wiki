@@ -78,7 +78,7 @@ The main user interface of ED consists of (from top):
 * Refresh: causes EDDiscovery to recheck the journal files
 * [[Profile|Profiles]]: Change to another profile or define new profiles. A profile holds all your setup of EDD such as which panels and pop outs, and their configuration settings.
 * [[2D Maps|Using the 2D Map]], [[3D Map|Using the 3D Map]]: open maps
-* EDSM Sync: if you've configured EDSM sync in [[Settings|Using the Settings Panel]] then this causes EDDiscovery to check for EDSM information and up and download it
+* EDSM Sync: (Removed in 11.10 as now not needed). If you've configured EDSM sync in [[Settings|Using the Settings Panel]] then this causes EDDiscovery to upload logs to EDSM.
 * Panel Selection Icon/List : Pop out a panel to another window
 * Manage Add-Ons : install new add-ons
 * Edit Add-Ons : edit or disable add-ons.
