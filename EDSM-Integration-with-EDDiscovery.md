@@ -1,12 +1,29 @@
-EDD uses [[EDSM|https://www.edsm.net/]] to obtain details on star systems.  It checks after each EDD start and downloads new star data from EDSM when required.  This is all done automatically.
+EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
-The [[settings panel|Using the Settings Panel]] has an option to disable this synchronisation if you wish to save bandwidth, and to limit what areas of the galaxy is stored to allow you to limit disk space used.
+* Downloading details of stars from the EDSM Database. 
 
-EDD also can send commander data to and from EDSM.  
+  EDD uses EDSM to obtain details on star systems.  It checks after each EDD start and downloads new star data from EDSM when required.  This is all done automatically.
+
+  You can control the download of this data via the [[settings panel|Using the Settings Panel]] to limit data bandwidth used.
+
+* Sending your flight logs and other details to EDSM so you can see your progress on the EDSM website.
+
+  Your enter your EDSM name and API Key in the commander settings dialog on the [[settings panel|Using the Settings Panel]] to enable this option, and click the "Sync To" option.  EDD will then send relevant journal entries to EDSM to allow it to keep track of you. See below for how to obtain the API key.
+
+  On commander load, EDD checks to see if any EDD journal entries need sending to EDSM.  If so, it will send them automatically.  This allows you to update EDSM in case you forgot to run EDD during your last play session.  If a large number of EDSM entries need sending which would take a considerable time, EDD will ask you what you want to do:
+
+  ![](https://i.imgur.com/uAcyOBK.png)
+
+  You can choose to send all, send none, send from a date, or defer the decision.  All entries before the date you choose to send are marked as sent, so you won't be bothered again.  All entries after that date are sent to EDSM.
+
+* Downloading flight logs from EDSM into EDD
+
+  With a valid EDSM API key entered, click on "Sync From" and EDD will check your flight log on EDSM and create FSD entries for any missing jumps that EDSM has but are not in EDD.
+
+
+# Getting the EDSM API Key
 
 A useful guide by Redfox is here at [Guide for Exploration Sharing](https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs/Exploration-Guide-for-sharing-v2.pdf) which gives you a background on why you would want to use EDSM integration.
-
-In order to send this data, you need to have configured an API key in EDD commander settings, obtained from EDSM.
 
 Make sure that you have an account on [www.edsm.net](http://www.edsm.net). In EDSM go to the user drop down and select 'My API Key'  
 
@@ -18,4 +35,3 @@ Now copy the numbers and and letters from the API Key
  
 Go to the settings panel, select the commander and hit Edit.  In the EDSM section, set your EDSM commander name (it may be different to your ED name, if not you can leave it blank) and the EDSM API you obtained.
 
-EDD will sent your journal entries to EDSM to keep it up to date with your travels.  It will send all your jump history (slowly) to give it historical jump data.
