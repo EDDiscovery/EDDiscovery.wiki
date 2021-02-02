@@ -10,7 +10,7 @@ You can select what is shown by using the toolbar along the top:
 
 * Option control: Select optional features:
 
-  * Showe Body Status Icons: Turn on/off showing body status icons (see later)
+  * Show Body Status Icons: Turn on/off showing body status icons (see later)
 
   * Show Materials: Show materials, as seen here, or not (a small icon will show materials are present)
   
@@ -44,7 +44,7 @@ The toolbar can be hidden by rolling it up - use the pin on the right.
 
 Body Status Icons are:
 
-* If a planet is Terraformable : A picture of the planet earth.
+*  ![](/images/Terraformable.png)  If a planet is Terraformable : A picture of the planet earth.
 
 * If a planet has Volcanism : A volcano erupting
 
