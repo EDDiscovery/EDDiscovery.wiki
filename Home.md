@@ -66,7 +66,7 @@ Use [[the Settings Panel|Using the Settings Panel]] to configure these options.
 
 Here's an example of the history page using the [[ED Theme Elite Verdana|Configuring the look of EDDiscovery]], EDDiscovery supports themeing the user interface to your specification.
 
-![](https://i.imgur.com/mTD6Pkf.png)
+[[intropic.png|]]
 
 The main user interface of ED consists of (from top):
 
