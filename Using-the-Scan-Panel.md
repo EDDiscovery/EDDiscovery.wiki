@@ -1,6 +1,8 @@
 The scan panel shows you the known stars and planets of a system, due to a system scan of it, for the system selected by the [[history window cursor|Using the History Grid Panel]].
 
-![Scan Panel](https://i.imgur.com/BeCZgDN.png)
+[[/panelimages/scanpanel.png|]]
+
+### Panel Control
 
 You can select what is shown by using the toolbar along the top:
 
@@ -10,7 +12,7 @@ You can select what is shown by using the toolbar along the top:
 
 * Option control: Select optional features:
 
-  * Showe Body Status Icons: Turn on/off showing body status icons (see later)
+  * Show Body Status Icons: Turn on/off showing body status icons (see later)
 
   * Show Materials: Show materials, as seen here, or not (a small icon will show materials are present)
   
@@ -42,27 +44,55 @@ You can select what is shown by using the toolbar along the top:
 
 The toolbar can be hidden by rolling it up - use the pin on the right.
 
-Body Status Icons are:
+### FSS Signals
 
-* If a planet is Terraformable : A picture of the planet earth.
+If FSS Signals are in the system, they are shown next to the primary star (in priority order):
 
-* If a planet has Volcanism : A volcano erupting
+* [[/images/Stations.png|]]  If the system has stations
 
-* If a planet has an estimated value (configurable via the $ button) : A $ (your in the money!)
+* [[/images/Carriers.png|]]  If the system has carriers present
 
-* If a planet has signals : A ~ symbol
+* [[/images/Installations.png|]]  If the system has installations present
 
-* If the planet has been mapped by you : An outline globe icon in green
+* [[/images/NSP.png|]]  If the system has Notable Stellar Phenomenon 
 
-* [11.10+] If the planet has been mapped by others : An outline globe icon in red with a person inside it
+* [[/images/RES.png|]]  If the system has resource sites
 
-* [11.10+] If the planet has been discovered by others : An outline circle in red with a D inside it
+* [[/images/CZ.png|]]  If the system has combat zones present
+
+* [[/images/USS.png|]]  If the system has unidentified signal sources
+
+A maximum of five icons can be displayed. If more than five of the above, the last one is dropped off and a generic signal icon [[/images/Signals.png|]] is shown. 
+
+Hover over the icons to get a tool tip description of the FSS signals, or click on it to pop up a window.
+
+### Body Status Icons are:
+
+On the left of each moon/planet is shown icons showing the state of the body:
+
+* [[/images/Terraformable.png|]]  If a planet is Terraformable
+
+* [[/images/Volcanism.png|]] If a planet has Volcanism
+
+* [[/images/HighValue.png|]] If a planet has an estimated value (configurable via the $ button)
+
+* [[/images/Signals.png|]] If a planet has signals
+
+* [[/images/Mapped.png|]] If the planet has been mapped by you 
+
+* [[/images/MappedByOthers.png|]] If the planet has been mapped by others 
+
+* [[/images/DiscoveredByOthers.png|]] If the planet has been discovered by others 
+
+### Other Visual elements
 
 The blue line around the planet or moon indicates its land-able.  
 
 Multiple rings are shown by a gap in the ring.
 
 Barycentres are marked by barycentre outlines.
+
+### Getting information on the bodies
 
 Hovering over a item shows you a text description of it.  Clicking on a planet pops up a note with the same data.
 
