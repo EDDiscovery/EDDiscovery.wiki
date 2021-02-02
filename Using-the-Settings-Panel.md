@@ -55,11 +55,11 @@ See [[configuring ED theme|Configuring the look of EDDiscovery]] for how to chan
 
 * Define essential items (Not shown above yet) - define what you mean by essential items.  Using nothing means that EDD will only read entries up to the time limit above.  This allows you to limit memory usage.
 
-# EDSM/EDDB Control
+# EDSM Control
 
-Downloading data from these services for star database and station data takes bandwidth and disk space.  Here you can limit this.  
+Downloading data from this service for star database takes bandwidth and disk space.  Here you can limit this.  
 
-* Turn on/off star data download : If disabled, no EDSM/EDDB downloads takes place
+* Turn on/off star data download : If disabled, no EDSM downloads takes place
 
 * Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM.  This will limit your disk space usage.
 
