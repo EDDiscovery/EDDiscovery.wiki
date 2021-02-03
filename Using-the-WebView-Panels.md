@@ -9,7 +9,7 @@ These panels shows you the web page for the system which the travel history curs
 
 An example below of the EDSM panel:
 
-![EDSM Panel](https://i.imgur.com/hUGWTvT.png)
+[[/images/hUGWTvT.png|EDSM Panel]]
 
 If the system is not known, it will show a default page on the site.
 
