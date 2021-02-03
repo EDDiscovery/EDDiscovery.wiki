@@ -1,6 +1,6 @@
 The settings panel configures operation of EDDiscovery.
 
-![Settings page](https://i.imgur.com/Vaw6TI9.png)
+[[/images/Vaw6TI9.png|Settings page]]
 
 The page is split into the following sections.
 
@@ -15,7 +15,7 @@ You can manually delete a commander. Note if a new journal file is scanned and i
 
 Clicking on Edit or Add will take you to the settings screen
 
-![](https://i.imgur.com/ejKb07u.png)
+[[/images/ejKb07u.png|]]
 
 Here you can configure:
 
@@ -105,7 +105,7 @@ The master options are directly on the setting page:
 
 Click on Configure to get to the detailed configuration dialog:
 
-![Configure Screenshots](https://i.imgur.com/QTrEXwY.png)
+[[/images/QTrEXwY.png|Configure Screenshots]]
 
 Here you can set:
 

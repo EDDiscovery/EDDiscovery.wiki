@@ -2,7 +2,7 @@ The edit add-ons menu provides the means to show what actions packs are installe
 
 Select Edit one of the packs from the menu and you can alter the conditions and events the packs respond to, and edit the programs.
 
-![actions](http://i.imgur.com/gMhHyfu.png)
+[[/images/gMhHyfu.png|actions]]
 
 (Image out of date)
 
@@ -31,7 +31,7 @@ Along the bottom are some controls for the event packs as a whole:
 
 Clicking on 'P' for program beings up the editing box to allow you to define the program:
 
-![Program edit](http://i.imgur.com/tYAZ20P.png)
+[[/images/tYAZ20P.png|Program edit]]
 
 Here you can edit a program.  This program has two statements, a Print and a Say command.  You can add more statements using the + button, configure each statement using the 'C' button, and use ^ to move the statements around.
 
@@ -41,7 +41,7 @@ You can delete the program using the 'X' under the close icon at top.
 
 Left click drag and right click allows statements to be highlighted then copy/paste/deleted.  Make sure your dragging across empty screen areas, it won't work if your on top of a control like the text box.  The area between the statement name and the statement value is best.
 
-![copy paste](http://i.imgur.com/uLlzabM.png)
+[[/images/uLlzabM.png|copy paste]]
 
 Left click drag to highlight, then click copy.  Right click on the place to insert above (make sure its empty screen space), then paste.
 
@@ -51,7 +51,7 @@ Along the bottom are some controls for the program:
 
 * Text Edit : Edit in a text editor.  This is a more advanced option. EDDiscovery will write the script to a temporary location.  It will launch your text editor.  Your edit it.  Then you must save the file back to disk and quit your text editor.  Once EDDiscovery sees the text editor has been closed, it then re-reads the file and checks it. Any problems will be notified and you can then correct them in the editor if you choose.  Remember, make sure you save the file back to disk before quitting otherwise EDD won't see the changes!
 
-![text edit](http://i.imgur.com/VIveDYQ.png)
+[[/images/VIveDYQ.png|text edit]]
 
 * Load : Load a text version of the program
 * Save : Save a text version of the program

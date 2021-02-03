@@ -1,6 +1,6 @@
 The factions panel lists the factions you have interacted with and provides a means to find out how many trades, missions, bounties you have with each faction:
 
-![](https://i.imgur.com/TxCpbft.png)
+[[/images/TxCpbft.png|]]
 
 The grid lists the factions you have interacted with, either through a mission, or through trading with them, or through bounties/kills. 
 
@@ -12,7 +12,7 @@ By selecting a date range, you can limit the reporting of the missions, commodit
 
 By right clicking on a faction row, you can choose one of four more views of the interaction with a specific faction:
 
-![](https://i.imgur.com/9dKoMEW.png)
+[[/images/9dKoMEW.png|]]
 
 * Show missions for faction (lists all missions for a faction)
 * Show commodity and material trades with faction.

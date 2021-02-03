@@ -96,7 +96,7 @@ Barycentres are marked by barycentre outlines.
 
 Hovering over a item shows you a text description of it.  Clicking on a planet pops up a note with the same data.
 
-![Scan notes](http://i.imgur.com/Rdh8TqX.png)
+[[/images/Rdh8TqX.png|Scan notes]]
 
 Clicking on empty space closes the note.
 

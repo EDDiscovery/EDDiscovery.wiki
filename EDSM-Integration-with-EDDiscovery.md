@@ -12,7 +12,7 @@ EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
   On commander load, EDD checks to see if any EDD journal entries need sending to EDSM.  If so, it will send them automatically.  This allows you to update EDSM in case you forgot to run EDD during your last play session.  If a large number of EDSM entries need sending which would take a considerable time, EDD will ask you what you want to do:
 
-  ![](https://i.imgur.com/uAcyOBK.png)
+  [[/images/uAcyOBK.png|]]
 
   You can choose to send all, send none, send from a date, or defer the decision.  All entries before the date you choose to send are marked as sent, so you won't be bothered again.  All entries after that date are sent to EDSM.
 
@@ -27,11 +27,11 @@ A useful guide by Redfox is here at [Guide for Exploration Sharing](https://gith
 
 Make sure that you have an account on [www.edsm.net](http://www.edsm.net). In EDSM go to the user drop down and select 'My API Key'  
 
-![](http://i.imgur.com/6g8VGlZ.png)  
+[[/images/6g8VGlZ.png|]]
 
 Now copy the numbers and and letters from the API Key  
 
-![](http://i.imgur.com/VSwjmNh.png)  
+[[/images/VSwjmNh.png|]]
  
 Go to the settings panel, select the commander and hit Edit.  In the EDSM section, set your EDSM commander name (it may be different to your ED name, if not you can leave it blank) and the EDSM API you obtained.
 

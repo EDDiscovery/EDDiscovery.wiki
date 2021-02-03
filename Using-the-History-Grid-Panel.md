@@ -10,11 +10,11 @@ The grid consists of the following columns:
 
 Hover over an entry to see any expanded information about the event:
 
-![Hover over](http://i.imgur.com/lm1Kywa.png)
+[[/images/lm1Kywa.png|Hover over]]
 
 Double click on the row of the event and it will expand the row height or pop out a panel (dependent on how much text is in the row) and show you all the information it has about the event.
 
-![Expand rows](http://i.imgur.com/wnpT3Fz.png)
+[[/images/wnpT3Fz.png|Expand rows]]
 
 # Sorting and Filtering
 
@@ -47,7 +47,7 @@ You can click drag down on the grid to select multiple entries at one time for r
 
 Right click either on a previous selection or a entry and you will be presented with the following options:
 
-![Right click options](http://i.imgur.com/URNsxY7.png)
+[[/images/URNsxY7.png|Right click options]]
 
 * Go to star on 3D Map : Open the [[3D Map|Using the 3D Map]] and go to this system.
 

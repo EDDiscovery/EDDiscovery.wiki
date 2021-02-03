@@ -1,6 +1,6 @@
 The star list panel lists the stars you've visited in order, without repeats, and the number of visits plus any other information found on them, such as first visit, number of stars/bodies interesting bodies etc, if known.
 
-![Star list](https://i.imgur.com/TosQEcS.png)
+[[/images/TosQEcS.png|Star list]]
 
 You can right click on an entry to go to it on the 3dMap, to go to it on EDSM, or set a note on the system.
 
@@ -18,9 +18,9 @@ Star bodies:
 - Giants (and all sub-classes)
 - Rogue planets
 
-![Imgur](https://i.imgur.com/BVKLdOm.png)
+[[/images/BVKLdOm.png|Imgur]]
 
-![Imgur](https://i.imgur.com/cAPDtaR.png)
+[[/images/cAPDtaR.png|Imgur]]
 
 Non-star bodies (planets and moons):
 - Earth-like
@@ -31,4 +31,4 @@ Non-star bodies (planets and moons):
 
 It also inform if a system has jumponium materials (elements needed for FSD Boost) and how much materials for each level of boost.
 
-![Imgur](https://i.imgur.com/Ket3Ehj.png)
+[[/images/Ket3Ehj.png|Imgur]]

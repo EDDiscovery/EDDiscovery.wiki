@@ -1,6 +1,6 @@
 The missions panel shows you your current mission state and past mission successes and failures.
 
-![](http://i.imgur.com/sMG47jo.png)
+[[/images/sMG47jo.png|]]
 
 It consists of two grids, separated by a splitter which you can set to any proportion between the two grids. The grids are:
 

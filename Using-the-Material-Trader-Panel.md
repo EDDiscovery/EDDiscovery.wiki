@@ -1,6 +1,6 @@
 The material trader panel allows you to plan your material trades before you get to the station.
 
-![Material Trade Panel](https://i.imgur.com/6OpNLe5.png)
+[[/images/6OpNLe5.png|Material Trade Panel]]
 
 The panel works exactly the same as the Elite in-game panel.  
 

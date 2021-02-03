@@ -1,6 +1,6 @@
 The surveyor panel gives you information on the scans you have made in the current system (the one selected by the history cursor).
 
-![](https://i.imgur.com/mXmqeHe.png)
+[[/images/mXmqeHe.png|]]
 
 Overlay it over ED for up to date survey information as you scan bodies. 
 

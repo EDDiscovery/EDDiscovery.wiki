@@ -1,10 +1,10 @@
 The commodities count panel shows the current state and number of known commodities recorded by the Journal, at the [[history cursor|Using the History Grid]] position.
 
-![Commodities](https://i.imgur.com/5yDi6SY.png)
+[[/images/5yDi6SY.png|Commodities]]
 
 At each game start, and as each Commodity is bought, sold or ejected, Elite Dangerous places a entry in the journal indicating this.
 
-![Commodity Bought](http://i.imgur.com/VIfFFOT.png)
+[[/images/VIfFFOT.png|Commodity Bought]]
 
 EDDiscovery tracks these and provides you with totals at the point the history where the history cursor is.  If its at the top of the history window, its the current count.  
 

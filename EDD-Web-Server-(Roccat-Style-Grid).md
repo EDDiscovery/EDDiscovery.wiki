@@ -27,7 +27,7 @@ For the grid buttons to work, you must be running EDD on the same computer as El
 # Journal Page
 This shows the journal view and the current status (like the system info panel).
 
-![](https://i.imgur.com/BCQHkCu.png)
+[[/images/BCQHkCu.png|]]
 
 The journal view can be scrolled up and down.  Clicking on the event image changes the status to that entry.
 
@@ -40,21 +40,21 @@ NOTE: You won't see status icons until Elite is running, as it bases the icons i
 The icons change dependent on the game mode.
 
 ## In Supercruise:
-![](https://i.imgur.com/QBfV3Ww.png)
+[[/images/QBfV3Ww.png|]]
 
 Indicators: Docked, Landed, Shields, In Wing, Fuel Scooping, Low Fuel, Heat Damage, In Danger, Being Interdicted, Charging FSD, FSD Cooldown
 
 Actions: Lights, Hardpoints, Supercruise, Supercruise/Jump, Orbit Lines, Previous Target, Next Target, Target Next System in Route, Previous fire group, Next Fire Group, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power, Galaxy map, System map, Take picture.
 
 ## In SRV:
-![](https://i.imgur.com/mirb5Ho.png)
+[[/images/mirb5Ho.png|]]
 
 Indicators: Under ship, low fuel, Shields
 
 Actions: Handbrake, Turret, Drive Assist, Lights, Recall Ship, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power, Galaxy map, System map, Take picture.
 
 ## In Normal Space:
-![](https://i.imgur.com/OYc34DR.png)
+[[/images/OYc34DR.png|]]
 
 Indicators: Docked, Landed, Shields, In Wing, Low Fuel, Heat Damage, In Danger, Charging FSD, Mass locked, FSD Cooldown
 
@@ -68,10 +68,10 @@ Line 3: Agressive Behaviour, Focus on Target, Hold Fire, Hold Position, Follow m
 # Grid Page
 This shows the status icons and action buttons from the status page, but larger, and easier to hit on a tablet. This page acts as a super Roccat style grid with interactivity with the game.
 
-![](https://i.imgur.com/oTLfs2a.png)
+[[/images/oTLfs2a.png|]]
 
 # Additional In Wing Buttons
 
 You can target wingman 1 to 3, target the wingman's target, and target his next system.  These appear only when in wing.
 
-![](https://i.imgur.com/sca5CD9.png)
+[[/images/sca5CD9.png|]]

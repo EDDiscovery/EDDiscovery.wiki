@@ -2,11 +2,11 @@ Profiles allow save and select the visual configuration of EDD to a named profil
 
 To use, use the profile drop down on the toolbar:
 
-![](https://i.imgur.com/3CyFwmJ.png)
+[[/images/3CyFwmJ.png|]]
 
 You can select a previous profile directly.  Default is always there.  To create or delete profiles, use the Edit profiles selection.  This then gives you the profile editor:
 
-![](https://i.imgur.com/rvALZKa.png)
+[[/images/rvALZKa.png|]]
 
 The profile editor allows you to create (+) a new profile, to Delete (x) a profile, to set a profile as the default to use on EDD start (Default box).  
 
@@ -42,11 +42,11 @@ Along with these, an journal event has variables from Section 3.2.  Examples are
 
 You can construct a manual trigger by pressing on the trigger button:
 
-![](https://i.imgur.com/S6EzfGz.png)
+[[/images/S6EzfGz.png|]]
 
 This opens a trigger definition box:
 
-![](https://i.imgur.com/O7LrY6G.png)
+[[/images/O7LrY6G.png|]]
 
 You set up a set of conditions of which the sum of conditions must be true for the event to trigger.
 

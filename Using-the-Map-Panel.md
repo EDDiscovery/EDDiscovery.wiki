@@ -21,7 +21,7 @@ The Map can also be **panned**, while zoomed, moving the mouse while pressing th
 
 A tooltip is display when hovering, showing the name, number of visits and distance from current system.
 
-![Imgur](https://i.imgur.com/QSASP9X.png) ![Imgur](https://i.imgur.com/mgRtJlv.png)
+[[/images/QSASP9X.png|Imgur]][[/images/mgRtJlv.png|Imgur]]
 
 ### User Defined Parameters
 

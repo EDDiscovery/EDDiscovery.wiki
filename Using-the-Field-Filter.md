@@ -1,6 +1,6 @@
 The field filter allows you to set conditions up to filter out events.
 
-![](http://i.imgur.com/kdQflpq.png)
+[[/images/kdQflpq.png|]]
 
 The above image shows the receive text event, when the Channel value contains NPC, being filtered out.  Very useful to remove all the NPC chatter.
 

@@ -1,6 +1,6 @@
 The ledger panel shows a history of financial related transactions in time order.
 
-![ledger](http://i.imgur.com/cFuRlZu.png)
+[[/images/cFuRlZu.png|ledger]]
 
 The grid consists of the following columns:
 

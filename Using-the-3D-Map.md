@@ -2,7 +2,7 @@ The 3D Map uses the data EDDiscovery downloads from EDSM to show a galaxy map of
 
 Click on 3D Map button on the History page to launch it.
 
-![3D Map](http://i.imgur.com/PK5Vnow.png)
+[[/images/PK5Vnow.png|3D Map]]
 
 On first run, EDSM data takes a while to download, so the 3DMap will not be available until this is done.  The log window gives you information on the download progress.
 
@@ -18,7 +18,7 @@ Double click on a star to centre to it.  Then use the mouse wheel to zoom in
 
 Here is a close in view of Sol:
 
-![Sol](http://i.imgur.com/LIA8Czu.png)
+[[/images/LIA8Czu.png|Sol]]
 
 This is with star naming enabled, in perspective mode.
 
@@ -26,7 +26,7 @@ This is with star naming enabled, in perspective mode.
 
 Use the menu bar to select many features to turn on/off on the maps:
 
-![Menu bar](http://i.imgur.com/2qTou0G.png)
+[[/images/2qTou0G.png|Menu bar]]
 
 * Left arrow:	Go to previous travelled system (or first system if not selected on a travelled system)
 * Right arrow:	Go to next travelled system

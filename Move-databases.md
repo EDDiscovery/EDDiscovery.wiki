@@ -1,6 +1,6 @@
 Clicking on the [[Safe mode|Safe Mode]] Move Databases option will present this dialog:
 
-![](http://i.imgur.com/JhIFlqC.png)
+[[/images/JhIFlqC.png|]]
 
 This allows you to change the location of the databases (local\t16 in this case) to another folder. If you click OK, the program will ask for a folder location, and then move the databases to that folder.  It will provide confirmation that this has happened.
 

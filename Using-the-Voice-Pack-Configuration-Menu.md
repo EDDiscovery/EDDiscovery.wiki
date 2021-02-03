@@ -1,6 +1,6 @@
 The voice parameter menu allows the speech output to be further controlled.  
 
-![](https://i.imgur.com/9IK6KKq.png)
+[[/images/9IK6KKq.png|]]
 
 Many options are supports to turn on or off various speech output.
 

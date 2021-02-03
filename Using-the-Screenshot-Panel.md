@@ -1,6 +1,6 @@
 This panel shows the latest screenshot.
 
-![Screenshot](http://i.imgur.com/nvW2qat.png)
+[[/images/nvW2qat.png|Screenshot]]
 
 The panel keeps the original aspect ratio of the shot so may have black bars to the top and sides, dependent on your sizing of the panel.
 

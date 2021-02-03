@@ -1,6 +1,6 @@
 The ground compass panel calculates the bearing between two sets of coordinates for surface navigation.
 
-![Compass panel](https://imgur.com/4L5kEq7.png)
+[[/images/4L5kEq7.png|Compass panel]]
 
 Enter your destination in coordinates in the Target Longitude and Target Latitude boxes.
 

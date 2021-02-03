@@ -1,6 +1,6 @@
 This menu allows you to select which voices the NPCs use when they speak.
 
-![](https://i.imgur.com/2xTYEHm.png)
+[[/images/2xTYEHm.png|]]
 
 Select one or more NPC voices which you want those pesky NPCs to use.  Here I've not selected my cockpit voice, so I can't get confused!
 

@@ -1,6 +1,6 @@
 EDD will run in Linux, with reservations.  No speech is available. Some UI elements may be a little different.
 
-![](https://i.imgur.com/oFnc39M.png)
+[[/images/oFnc39M.png|]]
 
 # Building EDD on Linux.
 

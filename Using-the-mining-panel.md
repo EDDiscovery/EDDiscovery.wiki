@@ -1,6 +1,6 @@
 The mining panel provides information on your current mining operation, or previous mining operations
 
-![Mining](https://i.imgur.com/n2ls019.png)
+[[/images/n2ls019.png|Mining]]
 
 The panel shows the mining operation state, taken from the position of the history panel cursor.  The panel looks at the cursor position, and finds the last (before the cursor) and next (after the cursor) dock, undock, FSD Jump, touchdown or lift off event to analyse. These bound the analysis. 
 
@@ -30,6 +30,6 @@ The Excel button will output a CSV file which contains the data that was gathere
 
 Note you can roll up the toolbar to hide the buttons
 
-![Mining](https://i.imgur.com/Crm1p9Z.png)
+[[/images/Crm1p9Z.png|Mining]]
 
 The panel can be popped out and made transparent, and be placed in front of the ED screen for a heads up display.
