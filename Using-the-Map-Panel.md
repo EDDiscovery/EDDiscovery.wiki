@@ -4,8 +4,6 @@
 
 The Map Panel is a 3D representation of the neighborhood of the current highlighted system. It do not replace the galaxy 3D Map neither the galaxy 2D Map: it's main purpose is to aid during exploring uncharted areas, or during investigation regard stars grouping, clusters, special formations or xenon-archeology.
 
-![Map Panel center on Sol](https://i.imgur.com/b2yBAms.png)
-
 ***
 
 ### User Interaction
