@@ -31,7 +31,7 @@ If your putting the program on a Hard Disk Drive (not an SDD), select a smaller 
 * Check out [[Configuration Options|Configuration Options]] for options that you can configure ED Discovery on start up.
 
 # Geo/Bio Signals
-* Can EDDiscovery show details of geological/biological signals reported by the FSS?  Unfortunately these are not recorded in the journals so EDD doesn't have that information.  We all want it too and if FDev include it then it will definitely be incorporated into EDD shortly afterwards.
+* Can EDDiscovery show details of geological/biological signals reported by the FSS?  Unfortunately these are not recorded in the journals so EDD doesn't have that information. Only if you SAA scan it can we see it.  We all want it too and if FDev include it then it will definitely be incorporated into EDD shortly afterwards.
 
 # Voice Recognition Not working?
 See [[Free Voice Control|Free Voice Control]] for tips on how to configure windows to make it work with voice recognition.
