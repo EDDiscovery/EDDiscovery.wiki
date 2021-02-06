@@ -1,12 +1,12 @@
 The statistics panel shows information about your Elite Journey history:
 
-[[/panelimages/stats1.png|Stats]]
-
-Along the top is the selector toolbar which allows you to indicate what start and end date (if ticked) to use to limit the statistics. Use this to find statistics on a particular period in your Elite history.
+Along the top of the panel is a time selector toolbar which allows you to indicate what start and end date (if ticked) to use to limit the statistics. Use this to find statistics on a particular period in your Elite history.  You can roll this time selector up if required (hover over the right edge).
 
 The panel has multiple tabs:
 
 # General
+
+[[/panelimages/stats1.png|Stats]]
 
   Presents statistics on your travel, where you have been most, how far you've been.
 
