@@ -17,10 +17,6 @@ If your putting the program on a Hard Disk Drive (not an SDD), select a smaller 
 * Sometimes it due to the user DB. But generally its a system DB problem.  They are both stored in your %LOCALAPPDATA%/EDDiscovery folder for a normal install.  You can delete the system DB by holding down shift during launch and using the safe mode menu.  Deleting the system DB just means a re-download from EDSM and you don't lose any personal data
 * You can, if you have all the journals still available, and you don't care about entries recorded before ED 2.2, and you don't mind losing you notes/settings, delete the user DB as well in extremis.
 
-# Reduce memory usage
-* Reduce the number of tabs and pop outs you display - each one takes memory
-* Reduce the age of the history displayed - say set it to 1 month.  This will reduce its usage
-* Reduce the amount of history loaded into memory by EDD from the journals.  Use the settings page, Memory section. Select (Essential) Entries to Read: >7 days old. All entries younger than 7 days old is read, only essential entries greater than 7 days old into memory.  To further save, use the Essential entries box to select only loading jumps. This will reduce memory considerably.
 
 # Can't see the main window
 * Hold down the Shift key when starting ED Discovery and a [[safe mode dialog|Safe Mode]] will appear.  Choose the option to not load positions, then click run. The EDD Windows will go to their default positions. Command line option -norepositionwindow does the same.
