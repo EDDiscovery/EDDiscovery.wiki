@@ -10,6 +10,8 @@ This panel allows you to perform different kind of searches:
 
 Enter either a star name, or an X/Y/Z position to select the search point.
 
+The cube selector allows you to determine if the distance is indicated a spherical distance, or is a 1/2 length of a cube of space.
+
 Right clicking allows you go to the system on EDSM, go to it on the 3dMap, or view data on entry as a scan display.
 
 # Search For Materials
