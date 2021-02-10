@@ -20,7 +20,7 @@ Right clicking allows you go to the system on EDSM, go to it on the 3dMap, view 
 
 # Search Scans
 
-[[/panelimages/searchcans.png|Scan Finder]]
+[[/panelimages/searchscans.png|Scan Finder]]
 
 You can search your history for places where a scan has a certain property.  
 
