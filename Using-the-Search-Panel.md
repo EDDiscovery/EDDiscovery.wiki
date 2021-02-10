@@ -8,6 +8,8 @@ This panel allows you to perform different kind of searches:
 * Look up systems of the same name (using a lazy match) from EDDiscovery System DB (if downloaded)
 * Look up systems of the same name (using a lazy match) from your visited star list
 
+Enter either a star name, or an X/Y/Z position to select the search point.
+
 Right clicking allows you go to the system on EDSM, go to it on the 3dMap, or view data on entry as a scan display.
 
 # Search For Materials
