@@ -1,10 +1,33 @@
-TBD
+This panel allows you to perform different kind of searches:
 
-This panel allows you, given a named star, either:
+# Search for Stars
 
-* Look up a set of stars within X light years from that star using EDSM, 
-* Look up systems of the same name (using a lazy match) from EDDiscovery own data base.
+[[/panelimages/searchstars.png|Star Finder]]
 
-[[/images/DqeStTm.png|EDSM Star Finder]]
+* Look up a set of stars within X light years from that star using EDSM
+* Look up systems of the same name (using a lazy match) from EDDiscovery System DB (if downloaded)
+* Look up systems of the same name (using a lazy match) from your visited star list
 
-Right clicking allows you go to a system on EDSM or go to it on the 3dMap.
+Right clicking allows you go to the system on EDSM, go to it on the 3dMap, or view data on entry as a scan display.
+
+# Search For Materials
+
+[[/panelimages/searchmats.png|Material Finder]]
+
+You can search your history for places where you found a material/commodity. You can AND or OR up to two items
+
+Right clicking allows you go to the system on EDSM, go to it on the 3dMap, view data on entry as a scan display, or jump the history panel to that entry.
+
+# Search Scans
+
+[[/panelimages/searchcans.png|Scan Finder]]
+
+You can search your history for places where a scan has a certain property.  
+
+The drop down selector next to Find gives you a prepared set of conditions to check from. Or you build the expression by adding new items using the + key, and setting the condition using the logical drop down box (And).
+
+Here we are searching for bodies with radius < 300,000 m, and which is also a planet (or moon).  Its found one tiny body in my history.
+
+Hover over the nRadius to get a tooltip telling you the property type.
+
+Right clicking allows you go to the system on EDSM, go to it on the 3dMap, or view data on entry as a scan display.
