@@ -30,4 +30,8 @@ Here we are searching for bodies with radius < 300,000 m, and which is also a pl
 
 Hover over the nRadius to get a tooltip telling you the property type.
 
+The method is to pick your parameter from the drop down list in the condition. You then choose the operation to perform (Equals, Less, greater than etc, and if its a string/numeric comparison) and then enter the value your comparing again.  The tooltip can give you hints on the unit values of the parameter.
+
+Once you hit find, EDD will search your scan history and present results in  the grid below.
+
 Right clicking allows you go to the system on EDSM, go to it on the 3dMap, or view data on entry as a scan display.
