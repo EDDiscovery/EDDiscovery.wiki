@@ -1,4 +1,4 @@
-The Shipyard panel displays data stored in your history on ships found when you visit the ED ship yard.
+The Shipyard panel displays data stored in your history on ships found when you visit the station ship yard.
 
 [[/panelimages/shipyardslocation.png|Location]]
 
@@ -6,10 +6,10 @@ By default, it shows you the last shipyard you visited, listing the ships, manuf
 
 The selector at the top allows you select what information you want to display.  You can select either the last shipyard visited from the current travel history entry (as shown above), a specific ship type, or the list of ships from specific port at a point in time
 
-[[/panelimages/shipyardsdropdown.png|Location]]
+[[/panelimages/shipyardsdropdown.png|Selector]]
 
 When displaying information about the specific ship, the panel changes to look like this:
 
-[[/panelimages/shipyardsship.png|Location]]
+[[/panelimages/shipyardsship.png|Items]]
 
 Showing you the time the ship was seen, the yard, distance from you and price.
