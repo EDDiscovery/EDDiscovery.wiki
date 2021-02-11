@@ -62,7 +62,7 @@ If FSS Signals are in the system, they are shown next to the primary star (in pr
 
 * [[/images/USS.png|]]  If the system has unidentified signal sources
 
-A maximum of five icons can be displayed. If more than five of the above, the last one is dropped off and a generic signal icon is shown:
+  A maximum of five icons can be displayed. If more than five of the above, the last one is dropped off and a generic signal icon is shown:
 
 * [[/images/Signals.png|]] More signals present. Click on this icon to see the list.
 
