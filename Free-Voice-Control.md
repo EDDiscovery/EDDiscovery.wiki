@@ -13,7 +13,7 @@ EDD reads the keybindings file at startup.  If you change them in Elite, for now
 
 **Note that you need to make Elite create a key bindings file.** if you use one of the stock bindings then it won't have written the file.  Just go in to Elite and manually create a key binding on a function (does not matter which one) and it will create a custom key binding file which EDD will see.
 
-Windows voice recognitions is very sensitive to the following:
+Windows voice recognition is very sensitive to the following:
 
 * That you trained your voice (use Control Panel | Sound (Win7) or Speech Recognition (Win10)) to train it
 * That you have the right volume level for your microphone (Control Panel | Sound, click on the mic and set the levels)
@@ -25,8 +25,23 @@ I recommend to use voice recognition only if you are using a headset so the micr
 
 Currently the voice pack supports only the default recording device, set this in Control Panel | Sound | Recording\r
 
-You may want to enable in the Free Voice Control Configuration the \"Show failed voice recognition\" and see what its listening to in the log window.
+You can control the voice recognition using Add-Ons | Free Voice Control Configuration dialog:
 
-Enjoy.
+[[panelimages/freevoicecontrolconfig.png|Config]]
 
-PS. I have plans for a standalone FVC program - watch out for that.
+* The minimum confidence allows you to control the threshold to recognise a phrase.  The lower the figure, the more likely it is to be recognised, but the more false positives will be allowed through.  Adjust to get the best performance.
+
+* Elite process is the name of the Elite program to send keys to - this is the default as of 2021.
+
+* You can control error reporting such as no key binding available for a requested function.
+
+* You can disable speech output confirming your voice recognition.
+
+* You can disable the welcome message 
+
+* You can output to the log window failed voice recognitions.
+
+* The end timeout determines how long the voice system waits in milliseconds before declaring a good recognition.
+
+* The ambigious timeout determines how long the voice system waits in milliseconds before declaring a good recognition for speech which has multiple matches.
+
