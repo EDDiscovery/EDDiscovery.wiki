@@ -150,7 +150,7 @@ T with a box around = Transparent normally, becomes opaque when the cursor enter
 
 Tc = Transparent, but the form does not become opaque and activated when you move the cursor into the panel.  Instead you must press the activate key defined in the [[Settings|Using the Settings Panel]] panel to activate it.  All controls within the panel can be clicked when transparent.
 
-Tf = Transparent, but the form does not become opaque and activated when you move the cursor into the panel.  Instead you must press the activate key defined in the [[Settings|Using the Settings Panel]] panel to activate it.  All controls within the panel are inert unless the form is opaque.
+Tf = Transparent, but the form does not become opaque and activated when you move the cursor into the panel.  Instead you must press the activate key defined in the [[Settings|Using the Settings Panel]] panel to activate it (shift is the default).  All controls within the panel are inert unless the form is opaque.
 
 Use Tf for panels which are over layed on the Elite screen when it is running in borderless or windowed mode (use the Elite graphics options to configure this).
 
@@ -163,3 +163,4 @@ Use Tf for panels which are over layed on the Elite screen when it is running in
 * Minimise 
 
 * Close.
+
