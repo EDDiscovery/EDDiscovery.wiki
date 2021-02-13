@@ -164,3 +164,6 @@ Use Tf for panels which are over layed on the Elite screen when it is running in
 
 * Close.
 
+A panel over-layed on elite should have these settings: Tf, Fill rectangle (Top most).  With Elite in borderless mode.
+
+
