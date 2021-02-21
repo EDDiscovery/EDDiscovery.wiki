@@ -6,11 +6,11 @@ The scan panel shows you the known stars and planets of a system, due to a syste
 
 You can select what is shown by using the toolbar along the top:
 
-* Show another star: Click to select a different star than the one selected on the history grid
+* [[/images/Star.png|]] Show another star: Click to select a different star than the one selected on the history grid
 
-* Filter control: Select to determine what body types are shown
+* [[/images/Filter.png|]] Filter control: Select to determine what body types are shown
 
-* Option control: Select optional features:
+* [[/images/DisplayFilters.png|]] Option control: Select optional features:
 
   * Show Body Status Icons: Turn on/off showing body status icons (see later)
 
@@ -34,13 +34,13 @@ You can select what is shown by using the toolbar along the top:
 
   * Show system and value in display below toolbar
 
-* Planet size: multiple sizing options are given
+* [[/images/EarthPlanet.png|]] Planet size: multiple sizing options are given
 
-* EDSM: Grab EDSM data on the system to supplement your own data
+* [[/images/EDSM.png|]] EDSM: Grab EDSM data on the system to supplement your own data
 
-* Configure value limit for the $ value icon
+* [[/images/HighValue.png|]] Configure value limit for the $ value icon
 
-* Export to Excel: Output data in an CSV output for excel etc.
+* [[/images/Excel.png|]] Export to Excel: Output data in an CSV output for excel etc.
 
 The toolbar can be hidden by rolling it up - use the pin on the right.
 
