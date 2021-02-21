@@ -8,7 +8,7 @@ You can select what is shown by using the toolbar along the top:
 
 * [[/images/Star.png|]] Show another star: Click to select a different star than the one selected on the history grid
 
-* [[/images/Filter.png|]] Filter control: Select to determine what body types are shown
+* [[/images/Filter.png|]] Filter control: Select to determine what body types are shown. Lots of different classes of planets and stars can be filtered in or out.
 
 * [[/images/DisplayFilters.png|]] Option control: Select optional features:
 
@@ -68,7 +68,7 @@ If FSS Signals are in the system, they are shown next to the primary star (in pr
 
 Hover over the icons to get a tool tip description of the FSS signals, or click on it to pop up a window.
 
-### Body Status Icons are:
+### Body Status Icons:
 
 On the left of each moon/planet is shown icons showing the state of the body:
 
@@ -93,6 +93,8 @@ The blue line around the planet or moon indicates its land-able.
 Multiple rings are shown by a gap in the ring.
 
 Barycentres are marked by barycentre outlines.
+
+A green background indicates that it is in the habitable zone of the planet, and may possibly be terraformable.
 
 ### Getting information on the bodies
 
