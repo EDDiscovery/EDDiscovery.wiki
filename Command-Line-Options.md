@@ -72,4 +72,23 @@ Switch to this profile on startup. Use quotes if name has spaces.
 
   Log exceptions
 
+* `-DefaultJournalFolder folderpath`
+
+  Use this folder path as the default location for journals instead of c:\users\NAME\saved games\Frontier Developments\Elite Dangerous 
+
+* `-MinimiseOnOpen` `-MaximiseOnOpen` 
+
+  Window control
+
+* `-AutoOpen3DMap`
+
+  Auto open 3DMap on start
+
+* `-SelectLanguage language`
+
+  Select language, language is the name of the translator file, without extension, such as deutsch-de
+
+* `-SafeMode`
+  Enter safe mode
+
 Other internal options are present for developer use only.
