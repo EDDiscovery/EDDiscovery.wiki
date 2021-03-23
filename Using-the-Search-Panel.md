@@ -113,8 +113,8 @@ EventClass_Atmosphere | String value
 EventClass_AtmosphereID | Enumeration:Unknown, No_atmosphere, Suitable_for_water_based_life, Ammonia_and_oxygen, Ammonia, Water, Carbon_dioxide, Methane, Helium, Argon, Neon, Sulphur_dioxide, Nitrogen, Silicate_vapour, Metallic_vapour, Oxygen
 EventClass_AtmosphereProperty | Enumeration:None, Rich, Thick, Thin, Hot
 EventClass_HasAtmosphericComposition | Boolean value, 1 = true, 0 = false
-EventClass_AtmosphereComposition | Floating point value : Not Searchable
-EventClass_PlanetComposition | Floating point value : Not Searchable
+EventClass_AtmosphereComposition | Dictionary Class (String,Double) : Not Searchable
+EventClass_PlanetComposition | Dictionary Class (String,Double) : Not Searchable
 EventClass_HasPlanetaryComposition | Boolean value, 1 = true, 0 = false
 EventClass_Volcanism | String value
 EventClass_VolcanismID | Enumeration:Unknown, None, Water_Magma, Sulphur_Dioxide_Magma, Ammonia_Magma, Methane_Magma, Nitrogen_Magma, Silicate_Magma, Metallic_Magma, Water_Geysers, Carbon_Dioxide_Geysers, Ammonia_Geysers, Methane_Geysers, Nitrogen_Geysers, Helium_Geysers, Silicate_Vapour_Geysers, Rocky_Magma
@@ -129,7 +129,7 @@ EventClass_IsLandable | Boolean value, 1 = true, 0 = false
 EventClass_nMassEM | Floating point value : Earths
 EventClass_nMassMM | Floating point value : Moons
 EventClass_HasMaterials | Boolean value, 1 = true, 0 = false
-EventClass_Materials | Floating point value : Not Searchable
+EventClass_Materials | Dictionary Class (String,Double) : Not Searchable
 EventClass_MaterialList | String value : List of materials, comma separated
 EventClass_ReserveLevel | Enumeration:None, Depleted, Low, Common, Major, Pristine
 EventClass_IsEDSMBody | Boolean value, 1 = true, 0 = false : Body loaded from ESDM
