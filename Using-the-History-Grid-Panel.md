@@ -69,5 +69,7 @@ Right click either on a previous selection or a entry and you will be presented 
 
 * Run Actions on this entry.  Re-run any actions that apply to this entry.
 
+* Show lines in system visited fore colour. In the deep and dark past, back in 2015, Cmdr Finwen highlighted systems which had known positions in this colour.  If this tick is off, systems with position are shown in normal grid fore colour therefore obeying the standard grid colour scheme.  If this tick is on, systems with position are shown in system visited fore colour. Systems without position are highlighted in red. Leave this off unless you want to go back to 2015!
+
 # Export
 Use the excel icon to export the current travel history data to a CSV file for spreadsheets like excel.
