@@ -87,27 +87,38 @@ Once you'd done a bit, please submit them back for inclusion!  Use discord to fi
 
 # Format strings
 
-You will see entries in c# or EDD Field builder format.  These show up due to {N} brackets or semicolons in the text.
+You will see entries in c# string format or EDD Field builder format.  These show up due to {N} brackets or semicolons in the text.
 
-c# format: Example is TravelHistoryFilter.Hours: "{0} hours" @
+## c# string format: 
 
-For C#, you need to keep the {N} entries in there (may be {0} {1} etc) but you may move them around to fix your translated text around them.
+These are strings in the format used by [[string.format|https://docs.microsoft.com/en-us/dotnet/api/system.string.format?view=net-5.0]]
 
-Field Builder format (1): Examples are:
+Examples are:
+ 
+TravelHistoryFilter.Hours: "{0} hours" @
+.Fine: " Fine {0:N0}" => "Bien {0:N0}" 
+
+You need to keep the {N:format} entries in as is (may be {0} {1} etc) but you may move them around to fix your translated text around them.
+
+## Field Builder format for non boolean values:
+
+Examples are:
 JournalEntry.Capacity: "Capacity:;;0.0" @
 JournalFuelScoop.Total: "Total:;t;0.0" @
 
 The format is:
 Prefix to item;Postfix to item;format control of item
 
-You need to respect this.  Put your translated text in the prefix/postfix parts.  Leave the format control generally alone.
+You need to respect this.  Put your translated text in the prefix/postfix parts.  Leave the format control alone as its control codes to tell the program how to format the item.  It will be the same for all languages.
 
-Field Builder format (2): Example are:
+## Field Builder format for booleans: 
+
+Example are:
+
 JournalEntry.NotLanded: "Not Landed;Landed" @
 JournalEntry.Wanted: ";(Wanted)" @
 
 The format is:
-
 Text if false;text is true
 
 Replace the text as appropriate.  The text may be blank, such as for the Wanted entry.
