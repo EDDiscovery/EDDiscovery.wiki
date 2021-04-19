@@ -33,7 +33,7 @@ Here you can configure:
    * Tick the console commander box 
    * You MUST log into Frontier CAPI to allow EDD to download journals for your commander from Frontier.  Otherwise, you will not see anything!
    * Click on any other option to send this data to other services
-   * See https://youtu.be/frG6lBAiLcg
+   * See the video on 12.0 at https://youtu.be/frG6lBAiLcg
 
 * EDDN Integration: Select if you want to send information to the EDDN network (which you probably do if you like using EDDB etc since they rely on our data feeds)
 
