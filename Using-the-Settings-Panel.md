@@ -15,19 +15,37 @@ You can manually delete a commander. Note if a new journal file is scanned and i
 
 Clicking on Edit or Add will take you to the settings screen
 
-[[/images/ejKb07u.png|]]
+[[/panelimages/commandersettings.png|]]
 
 Here you can configure:
 
-* Override Journal Location: You should normally leave the journal location blank. This means it will use the standard journal location to pick up commander information.  You should only fill this in if EDD is running on a second computer, and you need to point EDD at a share so it can see the journal files on the Elite computer.
+* Commander Name: Only if you are adding a new commander. 
 
-* EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
+   * For PC users, commanders are normally automatically found by reading the journal records, so you don't normally add them manually. Only if you are running EDD on a second PC where you want that PC to read journals from the Elite PC would you manually add a commander, with the same name as your game account.
+   * For Console commanders, you would use this to give an EDD specific name to the commander, see below
+
+* Journal Location: PC users only. You should normally leave the journal location set to the default saved games folder. You should only change this if EDD is running on a second computer, and you need to point EDD at a share so it can see the journal files on the Elite computer.
+
+* Console Commander.  This is only clickable on adding a new commander. To make a console commander (one which works with your XBOX or PS account):
+
+   * First make a new commander (Add commander above)
+   * Give the commander a name (name does not have to be synchronised with the account name), 
+   * Tick the console commander box 
+   * You MUST log into Frontier CAPI to allow EDD to download journals for your commander from Frontier.  Otherwise, you will not see anything!
+   * Click on any other option to send this data to other services
 
 * EDDN Integration: Select if you want to send information to the EDDN network (which you probably do if you like using EDDB etc since they rely on our data feeds)
 
-* IGAU Integration: If you want to automatically send codex information to IGAU, you need to tick the box to allow this data to be sent.
+* EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
 
 * Inara Integration: To integrate EDD with [[Inara|Inara integration with EDDiscovery]], fill out this section. 
+
+* Frontier Companion API Integration.  See the 12.0 release video. For PC users, Login to allow EDD to download the market data on a station automatically on docking.  For Console users, Login to allow EDD to download your journals from Frontier.
+
+* ED Astro Integration: If you want to automatically send FSS information to ED Astro, you need to tick the box to allow this data to be sent (not shown as new).
+
+* IGAU Integration: If you want to automatically send codex information to IGAU, you need to tick the box to allow this data to be sent.
+
 
 * Commander specific options.  Where your home system is, where to open the map map on, the default zoom of the map, and the default colour to use for 3d map route traces.
 
