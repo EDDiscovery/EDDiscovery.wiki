@@ -25,9 +25,11 @@ Problems running it? Crashing? Too much Memory? See the [[FAQ|FAQ]] and [[Reduce
 
 You play Elite Dangerous and have heard of EDDiscovery - and ended up here.  So what _is_ it?  
   
-In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc. Before Elite Dangerous 2.2 it could only track travel, now with 2.2+, EDDiscovery tracks much more! It can now log other data such as rank, commodities, materials, scans and all host of other data.
+In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc. 
 
-EDD works on the PC.  Unfortunately Frontier does not or cannot support the API required on XBOX or PS4 to output journal entries to the PC for us to use.  MAC support was withdrawn due to lack of users, and now is not supported by Frontier.  It does also work with Linux using Mono with some features removed (such as audio).
+EDD works on the PC.  You can install it on your Elite PC, or on another laptop and use a share to obtain journal information from your Elite PC.  For Console commanders, you can run it on a laptop and configure it to download journal information from the Frontier servers (see See [[Settings Panel|Using the Settings Panel]]).
+
+EDD also works (with limitations) on Linux using Mono (see [[Linux and EDD|Linux and EDD]])
 
 EDDiscovery gives you the following major features:
 
@@ -38,6 +40,7 @@ EDDiscovery gives you the following major features:
 * [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
 * [[2D map|Using the 2D Map]] 
 * [[Roccat Style grid/Web browser support|EDD-Web-Server-(Roccat-Style-Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
+* From 12.0, we support Console Players by downloading the journal information from Frontier servers. See [[Settings Panel|Using the Settings Panel]]
 
 EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you the ability to:
 
