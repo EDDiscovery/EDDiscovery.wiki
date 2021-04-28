@@ -29,7 +29,7 @@ git submodule init
 git submodule update
 ```
 
-Check the remote points by git remove -v . You should have an upstream (to eddiscovery) and origin (to you).
+Check the remote points by git remote -v . You should have an upstream (to eddiscovery) and origin (to you).
 
 
 # Git Direct checkout for just building
