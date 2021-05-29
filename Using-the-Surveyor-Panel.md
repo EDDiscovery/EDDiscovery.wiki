@@ -6,7 +6,11 @@ Overlay it over ED for up to date survey information as you scan bodies.
 
 IUse right click to configure what bodies are shown, you can select to see terraforms, water worlds, etc. You can also make it auto hide when your not in cockpit view.  And also double check EDSM for information on the system.
 
-The first scan line shows 
+The first scan line shows the total number of bodies scanned (with a /N if the program is told how many should be there by Elite), plus the total value of all bodes in the system (not just the ones shown).
+
+A list of bodies follows, selected by your criteria.
+
+then the ^^ N line shows the total value of the bodies listed by your criteria.
 
 ### FSS Signals (from 11.10+)
 
