@@ -1,6 +1,6 @@
 EDD may run on a MAC, with reservations.  No speech is available. Some UI elements may be a little different.
 
-This page is awaiting confirmation that it works.
+Note, user kouwei32 has confirmed that the script builds a native x86 Mono executable for macOS Mojave and earlier Mac systems, to allow windows.forms to work properly. windows forms does not work in x64 bit, so this won't work on versions Catalina or later.
 
 # Building EDD on Mac
 
@@ -18,8 +18,8 @@ cd EDDiscovery
 git submodule init
 git submodule update
 nuget restore
-chmod /x+ monobuild
-./monobuild
+chmod /x+ monobuildmac
+./monobuildmac
 cd EDDiscovery/bin/Release
 mono --debug EDDiscovery.exe
 ```
