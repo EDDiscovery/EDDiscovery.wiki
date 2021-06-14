@@ -57,7 +57,7 @@ Right click either on a previous selection or a entry and you will be presented 
 
 * Move Entries to another Commander: **Advanced**. Move the entry to another commander.  Not recommended now, since ED Discovery 2.2, but retained to support older entries from 2.1 and before.
 
-* Add To: Add system or systems to one of the trilateration dialogs or to the routing page
+* Add To: Add system or systems to one of the trilateration dialogs or to the routing page.  This will send it to child panels of this history grid. This will only work with the primary history grid, or if a history grid is inside another splitter/grid and it has applicable types of panels also inside that splitter/grid.
 
 * View On EDSM: Open a web page on this system
 
