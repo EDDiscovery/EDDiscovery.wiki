@@ -1,5 +1,7 @@
 EDD 11.0+ supports a web server.  This can serve pages to your tablet or laptop.
 
+Note from 12.1+ you will need a browser which supports javascript ES6 standard. [Check Compatibility here](https://caniuse.com/?search=es6)
+
 Enable this feature in [[Settings|Using the Settings Panel]].
 
 This feature has been tested in Windows/Chrome, Windows/Firefox, Android Chrome.  
@@ -75,3 +77,12 @@ This shows the status icons and action buttons from the status page, but larger,
 You can target wingman 1 to 3, target the wingman's target, and target his next system.  These appear only when in wing.
 
 [[/images/sca5CD9.png|]]
+
+# Scan Display (12.1+)
+Display the same image as the scan panel
+
+# Scan Grid Display (12.1+)
+Display the same grid of star data as the scan grid panel
+
+
+
