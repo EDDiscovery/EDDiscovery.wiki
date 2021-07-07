@@ -5,6 +5,8 @@
 
 DLLs are loaded from the appdata's DLL folder (%%LOCALAPPDATA%% \ programname \DLL).  You can remove the DLL either by deleting the action pack that it came with, deleting all files in this folder, or using [[Safe Mode|Safe Mode]] to delete all DLLs.
 
+You can disable DLLs by using settings | DLL Permissions, or use Admin | DLL permissions menu.
+
 Any new DLLS loaded by EDD/EDDLite are confirmed for use by a pop up dialog asking the user if it is safe to use them. Users must be aware of where the DLL comes from and use their own judgement if to use it.
 
 # DLL Demonstration
