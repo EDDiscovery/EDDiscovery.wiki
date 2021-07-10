@@ -12,11 +12,11 @@ There may be rendering issues on other browsers or on other hardware.  Browsers 
 
 By default web server is off.  To enable, go to the settings page, and enable it with the enable box inside the web server section.
 
-EDD will ask you if you wish to open the windows firewall to allow this feature to work.  To enable EDD to serve webpages, we need to ask windows for permission to serve on the port selected, and to open a firewall rule to allow the port to pass through the firewall.  
+EDD will ask you if you wish to open the windows firewall to allow this feature to work.  To enable EDD to serve webpages, we need to ask windows for permission for EDD to accept connections on the port selected. To do this, we need to add a firewall rule to tell the firewall that its okay to pass a connection from an external device to EDD.
 
 You only need to do this once per port number.  If your running as a normal user windows will ask you for the password of the admin/superuser to allow the operation to complete.
 
-If EDD webserver is not working, or working only on the PC but not from a tablet, its because the firewall rule has not been set up.  EDD can configure the windows firewall.  If you are running another type of firewall you'll have to do this manually.  Set up a inbound rule to allow TCP traffic on the port number to go to EDD.
+If EDD webserver is not working, or working only on the PC but not from a tablet, its because the firewall rule has not been set up.  EDD can configure the standard windows firewall installed on PC itself.  If you are running another type of firewall you'll have to do this manually.  Set up a inbound rule to allow TCP traffic on the port number to go to EDD.
 
 Use the test button to see if the configuration is successful. This will open a browser window which EDD should serve web pages to.
 
