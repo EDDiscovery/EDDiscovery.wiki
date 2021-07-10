@@ -12,19 +12,19 @@ There may be rendering issues on other browsers or on other hardware.  Browsers 
 
 By default web server is off.  To enable, go to the settings page, and enable it with the enable box inside the web server section.
 
-EDD will ask you if you wish to open the windows firewall to allow this feature to work.  To enable EDD to serve webpages, we need to ask windows for permission for EDD to accept connections on the port selected. To do this, we need to add a firewall rule to tell the firewall that its okay to pass a connection from an external device to EDD.
+EDD will ask you if you wish to set up a windows firewall rule to allow this feature to work.  By default, without this rule, EDD won't see connections from external devices to your PC, as the firewall will block them.  You only need to do this once per port number.  Once you've done it on a particular port number, you don't need to repeat it again.
 
-You only need to do this once per port number.  If your running as a normal user windows will ask you for the password of the admin/superuser to allow the operation to complete.
+his has been tested to work on windows 10 in both normal user mode and as an administrator.  If your running as a normal user windows will ask you for the password of the admin/superuser to allow the operation to complete.  T
 
-If EDD webserver is not working, or working only on the PC but not from a tablet, its because the firewall rule has not been set up.  EDD can configure the standard windows firewall installed on PC itself.  If you are running another type of firewall you'll have to do this manually.  Set up a inbound rule to allow TCP traffic on the port number to go to EDD.
+EDD will then add the firewall rule to windows allowing TCP connections to EDD on the port specified.
 
-Use the test button to see if the configuration is successful. This will open a browser window which EDD should serve web pages to.
+If you are running another type of firewall you'll have to do this manually.  Set up a inbound rule to allow TCP traffic on the port number to go to EDD.
 
-This has been tested to work on windows 10 in both normal user mode and as an administrator.
+If EDD webserver is not working from a tablet, its because the firewall rule has not been set up and the program is not seeing the TCP connection.
 
 If you previously used the webserver on a port in administrator mode, and now want to use it in normal user mode, you will have to change the port number to make EDD retry the above procedure.
 
-For the grid buttons to work, you must be running EDD on the same computer as Elite, and you must have keybindings set up for each function you want to use on the grid.  Even if you normally have a joystick to do that function (say deploy hardpoints) you need a key also bound to that function. EDD will read your keybinding file for configuration so it knows which key to press.
+For the grid buttons to work, you must be running EDD on the same computer as Elite, and you must have Elite control bindings have a keyboard key assigned for each function you want to use on the grid.  If you normally have a joystick to do that function (say deploy hardpoints) you need a key also bound to that function. EDD will read your keybinding file for configuration so it knows which key to press.
 
 # Journal Page
 This shows the journal view and the current status (like the system info panel).
@@ -84,5 +84,9 @@ Display the same image as the scan panel
 # Scan Grid Display (12.1+)
 Display the same grid of star data as the scan grid panel
 
+# Text Display (12.1+)
+Shows the recent texts
 
+# Mission Lists (12.1+)
+Shows the list of current and past missions.
 
