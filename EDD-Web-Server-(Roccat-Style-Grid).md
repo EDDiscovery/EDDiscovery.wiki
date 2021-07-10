@@ -10,7 +10,7 @@ There may be rendering issues on other browsers or on other hardware.  Browsers 
 
 # Turning On Web Server
 
-By default web server is off.  To enable, click the enable check box.
+By default web server is off.  To enable, go to the settings page, and enable it with the enable box inside the web server section.
 
 EDD will ask you if you wish to open the windows firewall to allow this feature to work.  To enable EDD to serve webpages, we need to ask windows for permission to serve on the port selected, and to open a firewall rule to allow the port to pass through the firewall.  
 
