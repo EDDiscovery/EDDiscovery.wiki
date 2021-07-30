@@ -34,6 +34,10 @@ Current Stats:
 
 * [[Factions panel|Using the Factions Panel]]
 
+* [[Suits and Weapons panel|Using the Suits and Weapons Panel]]
+
+* [[Micro Resources panel|Using the Micro Resources Panel]]
+
 Data From where you've been:
 
 * [[Market Data|Using the Market Data Panel]]
