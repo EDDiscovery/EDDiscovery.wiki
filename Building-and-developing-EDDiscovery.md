@@ -47,7 +47,7 @@ An alternative is use the git desktop app and it will do the above work for you.
 
 # Building in Windows
 
-To build EDD, install visual studio community editions (2017,2019 at this point in March 2020) with c# as one of the options. Open the .sln file you will find in the eddiscovery folder.  
+To build EDD, install visual studio community editions (2019 at this point in Sept 2021) with c# as one of the options. Open the .sln file you will find in the eddiscovery folder.  
 
 EDDiscovery should be the startup project. Right click on it if its not and select "Set as startup project"
 
