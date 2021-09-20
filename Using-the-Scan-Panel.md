@@ -76,7 +76,7 @@ On the left of each moon/planet is shown icons showing the state of the body:
 
 * [[/images/Volcanism.png|]] If a planet has Volcanism
 
-* [[/images/HighValue.png|]] If a planet has an estimated value (configurable via the $ button)
+* [[/images/HighValue.png|]] If a planet has high estimated value (value configurable via the $ button)
 
 * [[/images/Signals.png|]] If a planet has signals
 
