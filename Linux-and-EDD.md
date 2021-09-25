@@ -26,7 +26,7 @@ git submodule update
 nuget restore
 chmod /x+ monobuild
 ./monobuild
-cd EDDiscovery/bin/Release
+cd EDDiscovery/bin/Debug
 mono --debug EDDiscovery.exe
 ```
 
