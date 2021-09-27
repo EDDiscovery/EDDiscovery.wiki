@@ -21,6 +21,7 @@ Then check out EDD, in your home folder:
 ```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
 cd EDDiscovery
+git checkout master
 git submodule init
 git submodule update
 nuget restore
@@ -31,4 +32,12 @@ mono --debug EDDiscovery.exe
 ```
 
 The appfolder is present under ~/.local/share/EDDiscovery
+
+# Updating to the latest master tip
+
+cd EDDiscovery
+git fetch
+git checkout master
+git pull
+git submodule update
 
