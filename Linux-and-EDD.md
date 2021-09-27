@@ -35,9 +35,11 @@ The appfolder is present under ~/.local/share/EDDiscovery
 
 # Updating to the latest master tip
 
+```
 cd EDDiscovery
 git fetch
 git checkout master
 git pull
 git submodule update
+```
 
