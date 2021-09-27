@@ -42,4 +42,9 @@ git checkout master
 git pull
 git submodule update
 ```
+# Known issues
+
+* Sorting always sorts alphabetically - this is a MONO issue
+* Moving the tabs around makes them disapear - obv a difference between windows and MONO.
+
 
