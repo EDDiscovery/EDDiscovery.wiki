@@ -1,4 +1,12 @@
-EDD will run in Linux, with reservations.  No speech is available. Some UI elements may be a little different.
+EDD will run in Linux, with reservations.  
+
+# Known issues
+
+* Sorting always sorts alphabetically - this is a MONO issue as the sort comparitor is not being called.
+* Moving the tabs around makes them disappear - obv a difference between windows and MONO adding/removing controls
+* No speech is available. 
+* No web browers are available (SPANSH EDSM etc)
+* Some UI elements may be a little different in visual appearance.
 
 [[/images/oFnc39M.png|]]
 
@@ -42,9 +50,4 @@ git checkout master
 git pull
 git submodule update
 ```
-# Known issues
-
-* Sorting always sorts alphabetically - this is a MONO issue
-* Moving the tabs around makes them disapear - obv a difference between windows and MONO.
-
 
