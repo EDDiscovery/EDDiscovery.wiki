@@ -1,5 +1,7 @@
 EDD will run in Linux, with reservations.  
 
+[[/images/oFnc39M.png|]]
+
 # Known issues
 
 * Sorting always sorts alphabetically - this is a MONO issue as the sort comparitor is not being called.
@@ -7,8 +9,6 @@ EDD will run in Linux, with reservations.
 * No speech is available. 
 * No web browers are available (SPANSH EDSM etc)
 * Some UI elements may be a little different in visual appearance.
-
-[[/images/oFnc39M.png|]]
 
 # Building EDD on Linux.
 
