@@ -25,9 +25,15 @@ sudo apt install mono-complete
 sudo apt install nuget
 ```
 
-Then check out EDD, in your home folder:
+Then check out EDD using GIT, in your home folder:
 ```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
+```
+
+Or you can just grab the source code and unzip it into the folder ~/EDDiscovery made by you.
+
+Once you have the source code in the ~/EDDiscovery folder, do:
+```
 cd EDDiscovery
 git checkout master
 git submodule init
