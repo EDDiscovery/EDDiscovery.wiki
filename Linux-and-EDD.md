@@ -9,6 +9,7 @@ EDD will run in Linux, with reservations.
 * No speech is available. 
 * No web browers are available (SPANSH EDSM etc)
 * Some UI elements may be a little different in visual appearance.
+* Reordering tabs in main window is disabled as it does not work reliably.
 
 # Building EDD on Linux.
 
