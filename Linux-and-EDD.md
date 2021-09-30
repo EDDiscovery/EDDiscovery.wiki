@@ -15,8 +15,17 @@ EDD will run in Linux, with reservations.
 
 You need Mono, which is a c# solution for Linux.
 
-From https://www.mono-project.com/download/stable/#download-lin-debian is instructions on how to do this, for Debian. Instructions for other Linuxes are present on this page.
+From https://www.mono-project.com/download/stable/#download-lin-debian is instructions on how to do this for lots of different distributions. Instructions for other Linuxes are present on this page.
 
+Ubutu 20.04 +:
+```
+sudo apt install gnupg ca-certificates
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb https://download.mono-project.com/repo/ubuntu stable-focal main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
+sudo apt update
+```
+
+Debian 10:
 ```
 sudo apt update
 sudo apt install apt-transport-https dirmngr gnupg ca-certificates
@@ -24,6 +33,14 @@ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328
 echo "deb https://download.mono-project.com/repo/debian stable-buster main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
 sudo apt install mono-complete
 sudo apt install nuget
+```
+Raspbian 10:
+```
+sudo apt install apt-transport-https dirmngr gnupg ca-certificates
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
+echo "deb https://download.mono-project.com/repo/debian stable-raspbianbuster main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
+sudo apt update
+
 ```
 
 Then check out EDD using GIT, in your home folder:
