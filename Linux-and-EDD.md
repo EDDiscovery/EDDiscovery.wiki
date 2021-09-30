@@ -30,7 +30,7 @@ Then check out EDD using GIT, in your home folder:
 git clone https://github.com/EDDiscovery/EDDiscovery.git
 ```
 
-Or you can just grab the source code from either the tip, or a specific release, and unzip it into the folder ~/EDDiscovery made by you.
+Or you can just grab the source code from either the tip, or a specific release, from github.com and unzip it into the folder ~/EDDiscovery made by you.
 
 Once you have the source code in the ~/EDDiscovery folder, do:
 ```
