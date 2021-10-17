@@ -27,6 +27,7 @@ You can select what is shown by using the toolbar along the top:
   * Show Hab zone markers - planets in the hab zone (and are not in a barycentre) are shown with a green background
 
   * Show star class
+ Star class is reported as StarType (A,M etc) Star Subclass and Luminosity class (
 
   * Show planet class
 
