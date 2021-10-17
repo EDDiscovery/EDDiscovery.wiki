@@ -28,7 +28,7 @@ You can select what is shown by using the toolbar along the top:
 
   * Show star class. Star class is reported as StarType (A,M etc) Star Subclass and Luminosity class (M 2 Va for example)
 
-  * Show planet class. Planet class, one of "MR" Metal Rich,"HMC" High Metal Content,"R" Rocky,"I" Icy,"R+I" Rocky and Icy,"E" Earthlike,"W" Water World,"A" Ammonia,"WG" Water Giant,"WGL" Water Giant with Life,"GWL" Gas Giant with Water based life,"GAL" Gas Giant with Ammonia based Life,"S-I","S-II","S-III","S-IV","S-V", (all Sudarsky types Gas giants), "HRG" Helium Rich Giant,"HG" Helium Gas Giant
+  * Show planet class. One of the following: "MR" Metal Rich, "HMC" High Metal Content, "R" Rocky, "I" Icy, "R+I" Rocky and Icy, "E" Earthlike, "W" Water World, "A" Ammonia, "WG" Water Giant, "WGL" Water Giant with Life, "GWL" Gas Giant with Water based life, "GAL" Gas Giant with Ammonia based Life, "S-I","S-II","S-III","S-IV","S-V" (all Sudarsky types Gas giants), "HRG" Helium Rich Giant, "HG" Helium Gas Giant
 
   * Show distance of body to start point
 
