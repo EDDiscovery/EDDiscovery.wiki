@@ -47,12 +47,14 @@ sudo apt install nuget
 
 ```
 
-Then check out EDD using GIT, in your home folder:
+**We recommend** that you grab the source code a specific release in github.com and unzip it into the folder ~/EDDiscovery made by you.
+
+You can check it out from the repo using GIT, but the master may be in development so may not work.
+
 ```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
 ```
 
-Or you can just grab the source code from either the tip, or a specific release, from github.com and unzip it into the folder ~/EDDiscovery made by you.
 
 Once you have the source code in the ~/EDDiscovery folder, do:
 ```
