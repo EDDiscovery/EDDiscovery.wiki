@@ -47,19 +47,12 @@ sudo apt install nuget
 
 ```
 
-**We recommend** that you grab the source code a specific release in github.com and unzip it into the folder ~/EDDiscovery made by you.
-
-You can check it out from the repo using GIT, but the master may be in development so may not work.
+Check out the source code using GIT. Try and use a commit associated with a release, as the master may be in development so may not work.
 
 ```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
-```
-
-
-Once you have the source code in the ~/EDDiscovery folder, do:
-```
 cd EDDiscovery
-git checkout master
+git checkout <master or commit>
 git submodule init
 git submodule update
 nuget restore
