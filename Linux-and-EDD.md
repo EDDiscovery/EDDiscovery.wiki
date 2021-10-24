@@ -47,7 +47,7 @@ sudo apt install nuget
 
 ```
 
-Check out the source code using GIT. Try and use a commit associated with a release, as the master may be in development so may not work.
+Check out the source code using GIT. **Try and use a commit associated with a release**, as the master may be in development so may not work.
 
 ```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
