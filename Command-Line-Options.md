@@ -52,31 +52,25 @@ Switch to this profile on startup. Use quotes if name has spaces.
 
 # Advanced User
 
-* `-Appfolder <name/path>`
+* `-Appfolder <path to folder> | <folder name>`
 
-  Use this folder instead of `%LOCALAPPDATA%\EDDiscovery` (where `%LOCALAPPDATA%` is usually `C:\Users\%USERNAME%\AppData\Local`) for the application data folder.
+  If <path to folder> is given (denoted by using a full path, ie. c:\data\subfolder) then use this folder instead of `%LOCALAPPDATA%\EDDiscovery` (where `%LOCALAPPDATA%` is usually `C:\Users\%USERNAME%\AppData\Local`) for the application data folder.
 
-  If a directory name only is supplied, it is stored in `%LOCALAPPDATA%\<name>`.  If a full path is given, it is stored there.
-
-  Ignored if -Portable is given.
-
-  This is useful for debug use, to start a clean ED session while keeping your old data.
+  If a folder name only is supplied (denoted by not having a full path), it is stored in `%LOCALAPPDATA%\<name>`. This is useful for debug use, to start a clean ED session while keeping your old data.
 
   Not needed for multi commander use.
 
   Example: `-Appfolder data1`
 
-* `-Userdbpath <folder path>`
+* `-Userdbpath <path and file name>`
 
-  Use this path for the user data base instead of the default application data folder.
-
-  This allows the db to be stored somewhere else that the application data folder.  Useful if your SSD is small.
+  Use this path and file for the user db, an example is "c:\userdata\edduser.sqlite". This allows the db to be stored somewhere else that the application data folder.  Useful if your SSD is small.
 
   Note dboptions.txt uses this as part of the safe mode system to move databases around.
 
-* `-Systemsdbpath <folder path>`
+* `-Systemsdbpath <path and file name>`
 
-  Use this path for the systems data base instead of the default application data folder.
+  Use this path and file for the system db, an example is "c:\userdata\eddsystem.sqlite". This allows the db to be stored somewhere else that the application data folder.  
 
   Note dboptions.txt uses this as part of the safe mode system to move databases around.
 
