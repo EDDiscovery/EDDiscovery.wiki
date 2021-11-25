@@ -2,7 +2,7 @@ The history grid present a list of events entries.  Each event is named, given a
 
 The grid consists of the following columns:
 
-* Time: (either Game time, UTC or Local Time, set this up [[using the settings page|Using the Settings Page]].
+* Time: (either Game time, UTC or Local Time, set this up [[using the settings page|Using the Settings Panel]].
 * Event: Icons describing the event, plus other icons for start/stop journey, Map entry colour, etc
 * Description: short description of the event
 * Information: more detailed information about the event
@@ -72,4 +72,4 @@ Right click either on a previous selection or a entry and you will be presented 
 * Show lines in system visited fore colour. In the deep and dark past, back in 2015, Cmdr Finwen highlighted systems which had known positions in this colour.  If this tick is off, systems with position are shown in normal grid fore colour therefore obeying the standard grid colour scheme.  If this tick is on, systems with position are shown in system visited fore colour. Systems without position are highlighted in red. Leave this off unless you want to go back to 2015!
 
 # Export
-Use the excel icon to export the current travel history data to a CSV file for spreadsheets like excel.
+Use the export icon to export the current travel history data (from 15.0, scans as well) to a CSV file for spreadsheets like excel.
