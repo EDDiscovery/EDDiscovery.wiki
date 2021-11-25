@@ -40,7 +40,7 @@ You can select what is shown by using the toolbar along the top:
 
 * [[/images/HighValue.png|]] Configure value limit for the $ value icon
 
-* [[/images/Excel.png|]] Export to Excel: Output data in an CSV output for excel etc.
+* [[/images/Excel.png|]] Export: Output body data to a file
 
 The toolbar can be hidden by rolling it up - use the pin on the right.
 
