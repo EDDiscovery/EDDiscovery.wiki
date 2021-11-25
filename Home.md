@@ -16,8 +16,6 @@ For the adventurous, you can find out how to [[Build EDDiscovery yourself|Buildi
 
 Quick link for panel help is [[here|Using Panels]].
 
-Want to use EDMC plugins?  See [[EDMC-EDD|https://github.com/EDDiscovery/EDD-EDMC/wiki]] for details!
-
 # Troubleshooting
 Problems running it? Crashing? Too much Memory? See the [[FAQ|FAQ]] and [[Reduce Memory Usage|Reducing memory usage]]
 
