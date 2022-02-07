@@ -7,6 +7,8 @@ There are four WebView Panels for each of the major web sites in the EDCD system
 
 These panels shows you the web page for the system which the travel history cursor (or Journal/star list if your using splitters/grids) is pointing at.
 
+**It is strongly advised to download [Microsoft WebView 2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) (standalone or bootstrapper) and install it to provide a better web experience**. Otherwise EDD will have to use IE11 as its default browser and various sites will not work correctly. 
+
 An example below of the EDSM panel:
 
 [[/images/hUGWTvT.png|EDSM Panel]]
