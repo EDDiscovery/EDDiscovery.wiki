@@ -63,6 +63,7 @@ EDDiscovery integrates with our partner Elite 3rd party developer tools:
 * [[ED Shipyard|ED Shipyard integration with EDDiscovery]]
 * [ED Astro](https://edastro.com)
 * [[EDDN Network|EDDN-Integration-with-EDDiscovery]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, EDDB, etc). 
+* Cannon community.
 
 Use [[the Settings Panel|Using the Settings Panel]] to configure these options.
 
