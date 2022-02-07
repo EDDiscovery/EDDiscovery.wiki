@@ -68,6 +68,8 @@ Scans and Stars:
 
 * [[Local 3D Map|Using the Local 3d Map]]
 
+* [[Organic Scans|Using the Organic Scans]]
+
 * [[Trilateration|Using the Trilateration Panel]]
 
 * [[EDSM Panel|Using the WebView Panels]]
