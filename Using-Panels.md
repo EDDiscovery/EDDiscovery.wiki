@@ -64,9 +64,9 @@ Scans and Stars:
 
 * [[Estimated Exploration Values|Using the Estimated Exploration Values Panel]]
 
-* [[Map panel|Using the Map Panel]]
+* [[3D Map|Using the 3D Map]]
 
-* [[Plot panel|Using the Plot Panel]]
+* [[Local 3D Map|Using the Local 3d Map]]
 
 * [[Trilateration|Using the Trilateration Panel]]
 
