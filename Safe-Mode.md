@@ -1,4 +1,6 @@
-Safe mode is entered by holding <kbd>Shift</kbd> down as you launch EDDiscovery. From here, you can:
+Safe mode is entered by holding <kbd>Shift</kbd> down as you launch EDDiscovery, or there is a button on the settings page to access it. 
+
+From here, you can:
 
 * Reset the theme back to windows default (-notheme option)
 * Reset the window positions back to windows default (-norepositionwindow)
