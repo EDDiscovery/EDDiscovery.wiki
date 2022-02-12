@@ -8,6 +8,7 @@ Safe mode is entered by holding <kbd>Shift</kbd> down as you launch EDDiscovery.
 * Reset the language back to english - use this if the language pack you are using has errors which cause program crash.
 
 * [[Move the databases|Move databases]] to another location
+* Remove all journal entries keeping all user settings (15.0)
 * Rebuild the system database (does not effect user settings)
 
 * Run the program
