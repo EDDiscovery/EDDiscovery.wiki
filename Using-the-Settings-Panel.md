@@ -1,6 +1,6 @@
 The settings panel configures operation of EDDiscovery.
 
-[[/images/Vaw6TI9.png|Settings page]]
+[[panelimages/settings.png|Settings Page]]
 
 The page is split into the following sections.
 
@@ -19,7 +19,7 @@ Clicking on Edit or Add will take you to the settings screen
 
 Here you can configure:
 
-* Commander Name: Only if you are adding a new commander. 
+* Commander Name: Only if you are adding a new commander.
 
    * For PC users, commanders are normally automatically found by reading the journal records, found in c:\Users\<user>\Saved Games\.., so you don't normally add them manually. Only if you are running EDD on a second PC where you want that PC to read journals from the Elite PC would you manually add a commander, with the same name as your game account.
    * For Console commanders, you would use this to give an EDD specific name to the commander, see below
@@ -29,8 +29,8 @@ Here you can configure:
 * Console Commander.  This is only clickable on adding a new commander. To make a console commander (one which works with your XBOX or PS account):
 
    * First make a new commander (Add commander above)
-   * Give the commander a name (name does not have to be synchronised with the account name), 
-   * Tick the console commander box 
+   * Give the commander a name (name does not have to be synchronised with the account name),
+   * Tick the console commander box
    * You MUST log into Frontier CAPI to allow EDD to download journals for your commander from Frontier.  Otherwise, you will not see anything!
    * Click on any other option to send this data to other services
    * See the video on 12.0 at https://youtu.be/frG6lBAiLcg
@@ -39,7 +39,7 @@ Here you can configure:
 
 * EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
 
-* Inara Integration: To integrate EDD with [[Inara|Inara integration with EDDiscovery]], fill out this section. 
+* Inara Integration: To integrate EDD with [[Inara|Inara integration with EDDiscovery]], fill out this section.
 
 * Frontier Companion API Integration.  See the 12.0 release video. For PC users, Login to allow EDD to download the market data on a station automatically on docking.  For Console users, Login to allow EDD to download your journals from Frontier.
 
@@ -76,7 +76,7 @@ See [[configuring ED theme|Configuring the look of EDDiscovery]] for how to chan
 
 # EDSM Control
 
-Downloading data from this service for star database takes bandwidth and disk space.  Here you can limit this.  
+Downloading data from this service for star database takes bandwidth and disk space.  Here you can limit this.
 
 * Turn on/off star data download : If disabled, no EDSM downloads takes place
 

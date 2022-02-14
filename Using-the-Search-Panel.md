@@ -26,7 +26,7 @@ Right clicking allows you go to the system on EDSM, go to it on the 3dMap, view 
 
 [[/panelimages/searchscans.png|Scan Finder]]
 
-You can search your history for places where a scan has a certain property.  
+You can search your history for places where a scan has a certain property.
 
 The drop down selector next to Find gives you a prepared set of conditions to check from. Or you build the expression by adding new items using the + key, and setting the condition using the logical drop down box (And).
 
