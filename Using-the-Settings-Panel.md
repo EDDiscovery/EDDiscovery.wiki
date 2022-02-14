@@ -105,6 +105,8 @@ Use to select another EDD language.  Note not all languages have everything tran
 * You can set permissions on DLL, revoking or adding them using the permissions button
 * You can configure a DLL (if it supports a configuration interface) by using the Configure button.
 
+See [[DLL Support|3rd Party DLL Support]] 
+
 # Advanced
 
 Active the [[Safe Mode|safe mode]] screen to allow special operations.
