@@ -4,6 +4,14 @@ EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
   EDD uses EDSM to obtain details on star systems.  It checks after each EDD start and downloads new star data from EDSM when required.  This is all done automatically.
 
+  Downloading data from this service for star database takes bandwidth and disk space. Here you can limit this.
+
+  *  Turn on/off star data download : If disabled, no EDSM downloads takes place
+
+  *  Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM. This will limit your disk space usage.
+
+  An example is to download the whole data from EDSM say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc.
+
   You can control the download of this data via the [[settings panel|Using the Settings Panel]] to limit data bandwidth used.
 
 * Sending your flight logs and other details to EDSM so you can see your progress on the EDSM website.
