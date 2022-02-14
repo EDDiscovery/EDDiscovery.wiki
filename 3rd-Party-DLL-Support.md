@@ -73,6 +73,12 @@ An EDD action script has passed a journal entry to the DLL
 
 EDD/EDDLite is terminating.
 
+* EDDConfig (V5)
+
+Called after Initialisation, with editit=false, it passes in a configuration string from EDD which was last saved (or "") and then saves the configuration string coming back from the function.  Also called with editit=true if the user has asked via the settings page for a configuration change.
+
+The string can be anything, JSON, discrete text etc.
+
 * Callbacks: RequestHistory(long index, bool isjid, out JournalEntry f) [EDD only]
 
 Request journal entry index (either 1..total records or the jid of the record) 
