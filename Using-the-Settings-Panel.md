@@ -100,6 +100,11 @@ An example is to download the whole data from EDSM say on Wifi then turn off the
 
 Use to select another EDD language.  Note not all languages have everything translated. See [[Translations|Translations]].
 
+# DLLs
+
+* You can set permissions on DLL, revoking or adding them using the permissions button
+* You can configure a DLL (if it supports a configuration interface) by using the Configure button.
+
 # Advanced
 
 Active the [[Safe Mode|safe mode]] screen to allow special operations.
