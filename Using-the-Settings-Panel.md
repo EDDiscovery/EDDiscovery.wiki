@@ -105,4 +105,4 @@ Use to select another EDD language.  Note not all languages have everything tran
 Active the [[Safe Mode|safe mode]] screen to allow special operations.
 
 # Screenshots
-See [[Screenshots|Screenshots]]
+See [[Screen Shots|Screen-shots]]
