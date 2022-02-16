@@ -2,13 +2,16 @@ Command Line Options.
 
 These are for advanced users only.  Use at own risk.
 
-Options are read from both the EDDiscovery command line and from:
-* Any option file included by the -optionfile <file> option given on the command line.  It will check in both the application install folder and the application data folder for this file if its just a file name.  If its a full path it will read it from that path.
-* options.txt if present and located in the same folder as the application install folder of EDDiscovery.exe
-* options.txt if present and located in the application data folder (default `%LOCALAPPDATA%\EDDiscovery`)
-* dboptions.txt if present and located in the application data folder - this is written by the program if you've moved the databases, so the user should not normally update this file.
+Options are read in this order:
+* Any option file included by the -optionfile <file> option given on the command line. It will check in the current folder, then if a file is a relative path, relative to the executable folder.
+* -Appfolder option on the command file
+* Any option file included by the -optionfile <file> option given on the command line. It will check in the current folder, then if a file is a relative path, relative to the application folder.
+* Any options*.txt located in the same folder as the application install folder of EDDiscovery.exe
+* Any options*.txt located in the application data folder (default `%LOCALAPPDATA%\EDDiscovery`)
+* Any dboptions*.txt located in the application data folder. This is written by the program if you've moved the databases, so the user should not normally update this file.
+* All other command line options
 
-Options are case insensitive.  In option files, don't include the '-' character in front of the option.
+Options are case insensitive.  In option files the '-' character is optional from 15.0, and must not be present in earlier versions.
 
 Command line options are as follows:
 
