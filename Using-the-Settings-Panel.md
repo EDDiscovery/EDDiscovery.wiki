@@ -56,7 +56,7 @@ See [[configuring ED theme|Configuring the look of EDDiscovery]] for how to chan
 
 # History Options
 
-* Number Rows Latest Entry Highest: By default 1 is the latest entry. If you prefer it the other way around, click this.
+* Number Rows by Date Ascending: By default 1 is the latest entry. If you prefer it the other way around, click this.
 
 * Display Game time instead of local time: Display UTC game time instead of your local time.
 
