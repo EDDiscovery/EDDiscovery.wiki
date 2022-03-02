@@ -32,7 +32,7 @@ Along the top of the screen are icons to configure and move around the galaxy ma
 
 ## Mouse and Keyboard Control
 
-See the [[3d map|Using the 3d map]].
+See the [[3d map|Using the 3d map#Mouse Control]].
 
 ## Galaxy Menu
 
@@ -66,6 +66,6 @@ Configure how your travel path is shown:
 
 ## Bookmarks
 
-See the [[3d map|Using the 3d map]].
+See the [[3d map|Using the 3d map#Bookmarks]].
 
  
