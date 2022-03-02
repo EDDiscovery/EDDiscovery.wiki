@@ -2,11 +2,9 @@ The menu options, accessible in all pages, is detailed below:
 
 # Tools
 
-* Settings : Go to the [[settings|Using the Settings Panel]] on the tab list, or if not present, make a settings tab and go to it. 
+* Settings : Go to the [[settings|Using the Settings Panel]] on the tab list, or if not present, make a settings tab and go to it.
 
-* Show 2D Maps: Show the [[2D Map|Using the 2D Map]]
-
-* Show 3D Maps: Show the [[3D Map|Using the 3D Map]]
+* Show Old 3D Maps: From 15.0, the old 3d map is accessed from here. This map will be removed in 15.1
 
 * Pop Outs: If you have pop outs you can't find on the screen due to transparency or are configured to not show in the task bar, use this to make them findable.
 
@@ -24,9 +22,7 @@ The menu options, accessible in all pages, is detailed below:
 
 * Rebuild System DB Indexes - use if you suspect the system DB has become corrupted, EDD is running slow, etc
 
-* Remove all DLL permissions.  Any DLLs that you use will need to be permitted again.
-
-* Update systems with unknown co-ordinates.  Scan through all the entries and try and match ones without co-ordinates (pre 2.1 stars) to EDSM data stored in the system DB
+* Update systems with unknown co-ordinates.  Scan through all the entries and try and match ones without co-ordinates (pre 2.1 stars) to EDSM data stored in the system DB or EDSM directly.
 
 * Show journal files directory of current commander: Open an explorer on the commanders journal files
 
@@ -54,13 +50,13 @@ The menu options, accessible in all pages, is detailed below:
 
 * EDDiscovery Video Help: Video help from youtube
 
-* GitHub: Open a web page on the EDDiscovery GIT Hub project.
+* Discord: EDD Discord, chat to us!
 
 * Frontier Forum thread: The main thread about EDDiscovery
 
-* Report Issue/ideas: GIT HUB problem reports page
+* Project Page: On GitHub
 
-* EDDiscovery chat on Discord: Where we natter
+* Report Issue/ideas: GIT HUB problem reports page
 
 * Check for new release: Rerun the release check (occurs at startup also)
 
