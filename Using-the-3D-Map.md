@@ -1,6 +1,6 @@
 The 3D Map shows a view of the galaxy with your travel history, EDSM known bodies, Marx known nebula and EDSM Stars.
 
-[[/panelimages/3dmap-1.png|]]
+[[/panelimages/3dmap1.png|]]
 
 The map is opened by using the panel selector (+) in either a tab or as a standalone panel.
 
@@ -86,7 +86,7 @@ If too many stars are loaded (see the Galaxy stars display limit) then the oldes
 
 ## Galaxy Menu
 
-[[/panelimages/3dmap-2.png|]]
+[[/panelimages/3dmap2.png|]]
 
 The menu allows you to control the look of the galaxy map.
 
