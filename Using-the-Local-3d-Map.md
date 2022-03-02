@@ -10,14 +10,16 @@ Note that if too many are open, EDD may exit suddenly due to the openGL graphics
 
 ## Use
 
-The local 3dmap shows you the galaxy.  You have two positions to control:
+The local 3dmap loads EDSM stars around your current position to the distance specified in the menu.
+
+You have two positions to control:
 
 * Eye position - where your eye/camera is
 * Lookat position - where your looking at
 
 These positions are shown on the bottom left (Lookat position, distance between eye and lookat in light years, eye position)
 
-You use the mouse and/or keyboard to change these positions.
+You use the mouse and/or keyboard to change these positions.  EDD remembers your lookat and eye position over shutdown so will open at the same position next time.  Use the home button to go to your current travel position.
 
 Along the top of the screen are icons to configure and move around the galaxy map:
 
