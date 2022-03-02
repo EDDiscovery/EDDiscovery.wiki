@@ -22,13 +22,13 @@ The following columns are defined:
 
 The drop down selectors allow you to filter the list by recipe, level and/or materials required (a recipe will be included if it uses any material selected in the filter, it does not need to have all its ingredients in the filter).
 
-When Use Cursor Position is checked the available materials are those that were available at the selected system in the [Main Travel Grid](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-History-Tab), when it is unchecked the most recent known list of materials is always used.
+When Use Cursor Position is checked the available materials are those that were available at the selected system in the [History Panel on the history tab](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-History-Tab), when it is unchecked the most recent known list of materials is always used.
 
 The Clear Wanted button will set the Wanted column to zero for all recipes.
 
 EDDiscovery operates as follows.  Given the total material resources, it works its way down the list, from top to bottom, and allocates the resources needed to fulfil your wanted total for each entry in turn.  It can either make all your wanted total, or if you don't have enough to make the wanted total, it makes as many as it can. In either case it uses up materials to do this.  It indicates in the available column how many it made. Then it moves to the next row and repeats the task.  Any lack of materials or usage of materials is shown in the notes column.
 
-Since materials are shared between synthesis, and they are done in order, it can run out at any point in the list.  
+Since materials are shared between synthesis, and they are done in order, it can run out at any point in the list.
 
 To allow you to prioritise some synthesis over others, you can left click and drag a synthesis up or down to re-order the list.  Move your top priority synthesis to the top of the list.
 

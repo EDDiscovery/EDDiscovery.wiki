@@ -18,4 +18,4 @@ A context menu (reachable by right-clicking on the shopping list) allows the fol
 
 * Use EDSM Data in System Availability - if checked the system availability will include planet data from EDSM, if not then only bodies you have personally scanned will be included.
 
-* Use Historic Material Counts - when checked the available materials are those that were available at the selected system in the [Main Travel Grid](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-History-Tab), when it is unchecked the most recent known list of materials is always used.
+* Use Historic Material Counts - when checked the available materials are those that were available at the selected system in the [History Panel on the history tab](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-History-Tab), when it is unchecked the most recent known list of materials is always used.
