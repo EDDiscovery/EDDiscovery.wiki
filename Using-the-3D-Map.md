@@ -17,7 +17,7 @@ The 3dmap shows you the galaxy.  You have two positions to control:
 
 These positions are shown on the bottom left (Lookat position, distance between eye and lookat in light years, eye position)
 
-You use the mouse and/or keyboard to change these positions.
+You use the mouse and/or keyboard to change these positions.  EDD remembers your lookat and eye position over shutdown so will open at the same position next time.  Use the home button to go to your current travel position.
 
 Along the top of the screen are icons to configure and move around the galaxy map:
 
