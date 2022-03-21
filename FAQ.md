@@ -1,6 +1,6 @@
 # Use an SDD to host EDD
 
-* For optimal performance with the system DB, containing many millions of stars, you should use an SDD to store it.  If your C: is an SDD and you use the standard installer, your good.  Or use the portable version and copy it to the SDD drive.
+* For optimal performance with the system DB, containing many millions of stars, you should use an SDD to store it.  If your C: is an SDD and you use the standard installer, you're good.  Or use the portable version and copy it to the SDD drive.
 
 If your putting the program on a Hard Disk Drive (not an SDD), select a smaller area of the galaxy to load, say just the bubble to start with. 
 
@@ -36,3 +36,5 @@ If your putting the program on a Hard Disk Drive (not an SDD), select a smaller 
 # Voice Recognition Not working?
 See [[Free Voice Control|Free Voice Control]] for tips on how to configure windows to make it work with voice recognition.
 
+# Using Windows 7?
+Inara upload won't work due to not accepting windows 7 SSL keys. Update to windows 10.
