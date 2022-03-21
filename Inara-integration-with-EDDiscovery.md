@@ -8,4 +8,4 @@ EDD will sent data to Inara to keep it up to date with your activities.  There i
 
 If you want to send your historical fleet details to Inara you can do this via the Admin menu.
 
-Inara does not support windows 7. Inara updates will not work on windows 7. 
+Inara does not support windows 7. Inara updates will not work on windows 7.
