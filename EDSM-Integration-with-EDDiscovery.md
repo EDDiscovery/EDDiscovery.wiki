@@ -4,7 +4,7 @@ EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
   EDD uses EDSM to obtain details on star systems.  It checks after each EDD start and downloads new star data from EDSM when required.  This is all done automatically.
 
-  **We strongly advise only to store this data on a SSD.  Not on a HDD. The data set is too large now for HDD.**
+  **We strongly advise only to store this data on a SSD.  Not on a HDD. The data set is too large now for HDD.** Make sure you select an SSD location for application data in the installer, or use safe mode to select a custom location for the system DB.
 
   Downloading data from this service for star database takes bandwidth and disk space. Here you can limit this.
 
