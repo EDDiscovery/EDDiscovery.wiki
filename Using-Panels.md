@@ -14,7 +14,7 @@ History:
 
 * [[Journal Grid|Using the Journal Panel]]
 
-* [[Star List Grid|Using the Star List Grid]]
+* [[Visited Stars Grid|Using the Visited Stars Grid]]
 
 Current Stats:
 
