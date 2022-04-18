@@ -36,3 +36,5 @@ It also inform if a system has jumponium materials (elements needed for FSD Boos
 Using the Time drop down selection, you can filter events by how long ago they occurred.
 
 Using the Search text box, you can filter stars by if they contain this bit of text (any Column).  From 15.0 you can also use station:<wildcard>, stationfaction:<wildcard>, system:<wildcard> or body:<wildcard> to filter on on entries occurring at a specific place.
+
+TBD Needs updating.
