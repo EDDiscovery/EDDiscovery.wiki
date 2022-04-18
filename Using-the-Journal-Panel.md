@@ -17,7 +17,7 @@ Each column is sortable, click on the column header to sort under that item.
 
 Using the Time drop down selection, you can filter events by how long ago they occurred.
 
-Using the Search text box, you can filter events by if they contain this bit of text (any Column).
+Using the Search text box, you can filter events by if they contain this bit of text (any Column).  From 15.0 you can also use station:<wildcard>, stationfaction:<wildcard>, system:<wildcard> or body:<wildcard> to filter on on entries occurring at a specific place.
 
 Using the Event Filter drop down, you can filter events by specific event types.
 
