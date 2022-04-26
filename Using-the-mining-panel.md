@@ -4,7 +4,7 @@ The mining panel provides information on your current mining operation, or previ
 
 The panel shows the mining operation state, taken from the position of the history panel cursor.  The panel looks at the cursor position, and finds the last (before the cursor) and next (after the cursor) dock, undock, FSD Jump, touchdown or lift off event to analyse. These bound the analysis. 
 
-It them collects statistics between those events and present a table of information and optionally a chart.
+It then collects statistics between those events and present a table of information and optionally a chart.
 
 The panel shows limpets left at the end of the mining event (or the current state if your in mining), cargo left, prospectors fired, collectors deployed, and asteroids cracked.
 
