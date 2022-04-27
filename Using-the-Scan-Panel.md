@@ -94,7 +94,7 @@ Multiple rings are shown by a gap in the ring.
 
 Barycentres are marked by barycentre outlines.
 
-A green background indicates that it is in the habitable zone of the planet, and may possibly be terraformable.
+A green background indicates that it is in the habitable zone of the star, and may possibly be terraformable.
 
 ### Getting information on the bodies
 
