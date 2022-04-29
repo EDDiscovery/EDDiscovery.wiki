@@ -17,7 +17,7 @@ The location on github for them are:
 * Journal events are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/JournalEvents)
 * Elite core translations are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/EliteDangerous).
 
-Also, they can be found in the release executable in the same folder where the .exe is (normally c:\program files\eddiscovery\eddiscovery). 
+Also, they can be found in the release executable in the same folder where the .exe is (normally c:\program files\eddiscovery ). 
 
 The primary translation for a language is called a .tlf file, and is named languagename-iso 2 or 3 char code.tlf.  For instance italiano-it.tlf.  Any language files found in the .exe folder using the .tlf and this format name will be presented in settings to the user to select.
 
