@@ -13,7 +13,7 @@ Language translation files are simple.
 The location on github for them are:
 
 * Master language files: [located here in the EDDiscovery Repo as .tlf files](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/Translations)
-* Panel translations for each language are [located here in the EDDiscovery repo, as .tlp files](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/UserControls) 
+* Panel translations for each language are [located here in the EDDiscovery repo, as .tlp files](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/UserControls/Translations) 
 * Journal events are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/JournalEvents)
 * Elite core translations are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/EliteDangerous).
 
