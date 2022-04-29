@@ -4,32 +4,32 @@ Language translations are provided by the EDD user community.
 
 Not all sections of the program may have all items translated.  There are a very large number of items to translate so it may be that the author of the translation only concentrated on the primary parts.
 
-## Your language not there? Translation not complete?
+## Your language is not there? Translation not complete?
 
 Then contribute!
 
 Language translation files are simple. 
 
-The location on github for them are:
+The locations on github for them are:
 
 * Master language files: [located here in the EDDiscovery Repo as .tlf files](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/Translations)
 * Panel translations for each language are [located here in the EDDiscovery repo, as .tlp files](https://github.com/EDDiscovery/EDDiscovery/tree/master/EDDiscovery/UserControls/Translations) 
 * Journal events are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/JournalEvents)
 * Elite core translations are [located here in the EliteDangerousCore repo, as .tlp files](https://github.com/EDDiscovery/EliteDangerousCore/tree/master/EliteDangerous/EliteDangerous).
 
-Also, they can be found in the release executable in the same folder where the .exe is (normally c:\program files\eddiscovery ). 
+Also, they can be found in the release version in the same folder where the .exe is (normally c:\program files\eddiscovery ). 
 
-The primary translation for a language is called a .tlf file, and is named languagename-iso 2 or 3 char code.tlf.  For instance italiano-it.tlf.  Any language files found in the .exe folder using the .tlf and this format name will be presented in settings to the user to select.
+The primary translation for a language is called a .tlf file, and is named languagename-"iso 2 or 3 char code".tlf.  For instance italiano-it.tlf.  Any language files found in the .exe folder using the .tlf and this format name will be presented in settings to the user to select.
 
 Secondary translations files are called a .tlp file, and are included from the .tlf file.
 
 The .tlf and .tlp files together form the translation for a particular language.
 
-You don't need to know how to use .git, GitHub or be able to compile the program to contribute, just download the files and translate away.  Results can be posted back to us on our discord server.
+You don't need to know how to use .git, GitHub or be able to compile the program to contribute, just download the files and translate away.  Results can be posted back to us on our Discord server.
 
 Use notepad++ or visual studio to edit .tlf files (they are in UTF-8-BOM format) as they are Unicode files.  Do not use an ASCII only editor.
 
-Translation files can also be located for debugging purposes in the appdata/eddiscovery/translator folder.  A command line debug option can also be given to pick up translation files from anywhere.
+Translation files can also be located for debugging purposes in the appdata/eddiscovery/translator folder.  A [command line](https://github.com/EDDiscovery/EDDiscovery/wiki/Command-Line-Options) debug option can also be given to pick up translation files from anywhere.
 
 # Format of translation files
 
@@ -41,11 +41,11 @@ ID : "English text example" => "Language text of translation of item"
 
 IDs are sets of names using dots to separate.  They identify the text for a particular part of the program. These are always in English and you don't change them. ID is case sensitive and is generally in the form Module.Part.  The shortform .Part is also used which just means, assign it the previous stated module.
 
-The English part after the colon is a guide for what you should be replacing.  Its not actually used in the program. It could be blank ("") for instance and EDD would ok: Warning: "" => "Warnung"
+The English part after the colon is a guide for what you should be replacing.  It's not actually used in the program. It could be blank ("") for instance and EDD would ok: .Warning: "" => "Warnung"
 
 You will see in example-ex.tlf:
 
-Systemnotknown: "System not known" @
+.Systemnotknown: "System not known" @
 
 The @ means an item has not received a translation yet. You should translate it. 
 
@@ -57,19 +57,19 @@ PopOutInfo.Journal.Description: "Journal grid view" => "\<Journal grid view\>"
 
 The <> in the language text also means that the translation has not been done.
 
-To translate, replace the @/text with => "Language text" with your translation.
+To translate, replace the @\text with => "Language text" with your translation.
 
 For example, in the italiano-it.tlf file, you have:
 
-Cancel: "Cancel" => "Cancella"
+.Cancel: "Cancel" => "Cancella"
 
 This translates the Cancel identity, which normally has the English text "Cancel" into Italian "Cancella".  And
 
 PopOutInfo.Log.Description: "Program log" => "Registro del Programma"
 
-This translated a PopOutInfo log entry into italian.
+This translated a PopOutInfo log entry into Italian.
 
-Translations are grouped together for particular panels/elements.  Not all of them needs translating, you may prefer to leave the more obscure bits in English.  A group will always start with the same prefix, for example AddOnManagerForm.<id>
+Translations are grouped together for particular panels/elements.  Not all of them need translating, you may prefer to leave the more obscure bits in English.  A group will always start with the same prefix, for example AddOnManagerForm.<id>
 
 # How to start
 
@@ -81,9 +81,9 @@ Example-ex.* is the master source of translation Ids.  We keep them up to date w
 
 Run EDD, your language should appear in settings | Languages.  Select it.  Close EDD and re-run.  Your translations should then be there - press the panel drop down button on the toolbar and the panel names should have changed to your text.
 
-Then continue. EDDiscoveryForm and EDDiscoveryController are the next ones to do.  Then you can pick off the panels at your leisure.  The two .tlp files address the journal entries (affecting what's printed on the history panel) and the Materials/Commodity names.
+Then continue. EDDiscoveryForm and EDDiscoveryController are the next ones to do.  Then you can pick off the panels at your leisure.  The three .tlp files address the journal entries (affecting what's printed on the history panel) and the Materials/Commodity names.
 
-Once you'd done a bit, please submit them back for inclusion!  Use discord to find out how.
+Once you've done a bit, please submit them back for inclusion!  Use Discord to find out how.
 
 # Format strings
 
@@ -119,7 +119,7 @@ JournalEntry.NotLanded: "Not Landed;Landed" @
 JournalEntry.Wanted: ";(Wanted)" @
 
 The format is:
-Text if false;text is true
+Text if false;text if true
 
 Replace the text as appropriate.  The text may be blank, such as for the Wanted entry.
 
@@ -154,7 +154,7 @@ without the translator:
 
 c:\code\eddiscovery\eddiscovery>eddtest scantranslate . *.cs . . . showrepeats
 
-these scan all .cs files under the subfolder set, and its sub folders.  Read in the italian translation files located at \..\translations\ (use the last slash) and use a 2 level up search for the TLP files, see above.  Output results to output.txt
+these scan all .cs files under the subfolder set, and its sub folders.  Read in the Italian translation files located at \..\translations\ (use the last slash) and use a 2 level up search for the TLP files, see above.  Output results to output.txt
 
 Options available, list after the italiano-it bit, are: 
 
