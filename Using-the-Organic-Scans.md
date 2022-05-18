@@ -6,11 +6,11 @@ The panel is opened by using the panel selector (+) in either a tab or as a stan
 
 ## Current Scans
 
-The panel shows at the top the current list of scans being performed. If your not landed, or not scanned yet, this section will be hidden
+At the top of the panel this section shows a list of scans being performed on the current body. If you're in supercruise this section will be hidden. The list of scans is populated by using your genetic sampler (scanning biological entities with your ship or SRV currently doesn't add entries to this list).
 
 ## Historic Scans
 
-The grid shows a list of completed scans, in time order unless resorted.   It will show the estimated value of all the scans listed.
+The grid shows a list of completed scans, in time order unless resorted. It will show the estimated value of all the scans listed, but does not account the "first scanner" bonus.
 
 You can restrict the list by date.  You can also list the scans which were uncompleted by clicking on the display incomplete scans button.
 
@@ -18,6 +18,6 @@ You can restrict the list by date.  You can also list the scans which were uncom
 
 [[/panelimages/organics-2.png|]]
 
-In transparent mode, the historic scans grid is hidden and only the current scan state is shown.  Position this over the top of a bordless or windows Elite game to have the current organic scan state displayed on your HUD.
+In transparent mode, the historic scans grid is hidden and only the current scan state is shown.  Position this over the top of a borderless or windowed Elite game to have the current organic scan state displayed on your HUD.
 
 
