@@ -6,7 +6,8 @@ The panel is opened by using the panel selector (+) in either a tab or as a stan
 
 ## Current Scans
 
-At the top of the panel this section shows a list of scans being performed on the current body. If you're in supercruise this section will be hidden. The list of scans is populated by using your genetic sampler (scanning biological entities with your ship or SRV currently doesn't add entries to this list).
+At the top of the panel this section shows a list of scans being performed on the current body. If you're in supercruise (or far away from any planet) this section will be hidden.
+The list of scans is populated by using your genetic sampler (scanning biological entities with your ship or SRV currently doesn't add entries to this list).
 
 ## Historic Scans
 
