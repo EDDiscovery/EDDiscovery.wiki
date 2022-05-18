@@ -1,4 +1,4 @@
-The Organic Scans panel shows the list of Odyssey Organic scans you have performed in the past, and if your currently landed and doing scans, the current status.
+The Organic Scans panel shows the list of Odyssey Organic scans you have performed in the past, and if you're currently landed and doing scans, the current status.
 
 [[/panelimages/organics-1.png|]]
 
