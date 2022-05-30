@@ -11,3 +11,10 @@ You can also using the right drop down select a market to compare these prices w
 Click buy only to show commodities which you can actually buy or sell at the currently selected stations.
 
 Click auto swap (8.3+, not shown) to automatically swap your comparison station to the previous visited one when doing a->b->a trading.
+
+**Further explanation:**
+
+Let's call the station in the left drop down menu "A" and the station in the right drop down menu "B".
+"Profit To" is buying at A and selling at B, "Profit From" is buying at B and selling at A.
+If two stations are compared "Buy Only" filters for things that can be bought at either of those stations, while "Sell Only" filters for things that either of those stations has a demand for.
+Note that both filters add the name of station B if the data is from that station, while things station A buys or sells are without a station name.
