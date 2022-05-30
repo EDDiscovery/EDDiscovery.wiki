@@ -15,6 +15,9 @@ Click auto swap (8.3+, not shown) to automatically swap your comparison station 
 **Further explanation:**
 
 Let's call the station in the left drop down menu "A" and the station in the right drop down menu "B".
+
 "Profit To" is buying at A and selling at B, "Profit From" is buying at B and selling at A.
+
 If two stations are compared "Buy Only" filters for things that can be bought at either of those stations, while "Sell Only" filters for things that either of those stations has a demand for.
+
 Note that both filters add the name of station B if the data is from that station, while things station A buys or sells are without a station name.
