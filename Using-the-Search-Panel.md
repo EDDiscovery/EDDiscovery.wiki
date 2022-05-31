@@ -142,7 +142,9 @@ EventClass_EfficientMapped | Boolean value, 1 = true, 0 = false
 EventClass_EstimatedValue | Integer value
 EventClass_EventFilterName | String value : Scan Auto, Scan Basic, Scan Nav, Scan
 
-And constants:
+From 15.1:
+
+Constants are defined:
 
 Name | Value
 ---- | -----
@@ -160,7 +162,6 @@ oneAU_m | 149597870700
 oneAU_LS | 499.004783836156
 oneDay_s | 86400
 
-From 15.1:
 
 You can refer to the properties of its parent body by: Parent.<attribute>, such as Parent.IsStar.
 
