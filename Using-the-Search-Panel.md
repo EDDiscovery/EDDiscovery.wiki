@@ -52,6 +52,8 @@ EventClass_BodyDesignationOrName | String value
 EventClass_ScanType | String value : Scan type, Basic, Detailed, NavBeacon, NavBeaconDetail, AutoScan, may be empty for very old scans
 EventClass_BodyName | String value
 EventClass_BodyID | Integer value : Internal Frontier ID, is empty for older scans
+EventClass_RingsOuterm | Floating point value : Distance of final outer ring from planet, Meters, null if no rings (15.1)
+EventClass_RingsInnerm | Floating point value : Distance of inner ring from planet, Meters, null if no rings (15.1)
 EventClass_StarSystem | String value
 EventClass_SystemAddress | Integer value : Internal Frontier ID, is empty for older scans
 EventClass_DistanceFromArrivalLS | Floating point value
@@ -139,3 +141,26 @@ EventClass_Mapped | Boolean value, 1 = true, 0 = false
 EventClass_EfficientMapped | Boolean value, 1 = true, 0 = false
 EventClass_EstimatedValue | Integer value
 EventClass_EventFilterName | String value : Scan Auto, Scan Basic, Scan Nav, Scan
+
+And constants:
+
+oneSolRadius_m=695700000
+oneSOLRadius_m=695700000
+oneEarthRadius_m=6371000
+oneAtmosphere_Pa=101325
+oneGee_m_s2=9.80665
+oneSOL_KG=1.989E+30
+oneEarth_KG=5.972E+24
+oneMoon_KG=7.34767309E+22
+EarthMoonMassRatio=81.2774320094309
+oneLS_m=299792458
+oneAU_m=149597870700
+oneAU_LS=499.004783836156
+oneDay_s=86400
+
+From 15.1:
+
+You can refer to the properties of its parent body by: Parent.<attribute>, such as Parent.IsStar.
+
+You can also use variables on the right hand side as well as the left. 
+You can use on the right side "quote escaped string" to indicate the compare value is a string.
