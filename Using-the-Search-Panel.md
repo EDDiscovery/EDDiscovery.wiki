@@ -144,19 +144,21 @@ EventClass_EventFilterName | String value : Scan Auto, Scan Basic, Scan Nav, Sca
 
 And constants:
 
-oneSolRadius_m=695700000
-oneSOLRadius_m=695700000
-oneEarthRadius_m=6371000
-oneAtmosphere_Pa=101325
-oneGee_m_s2=9.80665
-oneSOL_KG=1.989E+30
-oneEarth_KG=5.972E+24
-oneMoon_KG=7.34767309E+22
-EarthMoonMassRatio=81.2774320094309
-oneLS_m=299792458
-oneAU_m=149597870700
-oneAU_LS=499.004783836156
-oneDay_s=86400
+Name | Value
+---- | -----
+oneSolRadius_m | 695700000
+oneSOLRadius_m | 695700000
+oneEarthRadius_m | 6371000
+oneAtmosphere_Pa | 101325
+oneGee_m_s2 | 9.80665
+oneSOL_KG | 1.989E+30
+oneEarth_KG | 5.972E+24
+oneMoon_KG | 7.34767309E+22
+EarthMoonMassRatio | 81.2774320094309
+oneLS_m | 299792458
+oneAU_m | 149597870700
+oneAU_LS | 499.004783836156
+oneDay_s | 86400
 
 From 15.1:
 
