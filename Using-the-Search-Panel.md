@@ -14,7 +14,7 @@ The cube selector allows you to determine if the distance is indicated a spheric
 
 Right clicking allows you go to the system on EDSM, go to it on the 3dMap, or view data on entry as a scan display.
 
-# Search For Materials
+# Search For Materials And Commodities
 
 [[/panelimages/searchmats.png|Material Finder]]
 
@@ -162,8 +162,10 @@ oneAU_m | 149597870700
 oneAU_LS | 499.004783836156
 oneDay_s | 86400
 
+You can use full expressions on either side of the equation, such as nRadius*5
 
 You can refer to the properties of its parent body by: Parent.<attribute>, such as Parent.IsStar.
 
-You can also use variables on the right hand side as well as the left. 
-You can use on the right side "quote escaped string" to indicate the compare value is a string.
+You can use inbuilt functions:
+
+"Abs", "Acos" , "Asin", "Atan", "Ceiling", "Cos", "Cosh" ,"Exp","Floor", "Log", "Log10" , "Sin", "Sinh", "Sqrt", "Tan" , "Tanh" , "Truncate"
