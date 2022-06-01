@@ -168,4 +168,6 @@ You can refer to the properties of its parent body by: Parent.<attribute>, such 
 
 You can use inbuilt functions:
 
-"Abs", "Acos" , "Asin", "Atan", "Ceiling", "Cos", "Cosh" ,"Exp","Floor", "Log", "Log10" , "Sin", "Sinh", "Sqrt", "Tan" , "Tanh" , "Truncate"
+Abs, Acos , Asin, Atan, Ceiling, Cos, Cosh ,Exp,Floor, Log, Log10 , Sin, Sinh, Sqrt, Tan , Tanh , Truncate, Max, Min, Pow, Round, Sign, Fp, Eval
+
+
