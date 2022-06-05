@@ -104,7 +104,7 @@ This page shows a list of your current and past missions.
 
 [[/panelimages/website6.png|]]
 
-# Text Page
+# Texts Page
 
 This page shows the in game chat messages.
 
