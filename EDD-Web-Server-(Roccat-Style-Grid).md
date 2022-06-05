@@ -32,7 +32,16 @@ This shows the journal view and the current status (like the history panel).
 [[/panelimages/website1.png|]]
 
 The journal view can be scrolled up and down. Clicking the icon of an event sets the history to that point in time and the info on the right side get updated.
-Using the hamburger menu you can set the width of the history grid.
+
+Using the hamburger menu you can set the width of the history grid (like the scan panel).
+
+# Scan Page
+
+This page shows an image of the system you're currently in.
+
+[[/panelimages/website2.png|]]
+
+Using the hamburger menu you're able to customise the things that are shown. The "Valueable Limit" of this page and the scan panel of EDD are independent and can be set in this menu.
 
 #  Status Page
 
