@@ -57,7 +57,7 @@ The left side of this page shows a summary of your current status. The right sid
 
 NOTE: You won't see status icons until Elite is running, as it bases the icons shown on Elite's current game state.
 
-[[/panelimages/website3.png|]]
+[[/panelimages/website4.png|]]
 
 The icons change dependent on the game mode.
 
