@@ -1,12 +1,12 @@
-EDD 11.0+ supports a web server.  This can serve pages to your tablet or laptop.
+EDD 11.0+ supports a web server.  This can serve pages to your tablet, laptop or local browser.
 
-Note from 12.1+ you will need a browser which supports javascript ES6 standard. [Check Compatibility here](https://caniuse.com/?search=es6)
+Note from 12.1+ you will need a browser which supports the javascript ES6 standard. [Check Compatibility here](https://caniuse.com/?search=es6)
 
 Enable this feature in [[Settings|Using the Settings Panel]].
 
-This feature has been tested in Windows/Chrome, Windows/Firefox, Android Chrome.  
+This feature has been tested on Windows/Chrome, Windows/Firefox and Android/Chrome.  
 
-There may be rendering issues on other browsers or on other hardware.  Browsers implementation of HTML/CSS is not uniform.  Use the latest version of the browser on your platform.
+There may be rendering issues on other browsers or on other hardware as browser's implementation of HTML/CSS is not uniform.  Always use the the latest version of your browser.
 
 # Turning On Web Server
 
