@@ -43,6 +43,14 @@ This page shows an image of the system you're currently in.
 
 Using the hamburger menu you're able to customise the things that are shown. The "Valueable Limit" of this page and the scan panel of EDD are independent and can be set in this menu.
 
+# Scan grid page
+
+This page shows a grid of the scanned bodies in a system and their most important stats (like the scan grid panel).
+
+[[/panelimages/website3.png|]]
+
+Using the hamburger menu you can select if you want materials and values to be shown.
+
 #  Status Page
 
 This shows the current status and a set of icons describing the state. At the bottom are action buttons where you can send orders to EDD to perform actions, such as landing gear down, lights on, etc.
