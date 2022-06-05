@@ -108,6 +108,6 @@ This page shows a list of your current and past missions.
 
 This page shows the in game chat messages.
 
-[[/panelimages/website7.png|]]
+[[/panelimages/website7anon.png|]]
 
 Using the hamburger menu you can hide "no fire zone" and "system info" messages.
