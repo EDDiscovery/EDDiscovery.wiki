@@ -90,19 +90,13 @@ Line 3: Agressive Behaviour, Focus on Target, Hold Fire, Hold Position, Follow m
 # Grid Page
 This shows the status icons and action buttons from the status page, but larger, and easier to hit on a tablet. This page acts as a super Roccat style grid with interactivity with the game.
 
-[[/images/oTLfs2a.png|]]
+[[/panelimages/website5.png|]]
 
 # Additional In Wing Buttons
 
-You can target wingman 1 to 3, target the wingman's target, and target his next system.  These appear only when in wing.
+You can target wingman 1 to 3, target the wingman's target, and target his next system.  These only appear when you're part of a wing.
 
 [[/images/sca5CD9.png|]]
-
-# Scan Display (12.1+)
-Display the same image as the scan panel
-
-# Scan Grid Display (12.1+)
-Display the same grid of star data as the scan grid panel
 
 # Text Display (12.1+)
 Shows the recent texts
