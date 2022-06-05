@@ -43,7 +43,7 @@ This page shows an image of the system you're currently in.
 
 Using the hamburger menu you're able to customise the things that are shown. The "Valueable Limit" of this page and the scan panel of EDD are independent and can be set in this menu.
 
-# Scan grid page
+# Scan Grid page
 
 This page shows a grid of the scanned bodies in a system and their most important stats (like the scan grid panel).
 
@@ -53,9 +53,11 @@ Using the hamburger menu you can select if you want materials and values to be s
 
 #  Status Page
 
-This shows the current status and a set of icons describing the state. At the bottom are action buttons where you can send orders to EDD to perform actions, such as landing gear down, lights on, etc.
+The left side of this page shows a summary of your current status. The right side of this page shows a set of status icons in the top section and a set of available actions that can be sent to Elite in the bottom section.
 
-NOTE: You won't see status icons until Elite is running, as it bases the icons it shows on Elite's current game state.
+NOTE: You won't see status icons until Elite is running, as it bases the icons shown on Elite's current game state.
+
+[[/panelimages/website3.png|]]
 
 The icons change dependent on the game mode.
 
