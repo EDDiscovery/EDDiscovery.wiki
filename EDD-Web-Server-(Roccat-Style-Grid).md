@@ -98,9 +98,16 @@ You can target wingman 1 to 3, target the wingman's target, and target his next 
 
 [[/images/sca5CD9.png|]]
 
-# Text Display (12.1+)
-Shows the recent texts
+# Missions Page
 
-# Mission Lists (12.1+)
-Shows the list of current and past missions.
+This page shows a list of your current and past missions.
 
+[[/panelimages/website6.png|]]
+
+# Text Page
+
+This page shows the in game chat messages.
+
+[[/panelimages/website7.png|]]
+
+Using the hamburger menu you can hide "no fire zone" and "system info" messages.
