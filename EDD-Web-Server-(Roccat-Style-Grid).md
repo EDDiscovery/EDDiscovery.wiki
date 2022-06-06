@@ -33,11 +33,11 @@ This shows the journal view and the current status (like the history panel).
 
 The journal view can be scrolled up and down. Clicking the icon of an event sets the history to that point in time and the info on the right side get updated.
 
-Using the hamburger menu you can set the width of the history grid (like the scan panel).
+Using the hamburger menu you can set the width of the history grid.
 
 # Scan Page
 
-This page shows an image of the system you're currently in.
+This page shows an image of the system you're currently in (like the scan panel).
 
 [[/panelimages/website2.png|]]
 
