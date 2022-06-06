@@ -62,21 +62,21 @@ NOTE: You won't see status icons until Elite is running, as it bases the icons s
 The icons change dependent on the game mode.
 
 ## In Supercruise:
-[[/images/QBfV3Ww.png|]]
+[[/panelimages/website4-1.png|]]
 
 Indicators: Docked, Landed, Shields, In Wing, Fuel Scooping, Low Fuel, Heat Damage, In Danger, Being Interdicted, Charging FSD, FSD Cooldown
 
 Actions: Lights, Hardpoints, Supercruise, Supercruise/Jump, Orbit Lines, Previous Target, Next Target, Target Next System in Route, Previous fire group, Next Fire Group, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power, Galaxy map, System map, Take picture.
 
 ## In SRV:
-[[/images/mirb5Ho.png|]]
+[[/panelimages/website4-3.png|]]
 
 Indicators: Under ship, low fuel, Shields
 
 Actions: Handbrake, Turret, Drive Assist, Lights, Recall Ship, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power, Galaxy map, System map, Take picture.
 
 ## In Normal Space:
-[[/images/OYc34DR.png|]]
+[[/panelimages/website4-2.png|]]
 
 Indicators: Docked, Landed, Shields, In Wing, Low Fuel, Heat Damage, In Danger, Charging FSD, Mass locked, FSD Cooldown
 
