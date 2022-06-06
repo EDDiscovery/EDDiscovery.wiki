@@ -6,7 +6,7 @@ Enable this feature in [[Settings|Using the Settings Panel]].
 
 This feature has been tested on Windows/Chrome, Windows/Firefox and Android/Chrome.  
 
-There may be rendering issues on other browsers or on other hardware as browser's implementation of HTML/CSS is not uniform.  Always use the the latest version of your browser.
+There may be rendering issues on other browsers or on other hardware as browsers implementations of HTML/CSS are not uniform.  Always use the the latest version of your browser.
 
 # Turning On Web Server
 
