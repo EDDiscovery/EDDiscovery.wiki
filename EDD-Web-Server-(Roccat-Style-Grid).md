@@ -41,7 +41,7 @@ This page shows an image of the system you're currently in (like the scan panel)
 
 [[/panelimages/website2.png|]]
 
-Using the hamburger menu you're able to customise the things that are shown. The "Valueable Limit" of this page and the scan panel of EDD are independent and can be set in this menu.
+Using the hamburger menu you're able to customise the things that are shown. The "Valueable Limit" of this page is independent from the one in the scan panel of EDD and can be set in this menu.
 
 # Scan Grid page
 
