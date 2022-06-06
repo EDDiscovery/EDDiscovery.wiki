@@ -66,7 +66,7 @@ The icons change dependent on the game mode.
 
 Indicators: Docked, Landed, Shields, In Wing, Fuel Scooping, Low Fuel, Heat Damage, In Danger, Being Interdicted, Charging FSD, FSD Cooldown
 
-Actions: Lights, Hardpoints, Supercruise, Supercruise/Jump, Orbit Lines, Previous Target, Next Target, Target Next System in Route, Previous fire group, Next Fire Group, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power, Galaxy map, System map, Take picture.
+Actions: Lights, Hardpoints, Supercruise, Supercruise/Jump, Orbit Lines, Previous Target, Next Target, Target Next System in Route, Previous fire group, Next Fire Group, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance Power, Galaxy map, System map, Focus Comms Panel, Quick Comms Panel, Take picture.
 
 ## In SRV:
 [[/panelimages/website4-3.png|]]
@@ -80,11 +80,17 @@ Actions: Handbrake, Turret, Drive Assist, Lights, Recall Ship, Increase Systems 
 
 Indicators: Docked, Landed, Shields, In Wing, Low Fuel, Heat Damage, In Danger, Charging FSD, Mass locked, FSD Cooldown
 
-Actions: Landing Gear, Lights, Flight Assist, Hardpoints, Cargo Scoop, Night Vision, Boost, Shield Cell, Chaff, Heatsink, ChargeECM, Supercruise, Supercruise/Jump, Orbit Lines
+Actions: 
 
-Line 2: Previous Target, Next Target, Highest Threat, Previous Highest Threat, Next Highest Threat, Previous subsystem, Next subsystem, Previous Fire Group, Next Fire Group, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power, Defensive Behaviour
+Line 1: Landing Gear, Lights, Flight Assist, Hardpoints, Cargo Scoop, Night Vision, Boost, Shield Cell, Chaff
 
-Line 3: Agressive Behaviour, Focus on Target, Hold Fire, Hold Position, Follow me, Request Dock, Open orders, Galaxy map, System map, Take picture.
+Line 2: Heatsink, Charge ECM, Supercruise, Supercruise/Jump, Orbit Lines, Previous Target, Next Target, Highest Threat, Previous Highest Threat
+
+Line 3: Next Highest Threat, Previous subsystem, Next subsystem, Previous Fire Group, Next Fire Group, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power
+
+Line 4: Defensive Behaviour, Agressive Behaviour, Focus on Target, Hold Fire, Hold Position, Follow me, Request Dock, Open orders, Galaxy map
+
+Line 5: System map, Focus Comms Panel, Quick Comms Panel, Take picture, Silent Running
 
 
 # Grid Page
