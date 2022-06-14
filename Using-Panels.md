@@ -8,39 +8,39 @@ Selector Panel (+):
 
 History:
 
-* [[Log|Using the EDDiscovery Log Panel]]
+* [[Log|Using the EDDiscovery Log Panel]] : show EDD information log
 
-* [[History Grid|Using the History Grid Panel]]
+* [[History Grid|Using the History Grid Panel]] : The main panel showing all events received by EDD from Elite
 
-* [[Journal Grid|Using the Journal Panel]]
+* [[Journal Grid|Using the Journal Panel]]  : An alternate view to the same data as the history grid
 
-* [[Visited Stars Grid|Using the Visited Stars Grid]]
+* [[Visited Stars Grid|Using the Visited Stars Grid]] : Listing stars in visited order
 
 Current Stats:
 
-* [[Materials count|Using the Materials Panel]]
+* [[Materials count|Using the Materials Panel]] : Your current (or past) material status
 
-* [[Commodities count|Using the Commodities Panel]]
+* [[Commodities count|Using the Commodities Panel]] : Your current (or past) commodity status
 
-* [[Material Trader|Using the Material Trader Panel]]
+* [[Material Trader|Using the Material Trader Panel]] : Allows you to plan material trades
 
-* [[Ledger|Using the Ledger Panel]]
+* [[Ledger|Using the Ledger Panel]] : Your credit ledger
 
-* [[Missions|Using the Missions Panel]]
+* [[Missions|Using the Missions Panel]] : Current missions
 
-* [[Ships and Load Out|Using the Ships/Load Out Panel]]
+* [[Ships and Load Out|Using the Ships/Load Out Panel]] : Current ships and their loadouts
 
-* [[Statistics panel|Using the Statistics Panel]]
+* [[Statistics panel|Using the Statistics Panel]] : Statistics over a defined period
 
-* [[Factions panel|Using the Factions Panel]]
+* [[Factions panel|Using the Factions Panel]] : Lists factions you've interacted with
 
-* [[Suits and Weapons panel|Using the Suits and Weapons Panel]]
+* [[Suits and Weapons panel|Using the Suits and Weapons Panel]] : Lists suits and weapons you have (current or past)
 
-* [[Micro Resources panel|Using the Micro Resources Panel]]
+* [[Micro Resources panel|Using the Micro Resources Panel]] : Your current (or past) micro resources status
 
 Data From where you've been:
 
-* [[Market Data|Using the Market Data Panel]]
+* [[Market Data|Using the Market Data Panel]] : 
 
 * [[Shipyard Panel|Using the Shipyard Panel]]
 
