@@ -120,7 +120,7 @@ Overlay Panels:
 
 * [[Mission Overlay panel|Using the Mission Overlay Panel]] : Shows current mission status
 
-* [[Surveyor panel|Using the Surveyor Panel]] : Used for exploring as an overlay over Elite. Allows you to show what planets your scanning are interesting to you. Many options to configure the display. Incorporates route tracking.
+* [[Surveyor panel|Using the Surveyor Panel]] : Used for exploring as an overlay over Elite. Allows you to show what planets your scanning are interesting to you. Many options to configure the display. Incorporates route tracking and searches defined by the scan search.
 
 Settings:
 
