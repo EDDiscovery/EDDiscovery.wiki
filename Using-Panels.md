@@ -86,9 +86,12 @@ Logs and Bookmarks:
 
 * [[Captains Log panel|Using the Captains Log Panel]]
 
-Searching for Stars/Materials/Scans:
+Searchers and Discoveries 
 
-* [[Search Panel|Using the Search Panel]]
+* [[Search Panel|Using the Search Panel]] for searching materials, stars and setting up and executing scan searches
+
+* [[Discoveries Panel|Using the Discoveries Panel]] for listing discoveries, using the searches set up in the scan searches panel
+
 
 Combat:
 
