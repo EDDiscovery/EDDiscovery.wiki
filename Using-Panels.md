@@ -58,90 +58,83 @@ Engineering/Synthesis:
 
 Scans and Stars:
 
-* [[Scan Panel|Using the Scan Panel]]
+* [[Scan Panel|Using the Scan Panel]] : Display the current (or past) system in graphical form.
 
-* [[Scan Grid|Using the Scan Grid]]
+* [[Scan Grid|Using the Scan Grid]]  : Display the current (or past) system in text form.
 
-* [[Nearest stars|Using the Nearest Stars Panel]]
+* [[Nearest stars|Using the Nearest Stars Panel]] : List the nearest stars to you known to EDSM.
 
-* [[Estimated Exploration Values|Using the Estimated Exploration Values Panel]]
+* [[Estimated Exploration Values|Using the Estimated Exploration Values Panel]] : Display your rewards from exploration in this system
 
-* [[3D Map|Using the 3D Map]]
+* [[3D Map|Using the 3D Map]] : 3D Map of the galaxy.
 
-* [[Local 3D Map|Using the Local 3d Map]]
+* [[Local 3D Map|Using the Local 3d Map]] : 3D Local area map
 
-* [[Organic Scans|Using the Organic Scans]]
+* [[Organic Scans|Using the Organic Scans]] : Organic scans in total, and can be used in a transparent window to track scans on ground
 
-* [[Trilateration|Using the Trilateration Panel]]
+* [[Trilateration|Using the Trilateration Panel]] : Allows trilateration submissions to EDSM 
 
-* [[EDSM Panel|Using the WebView Panels]]
+* [[EDSM Panel|Using the WebView Panels]] : View EDSM in program, tracks your system automatically
 
-* [[EDDB Panel|Using the WebView Panels]]
+* [[EDDB Panel|Using the WebView Panels]]  : View EDDB in program, tracks your system automatically
 
-* [[Inara Panel|Using the WebView Panels]]
+* [[Inara Panel|Using the WebView Panels]] : View Inara in program, tracks your system automatically
 
-* [[Spansh Panel|Using the WebView Panels]]
+* [[Spansh Panel|Using the WebView Panels]] : View Spansh in program, tracks your system automatically
 
 Logs and Bookmarks:
 
-* [[Bookmarks panel|Using the Bookmarks Panel]]
+* [[Bookmarks panel|Using the Bookmarks Panel]] : Allows control of your EDD bookmarks
 
-* [[Captains Log panel|Using the Captains Log Panel]]
+* [[Captains Log panel|Using the Captains Log Panel]] : Allows you to make notes against time and date.
 
 Searchers and Discoveries 
 
-* [[Search Panel|Using the Search Panel]] for searching materials, stars and setting up and executing scan searches
+* [[Search Panel|Using the Search Panel]] : Search for materials, stars and scans. Allows setting up and executing scan searches
 
-* [[Discoveries Panel|Using the Discoveries Panel]] for listing discoveries, using the searches set up in the scan searches panel
-
+* [[Discoveries Panel|Using the Discoveries Panel]] : Observe your discoveries, using the searches set up in the scan searches panel
 
 Combat:
 
-* [[Combat Panel|Using the combat panel]]
+* [[Combat Panel|Using the combat panel]] : Combat stats updated as you fight.
 
 Mining:
 
-* [[Mining Panel|Using the mining panel]]
+* [[Mining Panel|Using the mining panel]] : Mining data, showing materials found, and stats graph allowing for efficient mining.
 
 Route Planning:
 
-* [[Route Plotting|Using the Route Panel]]
+* [[Route Plotting|Using the Route Panel]] : Route plot through EDSM stars
 
-* [[Expedition Planning|Using the Expeditions Panel]]
-
-* [[Exploration|Using the Exploration Panel]]
+* [[Expedition Planning|Using the Expeditions Panel]] : Plan an expedition
 
 Overlay Panels:
 
-* [[System Information Panel|Using the System Information Panel]]
+* [[System Information Panel|Using the System Information Panel]] : Current system information
 
-* [[S panel|Using the SPanel]]
+* [[S panel|Using the SPanel]] : An over-layable history panel showing events and other data.
 
-* [[Trip panel|Using the Trip Panel]]
+* [[Note panel|Using the Note Panel]] : Allow editing of journal notes
 
-* [[Note panel|Using the Note Panel]]
+* [[Compass panel|Using the Compass Panel]] : Allows you to go to a specific location on a planet, defined by a bookmark, showing a compass for navigation.
 
-* [[Route tracker|Using the Route Tracker Panel]]
+* [[Mission Overlay panel|Using the Mission Overlay Panel]] : Shows current mission status
 
-* [[Compass panel|Using the Compass Panel]]
-
-* [[Mission Overlay panel|Using the Mission Overlay Panel]]
-
-* [[Surveyor panel|Using the Surveyor Panel]]
+* [[Surveyor panel|Using the Surveyor Panel]] : Used for exploring as an overlay over Elite. Allows you to show what planets your scanning are interesting to you. Many options to configure the display. Incorporates route tracking.
 
 Settings:
 
-* [[Settings|Using the Settings Panel]]
+* [[Settings|Using the Settings Panel]] : Control EDD settings.
 
 Screenshots:
 
-* [[Screenshot panel|Using the Screenshot Panel]]
+* [[Screenshot panel|Using the Screenshot Panel]] : Shows latest screenshots
 
 Multipanels:
 
-* [[Grid|Using the Grid]]
+* [[Grid|Using the Grid]] : Allows multiple overlapped panels
 
-* [[Splitter|Using the Splitter]]
+* [[Splitter|Using the Splitter]] : Allows panels in splitters
 
 # Pop Out Panels
 
