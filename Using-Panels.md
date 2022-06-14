@@ -40,19 +40,21 @@ Current Stats:
 
 Data From where you've been:
 
-* [[Market Data|Using the Market Data Panel]] : 
+* [[Market Data|Using the Market Data Panel]] : A stations commodity market data
 
-* [[Shipyard Panel|Using the Shipyard Panel]]
+* [[Shipyard Panel|Using the Shipyard Panel]] : A stations shipyard data
 
-* [[Outfitting Panel|Using the Outfitting Panel]]
+* [[Outfitting Panel|Using the Outfitting Panel]] : A stations outfitting data.
 
 Engineering/Synthesis:
 
-* [[Synthesis|Using the Synthesis Panel]]
+* [[Synthesis|Using the Synthesis Panel]] : Plan synthesis and find out what your missing
 
-* [[Engineering|Using the Engineering Panel]]
+* [[Engineering|Using the Engineering Panel]] : Plan Engineering by recipe
 
-* [[Shopping List Panel|Using the Shopping List Panel]]
+* [[Engineers|Using the Engineers Panel]] : Plan Engineering by Engineer, and find out your current status with the Engineer
+
+* [[Shopping List Panel|Using the Shopping List Panel]] : Plan synthesis and Engineering in one panel and produce a shopping list.
 
 Scans and Stars:
 
