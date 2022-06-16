@@ -1,4 +1,4 @@
-The Nearest stars panel shows the list of stars closest to the system selected by the [[history grid|Using the History Grid]] cursor, and the number of times you visited them.
+The Nearest stars panel shows the list of stars closest to the system selected by the [[history grid panel|Using the History Grid]] cursor, and the number of times you visited them.
 
 [[/images/lewW3ZQ.png|Nearest stars]]
 
