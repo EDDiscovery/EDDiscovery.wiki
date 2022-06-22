@@ -47,6 +47,8 @@ sudo apt install nuget
 
 ```
 
+Check that msbuild is available. Some distributions leave it out. If not, try using apt install mono-complete msbuild.
+
 Check out the source code using GIT. **Try and use a commit associated with a release**, as the master may be in development so may not work.
 
 ```
