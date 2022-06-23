@@ -90,11 +90,13 @@ Logs and Bookmarks:
 
 Searchers and Discoveries 
 
-* [[Search Stars Sub Panel of Search|Using the Search Stars Panel]] : Search for materials, stars and scans. Allows setting up and executing scan searches
+* [[Search Panel|Using the Search Panel]] : Search for materials, stars and scans - see the following sub panels
 
-* [[Search Materials/Commodities Sub Panel of Search|Using the Search Materials Commodities Panel]] : Search for materials or commodities.
+    * [[Search Stars Sub Panel of Search|Using the Search Stars Panel]] : Search for stars. 
 
-* [[Search Scans Sub Panel of Search|Using the Search Scans Panel]] : Search for scans and set up new searches for the surveyor and discoveries panels
+    * [[Search Materials/Commodities Sub Panel of Search|Using the Search Materials Commodities Panel]] : Search for materials or commodities.
+
+    * [[Search Scans Sub Panel of Search|Using the Search Scans Panel]] : Search for scans and set up new searches for the surveyor and discoveries panels
 
 * [[Discoveries Panel|Using the Discoveries Panel]] : Observe your discoveries, using the searches set up in the search scan sub panel
 
