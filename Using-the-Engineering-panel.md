@@ -2,7 +2,11 @@ The engineering panel allows you to plan your material collection, showing you h
 
 [[/images/vsHBJSc.png|Engineering panel]]
 
-The grid shows a list of the Engineer modifications Elite Dangerous defines and gives you information about how many rolls you can make. The grid adapts to the currently selected travel history entry, so if you move the selected position up and down you can see the state at a certain point in time.
+The grid shows a list of the engineer receipes Elite Dangerous defines and gives you information about how many rolls you can make. 
+
+The panel gives you an recipe centric view of Elite crafting, as against the [[Engineers|Using-the-Engineers-Panel]] panel which is a Engineer centric view of crafting.
+
+The grid adapts to the currently selected travel history entry, so if you move the selected position up and down you can see the state at a certain point in time.
 
 The following columns are defined:
 
@@ -38,4 +42,4 @@ To allow you to prioritise some upgrade over others, you can left click and drag
 
 Finally, if you need more materials, at the bottom of the list it will show a shopping list of materials needed to fulfil your wanted totals.
 
-Note - the engineering panel is independent of the synthesis panel and if the same material is required for both upgrades and synthesis this is not recognised by the required materials in either panel.  For a combined list use the [Shopping List Panel](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-Shopping-List-Panel).
+Note this panel is independent of other engineering and synthesis panels and usage in this panel does not effect the other panels. For a combined list use the [Shopping List Panel](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-Shopping-List-Panel).

@@ -10,7 +10,7 @@ The icon bar allows you to set up the discoveries search. From the left:
 
 The time selector allows you to limit the time the searches are performed over. If you have a very large history it can take significant time to perform the search, and you may want to limit it to the last week, or since the last dock. Use the selector to decide.
 
-Using the search text box, you can filter events by if they contain this bit of text (any Column). You can also use system:wildcard or body:wildcard to filter on on entries occurring at a specific place. Quote the wildcard if it has spaces in it.
+Using the search text box, you can filter events by if they contain this bit of text (any column). You can also use system:wildcard or body:wildcard to filter on on entries occurring at a specific place. Quote the wildcard if it has spaces in it.
 
 The find button allows you to select which searches are enabled (by default a selection of searches are on).  Selecting less will speed up the search.
 
