@@ -21,13 +21,15 @@ The following columns are defined:
  * Wanted: Indicate in here, by clicking on it and entering a number, followed by the return key, the number of rolls you want from a particular upgrade.
 
  * Available: This shows how many of the wanted you can actually create.
+ 
+ * % : This shows you how complete you are to be able to make a recipe. If you hit 100%, the row will be in a green background.
 
  * Notes: Shows how many materials were used, and if any materials are needed to make your wanted total.
 
  * Recipe: The recipe for this particular upgrade, the materials are listed by their [short names](https://github.com/EDDiscovery/EDDiscovery/wiki/Material-Short-Names-List).
 
  * Engineers: Shows which engineers offer this particular upgrade.
-
+ 
 The drop down selectors allow you to adjust the upgrade list to show a subset filtered by Upgrade, Module, Level, Engineer and/or materials required (a recipe will be included if it uses any material selected in the filter, it does not need to have all its ingredients in the filter).
 
 When Use Cursor Position is checked the available materials are those that were available at the selected system in the [History Panel on the history tab](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-History-Tab), when it is unchecked the most recent known list of materials is always used.
