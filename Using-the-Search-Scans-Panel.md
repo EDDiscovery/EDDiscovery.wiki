@@ -2,15 +2,15 @@ This sub panel of the search panel allows you to perform searches for interestin
 
 [[/panelimages/searchscans.png|Scan Finder]]
 
-The time icon can limit the scans processed, speeding up the process if required.
+The icon bar allows you to set up a search. From the left:
 
 The drop down selector next to find icon gives you a set of built in and user defined set of searches to perform. Selecting a search updates the search condition area with the search expressions. 
 
 You can create or alter an existing search by editing the conditions or values in the search condition area. You can build up complicated set of conditions which are And or Or together to produce the search you want.
 
-The find icon executes the search in the search condition area and fills in the grid with results.
+The find button executes the search in the search condition area and fills in the grid with results.
 
-You can save the current search condition and name it. It then will appear as a selectable search in the drop down selector, and be usable in the surveyor and discoveries panel.  
+You can save the current search condition and name it using the save button. It then will appear as a selectable search in the drop down selector, and be usable in the [[surveyor|Using-the-Surveyor-Panel]] and [[Discoveries|Using-the-Discoveries-Panel]].  
 
 If you have a user defined expression selected, you can delete it with the delete button.
 

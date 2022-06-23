@@ -2,7 +2,9 @@ This panel consits of multiple sub panels, selectable by the icons on the top ro
 
 [[/panelimages/SearchPanel.png|Search Panel]]
 
-Click on the icons to access:
+Here is is shown with the EDSM sub panel selected (the default)
+
+Click on the icons on the top row to access:
 
 * [[Search Stars Sub Panel of Search|Using the Search Stars Panel]] : Search for stars. 
 
