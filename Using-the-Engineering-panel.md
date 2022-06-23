@@ -30,13 +30,27 @@ The following columns are defined:
 
  * Engineers: Shows which engineers offer this particular upgrade.
 
-The drop down selectors allow you to adjust the upgrade list to show a subset filtered by Upgrade, Module, Level, Engineer and/or materials required (a recipe will be included if it uses any material selected in the filter, it does not need to have all its ingredients in the filter).
+The icon bar at the top allows you to:
 
-When Use Cursor Position is checked the available materials are those that were available at the selected system in the [History Panel on the history tab](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-the-History-Tab), when it is unchecked the most recent known list of materials is always used.
+* Select the recipes to show
 
-The Clear Wanted button will set the Wanted column to zero for all recipes.
+* Select the modules to show recipes for
 
-EDDiscovery operates as follows. Given the total material resources, it works its way down the list, from top to bottom, and allocates the resources needed to fulfil your wanted total for each entry in turn. It can either make all your wanted total, or if you don't have enough to make the wanted total, it makes as many as it can. In either case it uses up materials to do this. It indicates in the available column how many it made. Then it moves to the next row and repeats the task. Any lack of materials or usage of materials is shown in the notes column.
+* Select the level of recipe to show
+
+* Select what engineers are listed
+
+* Filter recipes by materials so only recipes with the indicated materials are shown
+
+* Set all wanted values to zero to reset the grid.
+
+* Select if the current material counts are taken from the position of the [[history cursor|Using the History Panel]] (when red) or always from the latest entry (when green)
+
+* Turn on or off word wrap
+
+The panel operates as follows:
+
+Given the total material resources, it works its way down the list, from top to bottom, and allocates the resources needed to fulfil your wanted total for each entry in turn. It can either make all your wanted total, or if you don't have enough to make the wanted total, it makes as many as it can. In either case it uses up materials to do this. It indicates in the available column how many it made. Then it moves to the next row and repeats the task. Any lack of materials or usage of materials is shown in the notes column.
 
 Since materials are shared between upgrade, and they are done in order, it can run out at any point in the list.
 
