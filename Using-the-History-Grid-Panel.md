@@ -20,17 +20,17 @@ Double click on the row of the event and it will expand the row height or pop ou
 
 Each column is sortable, click on the column header to sort under that item.
 
-Using the Time drop down selection, you can filter events by how long ago they occurred.
+Using the time drop down selection, you can filter events by how long ago they occurred.
 
-Using the Search text box, you can filter events by if they contain this bit of text (any Column). From 15.0 you can also use station:wildcard, stationfaction:wildcard, system:wildcard or body:wildcard to filter on on entries occurring at a specific place.
+Using the search text box, you can filter events by if they contain this bit of text (any Column). From 15.0 you can also use station:wildcard, stationfaction:wildcard, system:wildcard or body:wildcard to filter on on entries occurring at a specific place. Quote the wildcard if it has spaces in it.
 
-Using the Event Filter drop down, you can filter events by specific event types.
+Using the event filter drop down, you can filter events by specific event types.
 
 Use the [[Field Filter|Using the Field Filter]] to filter out entries matching criteria.  The journal view gives you a good idea of the fields you can pick.  If you have the event in memory already the field entries available will be listed.
 
 You can export to excel/csv format using the next button.
 
-The Green Up arrow says move the cursor to the latest entry every time a new event is received by EDD from Elite.
+The green up arrow says move the cursor to the latest entry every time a new event is received by EDD from Elite.
 
 The final button turns on/off outlining.  Outlining allows you to roll up areas of the history for compactness.
 

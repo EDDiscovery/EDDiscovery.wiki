@@ -10,7 +10,7 @@ You can create or alter an existing search by editing the conditions or values i
 
 The find button executes the search in the search condition area and fills in the grid with results.
 
-You can save the current search condition and name it using the save button. It then will appear as a selectable search in the drop down selector, and be usable in the [[surveyor|Using-the-Surveyor-Panel]] and [[Discoveries|Using-the-Discoveries-Panel]].  
+You can save the current search condition and name it using the save button. It then will appear as a selectable search in the drop down selector, and be usable in the [[Surveyor|Using-the-Surveyor-Panel]] and [[Discoveries|Using-the-Discoveries-Panel]].  
 
 If you have a user defined expression selected, you can delete it with the delete button.
 
