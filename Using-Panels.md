@@ -90,9 +90,13 @@ Logs and Bookmarks:
 
 Searchers and Discoveries 
 
-* [[Search Panel|Using the Search Panel]] : Search for materials, stars and scans. Allows setting up and executing scan searches
+* [[Search Stars Sub Panel of Search|Using the Search Stars Panel]] : Search for materials, stars and scans. Allows setting up and executing scan searches
 
-* [[Discoveries Panel|Using the Discoveries Panel]] : Observe your discoveries, using the searches set up in the scan searches panel
+* [[Search Materials/Commodities Sub Panel of Search|Using the Search Materials Commodities Panel]] : Search for materials or commodities.
+
+* [[Search Scans Sub Panel of Search|Using the Search Scans Panel]] : Search for scans and set up new searches for the surveyor and discoveries panels
+
+* [[Discoveries Panel|Using the Discoveries Panel]] : Observe your discoveries, using the searches set up in the search scan sub panel
 
 Combat:
 
@@ -120,7 +124,7 @@ Overlay Panels:
 
 * [[Mission Overlay panel|Using the Mission Overlay Panel]] : Shows current mission status
 
-* [[Surveyor panel|Using the Surveyor Panel]] : Used for exploring as an overlay over Elite. Allows you to show what planets your scanning are interesting to you. Many options to configure the display. Incorporates route tracking and searches defined by the scan search.
+* [[Surveyor panel|Using the Surveyor Panel]] : Used for exploring as an overlay over Elite. Allows you to show what planets your scanning are interesting to you. Many options to configure the display. Incorporates route tracking and searches defined by the search scan sub panel.
 
 Settings:
 
