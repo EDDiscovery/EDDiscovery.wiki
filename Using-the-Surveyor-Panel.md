@@ -34,7 +34,7 @@ You configure the surveyor using the buttons along the icon line, from the left:
 
 * Route - Select a route to display routing information for. Either one defined in [[Expeditions Panel|Using the Expeditions Panel]] or a Nav Route.  The route information shows the current step your in the route, distance to go, etc.
 
-* Route Settings - Select the display properties of the route display and optionally show target information set in the [[System Info Panel||Using the System Information Panel]].
+* Route Settings - Select the display properties of the route display and optionally show target information set in the [[System Info Panel|Using the System Information Panel]].
 
 * Text Font - Use a specific font, instead of the standard font.  If you don't select a font and cancel the dialog, it goes back to the standard font.
 
