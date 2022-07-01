@@ -26,7 +26,7 @@ You configure the surveyor using the buttons along the icon line, from the left:
 
 * FSS Signals 
   These can be searched for and displayed. Click on it and enter a semi colon separated list of signal text (case insensitive) to search for and display, or a single * for all.  The search allows for partial matches.
-  Signal classes can be searched for: Station, Carrier, Installation, NotableStellarPhenomena, ResourceExtraction, USS, ConflictZone, Other
+  Signal classes can be searched for: Station, Carrier, Installation, NotableStellarPhenomena, ResourceExtraction, USS, ConflictZone, Other.
   You can use just use 'stellar' or 'extraction' etc due to the partial match find.
   It also searches the FD Signal Name, localised signal name, USS fields spawning state localised, spawning faction localised, USS Type localised for matches. So searching for 'conflict' would find all conflict zones from the localised signal name.
 
