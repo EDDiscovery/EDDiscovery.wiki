@@ -57,6 +57,10 @@ These work with journal scans only:
 
 * You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon)
 
+* You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon)
+
+* For a body orbiting a barycentre, you can check its doing that using IsOrbitingBaryCentre. You can obtain the parameters of the Barycentre using Barycentre_* variables.
+
 You can use automatic iteration variables Iter1 and Iter2 to iterate through arrays.  Use such as Child[Iter1].IsTerraformable causes the expression to iterate through all children.  if Iter2 is used, it iterates as the inner loop, with Iter1 as the outer loop.
 
 The list of properties are:
