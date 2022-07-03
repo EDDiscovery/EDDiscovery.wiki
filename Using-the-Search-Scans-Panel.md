@@ -53,7 +53,7 @@ These work with journal scans only:
 
 * You can refer to the properties of a child object by: Child[number,1..].<attribute>, such as Child[1].IsTerraformable
 
-* You can find out how many children a scan has by Child.Count
+* You can find out how many children a scan has by Child.Count, or siblings by Sibling.Count
 
 * You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon)
 
