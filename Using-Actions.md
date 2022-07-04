@@ -8,7 +8,7 @@ https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs
 
 Find the lasted .doc called "Action * ED * Version".  
 
-Also in this folder is  [Event List Variables](https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs/Event%20List%20July%202022.txt)  which has a list of variables written by each event.
+Also in this folder is  [Event List Variables](https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs/Event%20List%20July%2022.txt)  which has a list of variables written by each event.
 
 Using Actions makes it possible to make action packs. An action pack is a combination of the event triggers and the programs which support those triggers.  Various action packs are in existence, the most common ones is the voice pack (adding voice output to EDD) and the keyboard pack (adding ctrl and F key presses to EDD).
 
