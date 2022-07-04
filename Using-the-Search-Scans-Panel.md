@@ -57,9 +57,7 @@ These work with journal scans only:
 
 * You can find out how many children a scan has by Child.Count, or siblings by Sibling.Count
 
-* You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon)
-
-* You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon)
+* You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon), Parent.Level and Parent.Parent.Level
 
 * For a body orbiting a barycentre, you can check its doing that using IsOrbitingBaryCentre. You can obtain the parameters of the Barycentre using Barycentre_* variables.
 
