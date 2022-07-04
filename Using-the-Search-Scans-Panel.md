@@ -71,19 +71,6 @@ AmmoniaWorld | Boolean value, 1 = true, 0 = false
 Atmosphere | String value
 AtmosphereID | Enumeration: Unknown, No_atmosphere, Earth_Like, Ammonia, Water, Carbon_dioxide, Methane, Helium, Argon, Neon, Sulphur_dioxide, Nitrogen, Silicate_vapour, Metallic_vapour, Oxygen, 
 AtmosphereProperty | Enumeration: None, Rich, Thick, Thin, Hot
-Barycentre_AscendingNode | Floating point value
-Barycentre_BodyID | Integer value
-Barycentre_Eccentricity | Floating point value
-Barycentre_MeanAnomaly | Floating point value
-Barycentre_OrbitalInclination | Floating point value
-Barycentre_OrbitalPeriod | Floating point value
-Barycentre_OrbitalPeriodDays | Floating point value
-Barycentre_Periapsis | Floating point value
-Barycentre_SemiMajorAxis | Floating point value
-Barycentre_SemiMajorAxisAU | Floating point value
-Barycentre_SemiMajorAxisLSKM | String value
-Barycentre_StarSystem | String value
-Barycentre_SystemAddress | Integer value
 BodyDesignation | String value
 BodyDesignationOrName | String value
 BodyID | Integer value : Internal Frontier ID, is empty for older scans
@@ -179,11 +166,29 @@ oneLS_m | Constant
 oneMoon_KG | Constant
 oneSol_KG | Constant
 oneSolRadius_m | Constant
+Parents[]_Barycentre_AscendingNode | Floating point value
+Parents[]_Barycentre_BodyID | Integer value
+Parents[]_Barycentre_Eccentricity | Floating point value
+Parents[]_Barycentre_MeanAnomaly | Floating point value
+Parents[]_Barycentre_OrbitalInclination | Floating point value
+Parents[]_Barycentre_OrbitalPeriod | Floating point value
+Parents[]_Barycentre_OrbitalPeriodDays | Floating point value
+Parents[]_Barycentre_Periapsis | Floating point value
+Parents[]_Barycentre_SemiMajorAxis | Floating point value
+Parents[]_Barycentre_SemiMajorAxisAU | Floating point value
+Parents[]_Barycentre_SemiMajorAxisLSKM | String value
+Parents[]_Barycentre_StarSystem | String value
+Parents[]_Barycentre_SystemAddress | Integer value
+Parents[]_BodyID | Integer value
+Parents[]_IsBaryCentre | Boolean value, 1 = true, 0 = false
+Parents[]_Type | String value
+Parents_Count | Integer value : Count of items. Use <name>[index, 1..N]_itemname for particular item
 PlanetClass | String value : Long text name from journal
 PlanetClassImageName | String value
 PlanetTypeID | Enumeration: Unknown_Body_Type, Metal_rich_body, High_metal_content_body, Rocky_body, Icy_body, Rocky_ice_body, Earthlike_body, Water_world, Ammonia_world, Water_giant, Water_giant_with_life, Gas_giant_with_water_based_life, Gas_giant_with_ammonia_based_life, Sudarsky_class_I_gas_giant, Sudarsky_class_II_gas_giant, Sudarsky_class_III_gas_giant, Sudarsky_class_IV_gas_giant, Sudarsky_class_V_gas_giant, Helium_rich_gas_giant, Helium_gas_giant
 PlanetTypeText | String value : Localised Name
 ReserveLevel | Enumeration: None, Depleted, Low, Common, Major, Pristine
+Rings_Count | Integer value : Count of items. Use <name>[index, 1..N]_itemname for particular item
 RingsInnerm | Floating point value : Distance of inner ring from planet, Meters, null if no rings
 RingsOuterm | Floating point value : Distance of final outer ring from planet, Meters, null if no rings
 ScanType | String value : Scan type, Basic, Detailed, NavBeacon, NavBeaconDetail, AutoScan, may be empty for very old scans
