@@ -49,6 +49,8 @@ These work with journal scans only:
 
 * You can refer to the properties of its parent body by: Parent.<attribute>, such as Parent.IsStar, Parent.IsLandable
 
+* You can refer to the properties of a grandfather body by: Parent.Parent.<attribute>, such as Parent.Parent.IsStar, Parent.Parent.IsPlanet
+
 * You can refer to the properties of a sibling object by: Sibling[number,1..].<attribute>, such as Sibling[1].IsTerraformable
 
 * You can refer to the properties of a child object by: Child[number,1..].<attribute>, such as Child[1].IsTerraformable
