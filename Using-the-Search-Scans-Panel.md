@@ -39,7 +39,7 @@ The method is to pick your parameter from the drop down list in the condition. Y
 
 You can use full C style expressions on either side of the equation, such as nRadius*5, or (nRadius+10)*5. 
 
-Expressions support the following inbuilt functions: Abs, Acos , Asin, Atan, Ceiling, Cos, Cosh ,Exp,Floor, Log, Log10 , Sin, Sinh, Sqrt, Tan , Tanh , Truncate, Max, Min, Pow, Round, Sign, Fp, Eval
+Expressions support the following inbuilt functions: Abs, Acos , Asin, Atan, Ceiling, Cos, Cosh ,Exp,Floor, Log, Log10 , Sin, Sinh, Sqrt, Tan , Tanh , Truncate, Max, Min, Pow, Round, Sign, Fp (or Float or Double), Eval
 
 ## Journal event Properties
 
