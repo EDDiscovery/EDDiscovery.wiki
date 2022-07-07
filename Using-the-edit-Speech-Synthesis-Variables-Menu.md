@@ -1,6 +1,6 @@
 This is a short cut to take you directly to the speech definition file (note you need a UTF-16 capable editor such as Notepad++ as your default text editor to do this since 8.3).
 
-[[/images/gsGtRFD.png|speech def file]]
+[[/images/editingvoicephrases.png|speech def file]]
 
 This file defines the spoken phrases associated with program and journal events.
 

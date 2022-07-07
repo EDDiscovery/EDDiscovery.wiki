@@ -1,6 +1,6 @@
 The system information panel defaults to this view:
 
-[[/images/tmeLR2z.png|User Controls]]
+[[/images/systeminfo3.png|User Controls]]
 
 The system information panel uses the entry selected by its associated journal or history panel to select what system to report on.  For the system information panel on the history page, then the main history panel on the first tab is used. If on a grid, and a journal or history panel is shown, it will use that panel to steer which system it is displaying.
 
@@ -10,7 +10,7 @@ If you are sending data to EDSM (see the commanders form on the settings page) a
 
 Right click on a blank area to get the configuration drop down menu:
 
-[[/images/N4p71A7.png|Configuration Menu]]
+[[/images/systeminfo2.png|Configuration Menu]]
 
 You can select:
 * Which fields are shown.
@@ -21,13 +21,13 @@ You can select:
 
 The panel can be re-ordered.  To do this, with ctrl held down, left click on text box or label, and then drag it over the item you want to insert it before.  Or you can drag it up/down and to the right to make it into more columns:
 
-[[/images/GgW1za5.png|Re-ordered]]
+[[/images/systeminfo.png|Re-ordered]]
 
 There are eight columns available, by as many rows as needed to display all the fields selected.
 
 Here is one set up for transparency.  To do this, pop out a system information panel (using the pop out drop down on the toolbar, set it up using the transparency controls on the top right of the pop out, turn off caption, and then re-configure the order using ctrl-drag and selecting these items only)
 
-[[/images/lUebXsG.png|Transparent]]
+[[/images/systeminfopaneltransparent.png|Transparent]]
 
 
 

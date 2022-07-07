@@ -1,6 +1,6 @@
 EDD will run in Linux, with reservations.  
 
-[[/images/oFnc39M.png|]]
+[[/images/linux.png|]]
 
 # Known issues
 

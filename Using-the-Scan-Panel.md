@@ -15,7 +15,7 @@ You can select what is shown by using the toolbar along the top:
   * Show Body Status Icons: Turn on/off showing body status icons (see later)
 
   * Show Materials: Show materials, as seen here, or not (a small icon will show materials are present)
-  
+
   * Show Rare Materials only: For the people who only care about them.
 
   * Hide Materials that have reached their storage limits: Don't show ones you don't need.
@@ -54,7 +54,7 @@ If FSS Signals are in the system, they are shown next to the primary star (in pr
 
 * [[/images/Installations.png|]]  If the system has installations present
 
-* [[/images/NSP.png|]]  If the system has Notable Stellar Phenomenon 
+* [[/images/NSP.png|]]  If the system has Notable Stellar Phenomenon
 
 * [[/images/RES.png|]]  If the system has resource sites
 
@@ -80,15 +80,17 @@ On the left of each moon/planet is shown icons showing the state of the body:
 
 * [[/images/Signals.png|]] If a planet has signals
 
-* [[/images/Mapped.png|]] If the planet has been mapped by you 
+* [[/images/Mapped.png|]] If the planet has been mapped by you
 
-* [[/images/MappedByOthers.png|]] If the planet has been mapped by others 
+* [[/images/MappedByOthers.png|]] If the planet has been mapped by others
 
-* [[/images/DiscoveredByOthers.png|]] If the planet has been discovered by others 
+* [[/images/DiscoveredByOthers.png|]] If the planet has been discovered by others
+
+* [[/images/ScanOrganic.png|]] If the planet has organic signals
 
 ### Other Visual elements
 
-The blue line around the planet or moon indicates its land-able.  
+The blue line around the planet or moon indicates its land-able.
 
 Multiple rings are shown by a gap in the ring.
 
@@ -100,7 +102,7 @@ A green background indicates that it is in the habitable zone of the star, and m
 
 Hovering over a item shows you a text description of it.  Clicking on a planet pops up a note with the same data.
 
-[[/images/Rdh8TqX.png|Scan notes]]
+[[/images/Scanpanel.png|Scan notes]]
 
 Clicking on empty space closes the note.
 

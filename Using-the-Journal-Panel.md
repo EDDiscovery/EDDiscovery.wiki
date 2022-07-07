@@ -1,6 +1,6 @@
 The journal panel shows a simpler view of the history, with a single view, and with all the data expanded out.
 
-[[/images/pvWlLjQ.png|Journal page]]
+[[/images/journalpanel.png|Journal page]]
 
 The grid consists of the following columns:
 
@@ -35,7 +35,7 @@ You can click drag down on the grid to select multiple entries at one time for r
 
 Right click either on a previous selection or a entry and you will be presented with the following options (a more limited selection than [[the history grid|Using the History Grid Panel]] ):
 
-[[/images/URNsxY7.png|Right click options]]
+[[/images/historyrightclickoptions.png|Right click options]]
 
 * Go to star on 3D Map : Open the [[3D Map|Using the 3D Map]] and go to this system.
 

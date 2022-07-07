@@ -2,21 +2,21 @@ Profiles allow save and select the visual configuration of EDD to a named profil
 
 To use, use the profile drop down on the toolbar:
 
-[[/images/3CyFwmJ.png|]]
+[[/images/profiledropdown.png|]]
 
 You can select a previous profile directly.  Default is always there.  To create or delete profiles, use the Edit profiles selection.  This then gives you the profile editor:
 
-[[/images/rvALZKa.png|]]
+[[/images/profileeditor.png|]]
 
-The profile editor allows you to create (+) a new profile, to Delete (x) a profile, to set a profile as the default to use on EDD start (Default box).  
+The profile editor allows you to create (+) a new profile, to Delete (x) a profile, to set a profile as the default to use on EDD start (Default box).
 
 To create a new profile, click on +, give it a name, then OK the profile.  To use it, use the drop down menu to go to the profile.  Then configure its settings, changing the panels and pop outs to suit.  You may call two profiles by the same name but that may get confusing, so best to use different names for each.
 
-Note you cannot copy profiles, that is not supported at this time due to complexity.  
+Note you cannot copy profiles, that is not supported at this time due to complexity.
 
 The final feature is being able to automatically trigger a change to a profile due to an event EDD sees, such as a new  Elite Journal or UI event.
 
-To configure a profile to trigger due to an event, use the drop down with "No Trigger" in the combo box.  Select one to the triggers. EDD has defined a few basic triggers - such as Docked/Undocked. 
+To configure a profile to trigger due to an event, use the drop down with "No Trigger" in the combo box.  Select one to the triggers. EDD has defined a few basic triggers - such as Docked/Undocked.
 
 You can then configure a set of profiles for EDD configuration when on a planet, while docked, while in space, etc.
 
@@ -42,11 +42,11 @@ Along with these, an journal event has variables from Section 3.2.  Examples are
 
 You can construct a manual trigger by pressing on the trigger button:
 
-[[/images/S6EzfGz.png|]]
+[[/images/profileeditor2.png|]]
 
 This opens a trigger definition box:
 
-[[/images/O7LrY6G.png|]]
+[[/images/profiletrigger.png|]]
 
 You set up a set of conditions of which the sum of conditions must be true for the event to trigger.
 

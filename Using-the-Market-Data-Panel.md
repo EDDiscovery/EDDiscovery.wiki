@@ -1,6 +1,6 @@
 The market data panel shows you the current market prices at the last station you docked at, or if it has a record you can select another station.  It allow you to compare two stations against each other so you can identify any profit you can make from trading between them.
 
-[[/images/i6zWbB4.png|]]
+[[/images/marketdata.png|]]
 
 Market data from the Market event, which is written when you visit a stations commodity market.  You must either visit this service to get the market data event or be logged in the CAPI to automatically get the data after docking.
 

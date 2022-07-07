@@ -1,6 +1,6 @@
 The grid, new to 8.2, allows you to show any number of panels on either the main grid page, or on a pop out grid.  Grids can be placed into grids, if required:
 
-[[/images/O6MtX9A.png|The grid]]
+[[/images/gridpanel.png|The grid]]
 
 [Click Here](https://youtu.be/fSnxTDL90B4?t=346) for a video showing how this works
 
@@ -10,7 +10,7 @@ To pop out a new panel, use the drop down box (labeled 'log' here) to select the
 
 To delete a panel, click on the edge of the panel to highlight it, and then click on the trash can icon. Here the top right panel is highlighted, and the trash can is enabled:
 
-[[/images/swHjEVI.png|Delete a panel]]
+[[/images/gridpanel2.png|Delete a panel]]
 
 You can auto arrange the panels using the grid icon next to the trash can.
 
@@ -18,6 +18,6 @@ Panels can overlap, select the order of the panels by selecting a panel, it come
 
 Grids can be popped out and made transparent:
 
-[[/images/u6akIoq.png|Transparent grid]]
+[[/images/gridtransparent.png|Transparent grid]]
 
 

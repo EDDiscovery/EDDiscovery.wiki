@@ -102,7 +102,7 @@ This shows the status icons and action buttons from the status page, but larger,
 
 You can target wingman 1 to 3, target the wingman's target, and target his next system.  These only appear when you're part of a wing.
 
-[[/images/sca5CD9.png|]]
+[[/images/webserverbuttons.png|]]
 
 # Missions Page
 

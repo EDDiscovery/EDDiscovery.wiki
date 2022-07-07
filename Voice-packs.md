@@ -16,7 +16,7 @@ See the [[action help|Using Actions]] for a document describing what the functio
 
 Use the Add-ons | Edit Add-on Action Files to bring up a menu showing the packs installed.  Hit Edit on the voice pack to edit the file (ensure you have installed it first!):
 
-[[/images/i9tOaEf.png|]]
+[[/images/fvc.png|]]
 
 Each event may be enabled/disabled using the little arrow drop down by the column here with "Always Action/True". Set this to "Never Action/False" to turn the event off. You can turn off whole groups by using the buttons on the group toolbar.
 
