@@ -2,24 +2,40 @@ The summary panel is useful to place over the top of Elite Dangerous. Make sure 
 
 The scan panel in non transparent mode with caption on looks like this:
 
-[[/images/summarypanel3.png|non transparent]]
+[[/images/summarypanelnormal.png|non transparent]]
 
 The icons along the top configure the look - see [[Using Panels|Using Panels]]
 
 With transparent on and caption off you get this:
 
-[[/images/summarypanel.png|transparent]]
+[[/images/summarypaneltransparent.png|transparent]]
 
 Position this over ED, size it as required, and you will get update as journal events occur right in front of you in ED!
 
-Right click on the panel to configure it:
+The icons along the top allow you to configure the summary panel, from the left:
 
-[[/images/uCO9FyI.png|config]]
+* Configure overall settings. Allows configuration of the general look of the summary panel, and what is shown
 
-Here you can turn on/off various fields, configure the look, turn off the panel when docked, change the column order, configure which events are shown, set up a field filter to remove events, and finally decide to display the full scan results when scanning and where to position them.
+* Configure columns shown. What columns are listed
 
-The field widths can be configured. Hover over the top of the box and the divers appear:
+* Configure column order.  Move certain columns around in order
 
-[[/images/summarypanel2.png|dividers]]
+*  Show habitation zone information. Display the calculated zone distances for the current main star
+
+* Filter events.  Use to select what events are shown
+
+* Field filter. Filter out events by specific field contents
+
+* Scan display option.  Expand and show the scan information for a specific period after scan performed
+
+* Scan position control. Configure where the scan information is shown
+
+* Font selection. Use a specific font for this panel instead of the standard font
+
+* Word wrap. Turn on or off word wrap on event information.
+
+The width of the fields can be configured. Hover over the top of the box and the divers appear:
+
+[[/images/summarypanelwidth.png|dividers]]
 
 Move the dividers to configure your window.  Note if you change what fields are shown, the dividers are reset to their default values.

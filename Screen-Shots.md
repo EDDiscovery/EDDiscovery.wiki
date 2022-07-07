@@ -18,7 +18,7 @@ The master options are directly on the setting page:
 
 Click on Configure to get to the detailed configuration dialog:
 
-[[/images/QTrEXwY.png|Configure Screenshots]]
+[[/images/screenshotconfig.png|Configure Screenshots]]
 
 Here you can set:
 
