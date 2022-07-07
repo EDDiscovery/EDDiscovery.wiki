@@ -12,7 +12,7 @@ Note that systems from the history grid can be exported to this grid by right cl
 
 Right clicking on an entry in the grid allows you copy, paste, insert and remove row entries. Using this you can re-order the route.
 
-[[/panelimages/expeditionentryrightclick.png|Route and Expeditions]]
+[[/panelimages/expeditionrightclick.png|Route and Expeditions]]
 
 You can reorder the systems by left clicking on a row header, and then drag up/down to move that row to the place you selected.  Release the left button to reorder.
 
