@@ -12,7 +12,7 @@ With transparent on and caption off you get this:
 
 Position this over ED, size it as required, and you will get update as journal events occur right in front of you in ED!
 
-The icons along the top allow you to configure the summary panel, from the left:
+The buttons along the top allow you to configure the summary panel, from the left:
 
 * Configure overall settings. Allows configuration of the general look of the summary panel, and what is shown
 

@@ -1,24 +1,51 @@
 The expedition panel allows you to create a route through the galaxy, with waypoints, from a defined time and date to an end date.
 
-[[/images/MCsVqlL.png|Route and Expeditions]]
+[[/panelimages/expedition.png|Route and Expeditions]]
 
-To use, click on new route.  Enter the name of the route. Select the timescale for the expedition.
+The expedition lists the systems in order.
 
-Then you can enter systems manually into the System Name Column. As you enter them, it will show the distance between known systems. Systems from the history grid can be exported to this grid by right clicking and then "Add to", "Saved Route".
+Then you can enter systems manually into the System Name Column. As you enter them, it will show the distance between known systems.
+
+Note that systems from the history grid can be exported to this grid by right clicking and then Add to | Expedition.
+
+[[/panelimages/expeditionentry.png|Route and Expeditions]]
 
 Right clicking on an entry in the grid allows you copy, paste, insert and remove row entries. Using this you can re-order the route.
 
-Also you can left click on a row header, then drag up/down to move that row to the place you selected.  Release the left button to reorder.
+[[/panelimages/expeditionentryrightclick.png|Route and Expeditions]]
 
-You can then show the route on the 3D map.
+You can reorder the systems by left clicking on a row header, and then drag up/down to move that row to the place you selected.  Release the left button to reorder.
 
-Delete route allows you to remove routes saved.  Reverse route allows you to retrace your steps.
+The buttons along the top allow you to configure the expedition panel, from the left:
 
-To retrieve previous saved routes, use the drop down box to select the route to show.
+* Select route - load a saved route in
 
-You can import routes from the route panel using the import route button.
+* New expedition - clear the route
 
-You can import systems from a .txt file using Import file.  This file should just be a list of systems with a line feed between each system.
+* Save expedition - save to the name given in the route name box.
+
+* Delete expedition - delete the selected expedition
+
+* Import File - import either a CSV file of system names, a text file, or a JSON file.
+   CVS Column A is used for the system name. All other columns ignored.
+   Text file just consists of system names new line separated
+   JSON imports - see the export JSON for the format
+
+* Import route from [[route panel|Using the Route Panel]]
+
+* Import a Nav Route
+
+* Import the latest Nav Route
+
+* Import systems from EDSM or the systems database
+
+* Export the route to a file, either CSV or JSON file.
+
+* Show the expedition on the 3D Map.
+
+* Select the information known about the system. Various options are listed to show the same information as found in the [[surveyor|Using the Surveyor Panel]]
+
+* EDSM - Use EDSM to obtain information about a system.
 
 
 
