@@ -22,19 +22,29 @@ Click on Configure to get to the detailed configuration dialog:
 
 Here you can set:
 
+* Enable/Disable
+
 * ED/Steam Screenshot folder: Set this to the correct folder. See below.
 
-* Store Converted Pictures: Where to put the files after conversion.
-
 * Scan For: What files to scan for. Select BMP for ED launcher/ED, JPG/PNG (as selected by steam).
+
+* What to do with the original image: Leave, remove or move to.
+
+* Store Converted Pictures: Where to put the files after conversion.
 
 * Save As: What format to put the files in (note BMP cannot be used if the converted pictures folder is the same as ED screenshot folder)
 
 * In Sub Folder: Option to store the file in a subfolder of store converted pictures, which different naming schemes.
 
-* File Name Format: Use the drop down to select your preferred naming schema.
+* In File Name Format: Use the drop down to select your preferred naming schema.
 
-* Crop Image (and the settings): Cut the image to these specification.
+* Mark Hi-res in filename
+
+An example file name is showm
+
+* Clipboard - copy to clipboard either the master or image 1 or 2.
+
+* Crop/resize Image (and the settings): Cut the image to these specification.  Two crops/resize are supported per image, so you can get a thumbnail and a main image.
 
 ## To select scanning for BMPs from Elite Dangerous F10 button
 
