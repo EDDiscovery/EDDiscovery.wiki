@@ -57,6 +57,10 @@ These work with journal scans only:
 
 * You can find out how many children a scan has by Child.Count, or siblings by Sibling.Count
 
+* You can refer to the properties of its first star above a body with Star.<attribute>.
+
+* You can refer to the properties of its second star above a body with Star.Star.<attribute>.
+
 * You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon), Parent.Level and Parent.Parent.Level
 
 * For a body orbiting a barycentre, you can check its doing that using IsOrbitingBaryCentre. You can obtain the parameters of the Barycentre using Parents[1].Barycentre.* variables.  You can see other barycentres in their respective positions in the parents array which list the bodyids and types for each body above the scanned body, with the Parents[1].Type being "Star" "Planet", "PlanetaryRing", "StellarRing", "Station" or "null" (barycentre)
