@@ -47,19 +47,19 @@ Using the variables listed in the drop down button will refer to the current jou
 
 These work with journal scans only:
 
-* You can refer to the properties of its parent body by: Parent.<attribute>, such as Parent.IsStar, Parent.IsLandable
+* You can refer to the properties of its parent body by: Parent.attribute, such as Parent.IsStar, Parent.IsLandable
 
-* You can refer to the properties of a grandfather body by: Parent.Parent.<attribute>, such as Parent.Parent.IsStar, Parent.Parent.IsPlanet
+* You can refer to the properties of a grandfather body by: Parent.Parent.attribute, such as Parent.Parent.IsStar, Parent.Parent.IsPlanet
 
-* You can refer to the properties of a sibling object by: Sibling[number,1..].<attribute>, such as Sibling[1].IsTerraformable
+* You can refer to the properties of a sibling object by: Sibling[number,1..].attribute, such as Sibling[1].IsTerraformable
 
-* You can refer to the properties of a child object by: Child[number,1..].<attribute>, such as Child[1].IsTerraformable
+* You can refer to the properties of a child object by: Child[number,1..].attribute, such as Child[1].IsTerraformable
 
 * You can find out how many children a scan has by Child.Count, or siblings by Sibling.Count
 
-* You can refer to the properties of its first star above a body with Star.<attribute>.
+* You can refer to the properties of its first star above a body with Star.attribute
 
-* You can refer to the properties of its second star above a body with Star.Star.<attribute>.
+* You can refer to the properties of its second star above a body with Star.Star.attribute
 
 * You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon), Parent.Level and Parent.Parent.Level
 
