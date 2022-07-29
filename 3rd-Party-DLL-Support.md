@@ -51,15 +51,11 @@ Called when a commander has been loaded.
 
 * EDDNewJournalEntry(JournalEntry last_je)
 
-Called when a new journal entry has been received
+Called when a new journal entry has been received.  EDD Filtering and merging has been performed on this, see the unfiltered version for the raw journal stream.
 
 * EDDNewUiEvent(string json)
 
 Called when a new UI Event has been received. See EliteDangerousCore\UIEvents for definitions of events.  The JSON string contains the UI events class data.
-
-* string[] EDDConfigParameters(string [] values)
-
-Get or set config parameters.
 
 * EDDActionCommand( string cmdname, string[] parameters) [EDD only]
 
@@ -73,11 +69,15 @@ An EDD action script has passed a journal entry to the DLL
 
 EDD/EDDLite is terminating.
 
-* EDDConfig (V5)
+* string EDDConfig (string configin, bool editit) [EDD only]
 
 Called after Initialisation, with editit=false, it passes in a configuration string from EDD which was last saved (or "") and then saves the configuration string coming back from the function.  Also called with editit=true if the user has asked via the settings page for a configuration change.
 
 The string can be anything, JSON, discrete text etc.
+
+* EDDNewUnfilteredJournalEntry(JournalEntry je)
+
+Passed unfiltered (all journal entries raw from the journal file, unmerged and unfiltered) to the DLL.
 
 * Callbacks: RequestHistory(long index, bool isjid, out JournalEntry f) [EDD only]
 
