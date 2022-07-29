@@ -70,7 +70,7 @@ You can use automatic iteration variables Iter1 and Iter2 to iterate through arr
 The list of properties are:
 
 Name | Value | Journal Type
----- | ----- | ------------
+--- | --- | ---
 AmmoniaWorld | Boolean value: 1 = true, 0 = false: Is it an ammonia world | Scan
 Atmosphere | String value: Atmosphere string, can be none | Scan
 AtmosphereID | Enumeration: Unknown, No_atmosphere, Earth_Like, Ammonia, Water, Carbon_dioxide, Methane, Helium, Argon, Neon, Sulphur_dioxide, Nitrogen, Silicate_vapour, Metallic_vapour, Oxygen, , EDD ID | Scan
