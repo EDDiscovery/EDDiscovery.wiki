@@ -256,8 +256,8 @@ Sibling.Count | Integer value: Number of siblings | Scan
 Signals.Count | Integer value: Count of items. Use <name>[1..N].itemname for Signal information | Scan, FSSSignalDiscovered, SAASignalsFound, FSSBodySignals
 Signals[].ClassOfSignal | Enumeration: Station, Installation, NotableStellarPhenomena, ConflictZone, ResourceExtraction, Carrier, USS, Other, Signal class | FSSSignalDiscovered
 Signals[].Count | Integer value: Count of signals | Scan, SAASignalsFound, FSSBodySignals
-Signals[].ExpiryLocal | Date time value, US format: Optional signal expiry time, Local, US Style | FSSSignalDiscovered
-Signals[].ExpiryUTC | Date time value, US format: Optional signal expiry time, UTC, US style | FSSSignalDiscovered
+Signals[].ExpiryLocal | Date time value, US format: Optional signal expiry time, Local | FSSSignalDiscovered
+Signals[].ExpiryUTC | Date time value, US format: Optional signal expiry time, UTC | FSSSignalDiscovered
 Signals[].IsBio | Boolean value: 1 = true, 0 = false: Is bio signal | Scan, SAASignalsFound, FSSBodySignals
 Signals[].IsGeo | Boolean value: 1 = true, 0 = false: Is geo signal | Scan, SAASignalsFound, FSSBodySignals
 Signals[].IsGuardian | Boolean value: 1 = true, 0 = false: Is guardian signal | Scan, SAASignalsFound, FSSBodySignals
@@ -266,7 +266,7 @@ Signals[].IsOther | Boolean value: 1 = true, 0 = false: Is other signal | Scan, 
 Signals[].IsStation | Boolean value: 1 = true, 0 = false: Is it a station | FSSSignalDiscovered
 Signals[].IsThargoid | Boolean value: 1 = true, 0 = false: Is thargoid signal | Scan, SAASignalsFound, FSSBodySignals
 Signals[].IsUncategorised | Boolean value: 1 = true, 0 = false: Is uncategorised signal | Scan, SAASignalsFound, FSSBodySignals
-Signals[].RecordedUTC | Date time value, US format: When signal was recorded, US date style | FSSSignalDiscovered
+Signals[].RecordedUTC | Date time value, US format: When signal was recorded | FSSSignalDiscovered
 Signals[].SignalName | String value: Signal type string, FDName | FSSSignalDiscovered
 Signals[].SignalName_Localised | String value: Signal type localised | FSSSignalDiscovered
 Signals[].SpawningFaction | String value: Signal faction, FDName | FSSSignalDiscovered
