@@ -76,6 +76,8 @@ Expressions in sort are limited to just the current scan results and Child.Count
 The expression is normally Compare(left.variable,right.variable).  Pick on of the Scan variables below to sort on.
 
 
+## Properties
+
 The list of properties are:
 
 Name | Value | Journal Type
