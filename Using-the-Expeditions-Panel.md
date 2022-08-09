@@ -27,7 +27,7 @@ The buttons along the top allow you to configure the expedition panel, from the 
 * Delete expedition - delete the selected expedition
 
 * Import File - import either a CSV file of system names, a text file, or a JSON file.
-   CVS Column A is used for the system name. All other columns ignored.
+   CSV Column A is used for the system name. All other columns ignored.
    Text file just consists of system names new line separated
    JSON imports - see the export JSON for the format
 
