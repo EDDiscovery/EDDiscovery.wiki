@@ -82,10 +82,10 @@ The list of properties are:
 
 Name | Value | Journal Type
 --- | --- | ---
-AmmoniaWorld | Boolean value: 1 = true, 0 = false:  Is it an ammonia world | Scan
+AmmoniaWorld | Boolean value: 1 = true, 0 = false:<br />Is it an ammonia world | Scan
 Atmosphere | String value: Atmosphere string, can be none | Scan
-AtmosphereID | Enumeration: Unknown, No_atmosphere, Earth_Like, Ammonia, Water, Carbon_dioxide, Methane, Helium, Argon, Neon, Sulphur_dioxide, Nitrogen, Silicate_vapour, Metallic_vapour, Oxygen, , EDD ID | Scan
-AtmosphereProperty | Enumeration: None, Rich, Thick, Thin, Hot, EDD atmospheric property | Scan
+AtmosphereID | Enumeration: Unknown, No_atmosphere, Earth_Like,<br />Ammonia, Water, Carbon_dioxide, Methane, Helium,<br />Argon, Neon, Sulphur_dioxide, Nitrogen,<br />Silicate_vapour, Metallic_vapour, Oxygen, EDD ID | Scan
+AtmosphereProperty | Enumeration:<br />None, Rich, Thick, Thin, Hot, EDD atmospheric property | Scan
 Body | Integer value: Internal Frontier ID | ScanOrganic
 BodyDesignation | String value: EDD name for well known bodies | Scan
 BodyDesignationOrName | String value: EDD name or journal name | Scan
