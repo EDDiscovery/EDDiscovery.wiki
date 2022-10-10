@@ -1,4 +1,4 @@
-EDD allows automatic conversion of Elite Dangerous .bmp or Steams screenshots to other formats, with scaling/clipping.
+EDD allows automatic conversion of Elite Dangerous .bmp or Steam screenshots to other formats, with scaling/clipping.
 
 The screenshot dialog allows you to configure EDDiscovery to automatically recognise screenshots taken either inside Elite Dangerous (F10) or via Steam, and convert and rename them into another format.  Additionally you can crop them if required.
 
@@ -48,13 +48,13 @@ An example file name is showm
 
 ## To select scanning for BMPs from Elite Dangerous F10 button
 
-The correct folder for screenshots taken with Elite Dangerous is c:\users\<user name>\Pictures\Frontier Developments\Elite Dangerous.  Replace <user name> with your user name. Do a test screenshot and them ensure that .BMPs are in there from ED.
+The correct folder for screenshots taken with Elite Dangerous is c:\users\\<user name\>\Pictures\Frontier Developments\Elite Dangerous.  Replace <user name> with your user name. Do a test screenshot and them ensure that .BMPs are in there from ED.
 
 Save as JPG, PNG etc.  Do not select BMPs if the two folders are the same.
 
 ## To select scanning for Steam, you set up as follows:
 
-Select Scan for JPG or PNG, dependent on your steam F12 settings. The correct folder depends on where you store your steam game files, but it should be Steam root folder/userdata/steam ID/ED ID/screenshots.
+Select Scan for JPG or PNG, dependent on your steam F12 settings. The correct folder depends on where you store your steam game files, but it should be Steam root folder\userdata\steam ID\ED ID\screenshots.
 
 Save as JPG, PNG etc into a different folder than above. Do not delete the originals.
 
