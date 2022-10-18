@@ -53,7 +53,7 @@ Called when a commander has been loaded.
 
 Called when a new journal entry has been received.  EDD Filtering and merging has been performed on this, see the unfiltered version for the raw journal stream.
 
-* EDDNewUiEvent(string json)
+* EDDNewUIEvent(string json)
 
 Called when a new UI Event has been received. See EliteDangerousCore\UIEvents for definitions of events.  The JSON string contains the UI events class data.
 
@@ -78,6 +78,10 @@ The string can be anything, JSON, discrete text etc.
 * EDDNewUnfilteredJournalEntry(JournalEntry je)
 
 Passed unfiltered (all journal entries raw from the journal file, unmerged and unfiltered) to the DLL.
+
+* EDDMainFormShown()
+
+Called when main form is on screen
 
 * Callbacks: RequestHistory(long index, bool isjid, out JournalEntry f) [EDD only]
 
