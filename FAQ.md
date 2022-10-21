@@ -1,4 +1,4 @@
-# Use an SDD to host EDD
+# Use a SDD to host EDD
 
 * For optimal performance with the system DB, containing many millions of coordinates, you should use an SDD to store it.  If your C: is an SDD and you use the standard installer, you're good.  Or use the portable version and copy it to the SDD drive.
 
