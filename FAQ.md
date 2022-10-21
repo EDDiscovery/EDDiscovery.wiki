@@ -27,8 +27,8 @@ If you're putting the program on a Hard Disk Drive (not an SDD), select a smalle
 # Can't see a pop out... 
 * See [[Menu Options|Menu Options]] for options under Tools to reset your panel visibility.
 
-# Configuration Options
-* Check out [[Configuration Options|Configuration Options]] for options that you can configure EDDiscovery on start up.
+# Command Line Options
+* Check out [[Command Line Options|Command Line Options]] for options that you can configure EDDiscovery on start up.
 
 # Geo/Bio Signals
 * Can EDDiscovery show details of geological/biological signals reported by the FSS?  If you're using Horizons 4.0 or Odyssey: Yes, Frontier updated their code and so did we. If you're using any Elite version below 4.0: No, Frontier didn't backport the required changes to the old game versions.
