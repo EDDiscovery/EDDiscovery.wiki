@@ -1,4 +1,4 @@
-The commodities count panel shows the current state and number of known commodities recorded by the Journal, at the [[history cursor|Using the History Grid]] position.
+The commodities count panel shows the current state and number of known commodities recorded by the Journal, at the [[history cursor|Using the History Tab]] position.
 
 [[/images/commoditiespanel.png|Commodities]]
 
