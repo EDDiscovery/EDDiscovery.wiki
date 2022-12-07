@@ -20,20 +20,25 @@ Double click on the row of the event and it will expand the row height or pop ou
 
 Each column is sortable, click on the column header to sort under that item.
 
-Using the time drop down selection, you can filter events by how long ago they occurred.
+The toolbar controls are as follows:
 
-Using the search text box, you can filter events by if they contain this bit of text (any Column). From 15.0 you can also use station:wildcard, stationfaction:wildcard, system:wildcard or body:wildcard to filter on on entries occurring at a specific place. Quote the wildcard if it has spaces in it.
+* Time Limit. Using the time drop down selection, you can filter events by how long ago they occurred.
 
-Using the event filter drop down, you can filter events by specific event types.
+* Search text box. You can filter events by if they contain this bit of text (any Column). From 15.0 you can also use station:wildcard, stationfaction:wildcard, system:wildcard or body:wildcard to filter on on entries occurring at a specific place. Quote the wildcard if it has spaces in it.
 
-Use the [[Field Filter|Using the Field Filter]] to filter out entries matching criteria.  The journal view gives you a good idea of the fields you can pick.  If you have the event in memory already the field entries available will be listed.
+* Marked.  You can mark a journal entry (right click on a journal row and mark it).  Marked entries which are displayed by the grid are shown in the drop down list, select on one to go directly to that marked entry.  You can unmark by right clicking again on the row and remove the mark.  
 
-You can export to excel/csv format using the next button.
+* Event filter. Use the event filter drop down, you can filter events by specific event types.
 
-The green up arrow says move the cursor to the latest entry every time a new event is received by EDD from Elite.
+* Field Filter. Use the [[Field Filter|Using the Field Filter]] to filter out entries matching criteria.  The journal view gives you a good idea of the fields you can pick.  If you have the event in memory already the field entries available will be listed.
 
-The final button turns on/off outlining.  Outlining allows you to roll up areas of the history for compactness.
+* Export grid. You can export to excel/csv format using the next button.
 
+* Cursor to top on next journal entry. The green up arrow says move the cursor to the latest entry every time a new event is received by EDD from Elite.
+
+* Word wrap on/off
+
+* Outlining control. This button turns on/off outlining and allows control over how the grid is outlined.  Outlining allows you to roll up areas of the history for compactness.  The outline is shown to the left of the grid. Click on the + and - buttons to roll up sections of the grid.
 
 # Column Resizing
 
@@ -47,27 +52,35 @@ You can click drag down on the grid to select multiple entries at one time for r
 
 Right click either on a previous selection or a entry and you will be presented with the following options:
 
-[[/images/historyrightclickoptions.png|Right click options]]
+* Marked - mark or unmark a journal entry
+
+* Remove sorting of columns
+
+* Set note in a dialog box (same as double clicking on the note cell itself)
+
+* Create/edit bookmark on the system that this journal entry relates to
+
+* Set a Start/Stop point for travel calculations. The system info shows accumulated distance, as does the FSD Jump entry if the jump is within a start/stop marker area.
+
+* Jump to next start/stop marker downwards
 
 * Go to star on 3D Map : Open the [[3D Map|Using the 3D Map]] and go to this system.
 
+* View On EDSM: Open a web page on this system
+
 * Star Map Colour: Set the colour to show on the 3D Map for this entry.
+
+* Add To: Add system or systems to one of the other EDD panels. 
+
+* Move Entries to another Commander: **Advanced**. Move all selected entries to another commander.  Be very careful.
 
 * Hide Entries: Clicking on a range, or a single entry, and using this moves the entry to the hidden commander.  You can see hidden entries by using the [[commander selection drop down|Using the History Tab]] to select 'Hidden commander'.  You can then move them back to another commander using the next option.
 
-* Move Entries to another Commander: **Advanced**. Move the entry to another commander.  Not recommended now, since ED Discovery 2.2, but retained to support older entries from 2.1 and before.
-
-* Add To: Add system or systems to one of the trilateration dialogs or to the routing page.  This will send it to child panels of this history grid. This will only work with the primary history grid, or if a history grid is inside another splitter/grid and it has applicable types of panels also inside that splitter/grid.
-
-* View On EDSM: Open a web page on this system
-
-* Set Start/Stop point for travel calculations: Use to set up travel calculation of distance and time by setting start and end points
-
 * Remove Journal Entry: **Advanced, Caution**. Delete this entry entirely.  Use with caution. Useful for the EDD Set Item entry (which the user creates]].  If journals are rescanned, the entry may reappear.
 
-* Set Note: An alternate way of entering a note rather than using the note box on the right
-
 * Run Actions on this entry.  Re-run any actions that apply to this entry.
+
+* Copy journal entry to clipboard and log. Useful if you want to see the underlying journal entry from the frontier journal logs.
 
 * Show lines in system visited fore colour. In the deep and dark past, back in 2015, Cmdr Finwen highlighted systems which had known positions in this colour.  If this tick is off, systems with position are shown in normal grid fore colour therefore obeying the standard grid colour scheme.  If this tick is on, systems with position are shown in system visited fore colour. Systems without position are highlighted in red. Leave this off unless you want to go back to 2015!
 
