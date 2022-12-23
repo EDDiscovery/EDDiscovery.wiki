@@ -1,10 +1,8 @@
-Out of the box EDDiscovery looks like this:
+Out of the box, from 16.0, EDDiscovery looks like this on windows:
 
-[[/panelimages/qPS4jXn.png|]]
+[[/panelimages/FrontScreen.png|]]
 
-A typical windows program.
-
-Using the setting page, Theme section you can configure the look and feel of the program to a much more modern look.
+Using the setting page, Theme section you can configure the look and feel of the program:
 
 [[/panelimages/GTlrXLc.png|]]
 
@@ -13,3 +11,7 @@ You can pick one of the default themes, available via the drop down menu.  You c
 [[/panelimages/themer.png|]]
 
 EDDiscovery keeps the theme you selected, or any edits, over close.  If you want permanently store the edited theme, either so you can select another one for now, or to share the theme with others, you can save the theme to disk.  The newly created theme will them be available (if stored in the default folder) in the drop down box.
+
+You can go back to the 90s with the default windows theme:
+
+[[/panelimages/qPS4jXFrontScreenWindows.png|]]
