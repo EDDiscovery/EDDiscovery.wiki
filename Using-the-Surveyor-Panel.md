@@ -2,6 +2,8 @@ The surveyor panel gives you information on the scans you have made in the curre
 
 [[/panelimages/surveyor.png|]]
 
+See this [video](https://youtu.be/dcuNn4o7gJ4) for more help!
+
 The surveyor lists interesting information about the system your in, configurable to report various built in searches or use one of the searches defined in the [[Search Scan Panel|Using the Search Scans Panel]].
 
 The surveyor, when configured, will show estimated value of the scans already performed on the system, and the number of bodies scanned of the system.
