@@ -247,7 +247,7 @@ Parents[].IsPlanet | Boolean value: 1 = true, 0 = false: Is node a planet | Scan
 Parents[].IsStar | Boolean value: 1 = true, 0 = false: Is node a star | Scan
 Parents[].Type | String value: Type of node, Null = barycentre, Planet, Star | Scan
 PlanetClass | String value: Long text name from journal | Scan
-PlanetTypeID | Enumeration: Unknown_Body_Type, Metal_rich_body, High_metal_content_body, Rocky_body, Icy_body, Rocky_ice_body, Earthlike_body, Water_world, Ammonia_world, Water_giant, Water_giant_with_life, Gas_giant_with_water_based_life, Gas_giant_with_ammonia_based_life, Sudarsky_class_I_gas_giant, Sudarsky_class_II_gas_giant, Sudarsky_class_III_gas_giant, Sudarsky_class_IV_gas_giant, Sudarsky_class_V_gas_giant, Helium_rich_gas_giant, Helium_gas_giant, EDD Enum | Scan
+PlanetTypeID | Enumeration: Unknown_Body_Type, Metal_rich_body, High_metal_content_body, Rocky_body, Icy_body, Rocky_ice_body, Earthlike_body, Water_world, Ammonia_world, Water_giant, Water_giant_with_life, Gas_giant_with_water_based_life, Gas_giant_with_ammonia_based_life, Sudarsky_class_I_gas_giant, Sudarsky_class_II_gas_giant, Sudarsky_class_III_gas_giant, Sudarsky_class_IV_gas_giant, Sudarsky_class_V_gas_giant, Helium_rich_gas_giant, Helium_gas_giant | Scan
 PlanetTypeText | String value: Localised Name | Scan
 Region | String value: FDName Region of galaxy | CodexEntry
 Region_Localised | String value: Localised name of region | CodexEntry
