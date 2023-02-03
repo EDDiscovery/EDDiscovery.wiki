@@ -8,7 +8,7 @@ The surveyor lists interesting information about the system your in, configurabl
 
 The surveyor, when configured, will show estimated value of the scans already performed on the system, and the number of bodies scanned of the system.
 
-If the body is mapped by you, a M inside a circle &#9422; is shown against the body.
+If the body is mapped by you, a M inside a circle &#9410; is shown against the body.
 
 If the body has organic scans, a organic symbol is shown.  If all genus's on the planet are mapped, a organic symbol with a tick will be shown.
 
