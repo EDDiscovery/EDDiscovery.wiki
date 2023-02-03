@@ -10,7 +10,7 @@ The surveyor, when configured, will show estimated value of the scans already pe
 
 If the body is mapped by you, a M inside a circle &#9410; is shown against the body.
 
-If the body has organic scans, a organic symbol is shown.  If all genus's on the planet are mapped, a organic symbol with a tick will be shown.
+If the body has organic scans, a organic symbol &#9004; is shown.  If all genus's on the planet are mapped, a organic symbol with a tick &#9004;&#10003; will be shown.
 
 ## Configure
 
