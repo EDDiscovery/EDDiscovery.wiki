@@ -135,8 +135,8 @@ EventFilterName | String value: Scan Auto, Scan Basic, Scan Nav, Scan | Scan
 EventTimeLocal | Date time value, US format: Local | All
 EventTimeUTC | Date time value, US format: UTC | All
 EventType | String value: Event type (Scan etc) | All
-GasGiant | Boolean value: 1 = true, 0 = false: Is it a gas giant world | Scan
-GasWorld | Boolean value: 1 = true, 0 = false: Is it an gas world | Scan
+GasGiant | Boolean value: 1 = true, 0 = false: Is it a with water based or ammonia based life | Scan
+GasWorld | Boolean value: 1 = true, 0 = false: Is it a gas giant (no water giant) | Scan
 Genus | String value: Frontier Genus ID | ScanOrganic
 Genus_Localised | String value: Genus in localised text | ScanOrganic
 HasAtmosphere | Boolean value: 1 = true, 0 = false: Does it have atmosphere | Scan
