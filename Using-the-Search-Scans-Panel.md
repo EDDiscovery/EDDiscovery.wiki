@@ -139,6 +139,8 @@ GasGiant | Boolean value: 1 = true, 0 = false: Is it a gas giant with water base
 GasWorld | Boolean value: 1 = true, 0 = false: Is it a gas giant (no water giant) | Scan
 Genus | String value: Frontier Genus ID | ScanOrganic
 Genus_Localised | String value: Genus in localised text | ScanOrganic
+Genuses[].Genus | String value: Frontier Genus ID | Scan, SAASignalsFound
+Genuses[].Genus_Localised | String value: Genus in localised text | Scan, SAASignalsFound
 HasAtmosphere | Boolean value: 1 = true, 0 = false: Does it have atmosphere | Scan
 HasAtmosphericComposition | Boolean value: 1 = true, 0 = false: Does body have atmosphere composition list | Scan
 HasBelts | Boolean value: 1 = true, 0 = false: Does the body have belts | Scan
