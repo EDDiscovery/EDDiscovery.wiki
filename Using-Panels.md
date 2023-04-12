@@ -72,11 +72,9 @@ Scans and Stars:
 
 * [[Organic Scans|Using the Organic Scans]] : Organic scans in total, and can be used in a transparent window to track scans on ground
 
-* [[Trilateration|Using the Trilateration Panel]] : Allows trilateration submissions to EDSM 
+* [[Trilateration|Using the Trilateration Panel]] : Allows trilateration submissions to EDSM
 
 * [[EDSM Panel|Using the WebView Panels]] : View EDSM in program, tracks your system automatically
-
-* [[EDDB Panel|Using the WebView Panels]]  : View EDDB in program, tracks your system automatically
 
 * [[Inara Panel|Using the WebView Panels]] : View Inara in program, tracks your system automatically
 
@@ -88,11 +86,11 @@ Logs and Bookmarks:
 
 * [[Captains Log panel|Using the Captains Log Panel]] : Allows you to make notes against time and date.
 
-Searchers and Discoveries 
+Searchers and Discoveries
 
 * [[Search Panel|Using the Search Panel]] : Search for materials, stars and scans - see the following sub panels
 
-    * [[Search Stars Sub Panel of Search|Using the Search Stars Panel]] : Search for stars. 
+    * [[Search Stars Sub Panel of Search|Using the Search Stars Panel]] : Search for stars.
 
     * [[Search Materials/Commodities Sub Panel of Search|Using the Search Materials Commodities Panel]] : Search for materials or commodities.
 
@@ -150,9 +148,9 @@ All panels can be popped out into their own windows. When so, icons along the to
 
 [[/images/summarypanel3.png|non transparent]]
 
-The icons along the top configure it.  
+The icons along the top configure it.
 
-* T controls the transparency: 
+* T controls the transparency:
 
 T No box = No transparency
 
@@ -164,13 +162,13 @@ Tf = Transparent, but the form does not become opaque and activated when you mov
 
 Use Tf for panels which are over layed on the Elite screen when it is running in borderless or windowed mode (use the Elite graphics options to configure this).
 
-* C means caption("Summary panel") on/off, 
+* C means caption("Summary panel") on/off,
 
-* The box with dots mean show in taskbar on/off.  
+* The box with dots mean show in taskbar on/off.
 
 * The empty rectangle is top most on/off.  Use this, with Elite running in borderless mode, and drag the window over the top of Elite to have an overlay panel.
 
-* Minimise 
+* Minimise
 
 * Close.
 

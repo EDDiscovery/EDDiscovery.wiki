@@ -35,7 +35,7 @@ Here you can configure:
    * Click on any other option to send this data to other services
    * See the [video on 12.0](https://youtu.be/frG6lBAiLcg)
 
-* EDDN Integration: Select if you want to send information to the EDDN network (which you probably do if you like using EDDB etc since they rely on our data feeds)
+* EDDN Integration: Select if you want to send information to the EDDN network (which you probably do if you like using the websites since they rely on our data feeds)
 
 * EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
 
@@ -107,7 +107,7 @@ Use to select another EDD language.  Note not all languages have everything tran
 * You can set permissions on DLL, revoking or adding them using the permissions button
 * You can configure a DLL (if it supports a configuration interface) by using the Configure button.
 
-See [[DLL Support|3rd Party DLL Support]] 
+See [[DLL Support|3rd Party DLL Support]]
 
 # Advanced
 
