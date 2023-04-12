@@ -6,9 +6,9 @@ At each game start, and as each Commodity is bought, sold or ejected, Elite Dang
 
 [[/images/commoditiespanel2.png|Commodity Bought]]
 
-EDDiscovery tracks these and provides you with totals at the point the history where the history cursor is.  If its at the top of the history window, its the current count.  
+EDDiscovery tracks these and provides you with totals at the point the history where the history cursor is.  If its at the top of the history window, its the current count.
 
-As you scroll the cursor through the entries, the table updates to show you the state at that point.  
+As you scroll the cursor through the entries, the table updates to show you the state at that point.
 
 EDDiscovery monitors all usage of commodities.
 
