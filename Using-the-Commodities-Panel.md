@@ -6,16 +6,29 @@ At each game start, and as each Commodity is bought, sold or ejected, Elite Dang
 
 [[/images/commoditiespanel2.png|Commodity Bought]]
 
+# How the panel works
+
+At each game start, and as each Resource is bought, sold or ejected, Elite Dangerous places a entry in the journal indicating this.
+
 EDDiscovery tracks these and provides you with totals at the point the history where the history cursor is.  If its at the top of the history window, its the current count.
 
 As you scroll the cursor through the entries, the table updates to show you the state at that point.
 
-EDDiscovery monitors all usage of commodities.
+You can use the wanted column to enter how many you want of a particular type.   This will then generate a shopping list of all resources at the top.
+You can size the top area by using a splitter control, hover over the top of the grid.
 
-The commodity panel shows the name and type of the commodity. It gives the number of items you have.  It also gives you the average price seen of the item.
+In transparent mode, only the wanted list is shown, not the grid, so you can position this wanted list over the top of the elite game screen and have a shopping list in view at all times.
 
-The final column shows the recipes that use that commodity. You can either hover over this for a pop out to expand the recipe list, or double click on the recipe entry cell to expand the row.  Right click on the row and select show recipe in pop up to open a pop up window with the recipe list.  Finally, if you prefer all recipes to be expanded by default, un-click Truncate Text.
+# Controls
 
-# Auto Removing Commodities with zero count
+* X removes all wanted counts
 
-Click on remove zero items to have EDDiscovery remove items which have zero counts.  They will be removed at the next point when a new commodity is bought, sold or ejected.
+* 0 click on remove zero items to have EDDiscovery remove items which have zero counts.  They will be removed at the next point when a new resource is bought, sold or ejected.
+
+* Word wrap allows text to flow over one line
+
+* A alows the font of the wanted list to be configured
+
+* Excel download allows the table to be exported
+
+
