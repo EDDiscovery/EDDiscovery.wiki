@@ -2,6 +2,9 @@ The Nearest stars panel shows the list of stars closest to the system selected b
 
 [[/panelimages/neareststars.png|Nearest stars]]
 
-Right click to add to trilat panel or see them on EDSM.
+Setting a maximum distance calculates a sphere with a radius of that value and outputs systems inside that sphere. Setting a minimum distance calculates a sphere with a radius of that value and eliminates all systems in that inner sphere.
+Checking "cube" ignores the minimum distances and calculates a cube with your current system in the centre and a side length of two times the given maximum distance. Note that the farthest systems in this cube can be farther away than the maximum distance (maximum distance times the square root of 3).
+
+Right click to add to trilateration panel or see them on EDSM.
 
 The panel is a read only panel. You can pop out the panel to a window if required.
