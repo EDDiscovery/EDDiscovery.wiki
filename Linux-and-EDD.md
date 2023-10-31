@@ -59,7 +59,7 @@ git checkout <master or commit>
 git submodule init
 git submodule update
 nuget restore
-chmod x+ monobuild
+chmod +x monobuild
 ./monobuild
 cd EDDiscovery/bin/Debug
 mono --debug EDDiscovery.exe
@@ -75,7 +75,7 @@ git checkout Release_16.2
 git submodule init
 git submodule update
 nuget restore
-chmod x+ monobuild
+chmod +x monobuild
 ./monobuild
 cd EDDiscovery/bin/Debug
 mono --debug EDDiscovery.exe
