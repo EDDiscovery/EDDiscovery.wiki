@@ -51,6 +51,7 @@ Check that msbuild is available. Some distributions leave it out. If not, try us
 
 Check out the source code using GIT. **Try and use a commit associated with a release**, as the master may be in development so may not work.
 
+In general the commands are:
 ```
 git clone https://github.com/EDDiscovery/EDDiscovery.git
 cd EDDiscovery
@@ -63,6 +64,23 @@ chmod x+ monobuild
 cd EDDiscovery/bin/Debug
 mono --debug EDDiscovery.exe
 ```
+
+As an example if you want to built version 16.2 the commands would be:
+
+```
+git clone https://github.com/EDDiscovery/EDDiscovery.git
+cd EDDiscovery
+git fetch origin Release_16.2
+git checkout Release_16.2
+git submodule init
+git submodule update
+nuget restore
+chmod x+ monobuild
+./monobuild
+cd EDDiscovery/bin/Debug
+mono --debug EDDiscovery.exe
+```
+The release names can be seen on the left side of the [releases page](https://github.com/EDDiscovery/EDDiscovery/releases).
 
 The appfolder is present under ~/.local/share/EDDiscovery
 
