@@ -47,19 +47,19 @@ Floating point numbers, integers (to 64 bit precision), "string" and 'char' are 
 
 Expressions support the following inbuilt functions:
 
-* Maths functions: Abs(d), Acos(d), Asin(d), Atan(d), Ceiling(d), Cos(d), Cosh(d) ,Exp(d),Floor(d), Log(d), Log10(d) , Sin(d), Sinh(d), Sqrt(d), Tan(d) , Tanh(d) , Truncate(d): see c# Math class
+* Abs(d), Acos(d), Asin(d), Atan(d), Ceiling(d), Cos(d), Cosh(d) ,Exp(d),Floor(d), Log(d), Log10(d) , Sin(d), Sinh(d), Sqrt(d), Tan(d) , Tanh(d) , Truncate(d): see c# Math class
 
-* Character functions: IsControl(i), IsDigit(i), IsLetter(i), IsLower(i), IsNumber(i), IsPunctuation(i), IsSeparator(i), IsSurrogate(i), IsSymbol(i), IsUpper(i), IsWhiteSpace(i): see c# Char class. A numberic character code
+* IsControl(i), IsDigit(i), IsLetter(i), IsLower(i), IsNumber(i), IsPunctuation(i), IsSeparator(i), IsSurrogate(i), IsSymbol(i), IsUpper(i), IsWhiteSpace(i): see c# Char class. A numeric character code
 
-* String functions:  ToLower(s/i), ToUpper(s/i) : Converted with invariant culture. Either a string or an integer character code.
+* ToLower(s/i), ToUpper(s/i) : Converted with invariant culture. Either a string or an integer character code.
 
-* More Maths: Max(d,d), Min(di,d), Pow(d,d), Sign(d)
+* Max(d,d), Min(di,d), Pow(d,d), Sign(d) : More maths
 
 * Round(d [,i] ): see c# Round, second digit is precision to round to.
 
-* Fp(d), double(d), float(d) : convert integer to floating point
+* Fp(i/d), double(i/d), float(i/d) : convert to floating point
 
-* eval(s) : evaluate string s and return the result.
+* Eval(s) : evaluate string s and return the result.
 
 * ToString(s,format-s): Convert number to string, using c# format-s (such as N1. #.##)
 
