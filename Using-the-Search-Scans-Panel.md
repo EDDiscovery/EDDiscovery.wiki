@@ -39,9 +39,40 @@ Using the drop down button on the left expression gives you a list of properties
 
 The method is to pick your parameter from the drop down list in the condition. You then choose the operation to perform (Equals, Less, greater than etc, and if its a string/numeric comparison) and then enter the value your comparing again.  The tooltip can give you hints on the unit values of the parameter.
 
-You can use full C style expressions on either side of the equation, such as nRadius*5, or (nRadius+10)*5.
+## Evaluator
 
-Expressions support the following inbuilt functions: Abs, Acos , Asin, Atan, Ceiling, Cos, Cosh ,Exp,Floor, Log, Log10 , Sin, Sinh, Sqrt, Tan , Tanh , Truncate, Max, Min, Pow, Round, Sign, Fp (or Float or Double), Eval
+You can use full C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.
+
+Floating point numbers, integers (to 64 bit precision), "string" and 'char' are supported.  'char' is converted to its integer equivalent.
+
+Expressions support the following inbuilt functions:
+
+Maths functions: Abs(d), Acos(d), Asin(d), Atan(d), Ceiling(d), Cos(d), Cosh(d) ,Exp(d),Floor(d), Log(d), Log10(d) , Sin(d), Sinh(d), Sqrt(d), Tan(d) , Tanh(d) , Truncate(d): see c# Math class
+
+Character functions: IsControl(i), IsDigit(i), IsLetter(i), IsLower(i), IsNumber(i), IsPunctuation(i), IsSeparator(i), IsSurrogate(i), IsSymbol(i), IsUpper(i), IsWhiteSpace(i): see c# Char class. A numberic character code
+
+String functions:  ToLower(s/i), ToUpper(s/i) : Converted with invariant culture. Either a string or an integer character code.
+
+More Maths: Max(d,d), Min(di,d), Pow(d,d), Sign(d)
+
+Round(d [,i] ): see c# Round, second digit is precision to round to.
+
+Fp(d), double(d), float(d) : convert integer to floating point
+
+eval(s) : evaluate string s and return the result.
+
+ToString(s,format-s): Convert number to string, using c# format-s (such as N1. #.##)
+
+Unicode(i) : Convert unicode character given by i to string
+
+Contains(s,p-s [,culture-s]) : Does string s contain p-s.  Standard comparision is InvariantCultureIgnoreCase. Use "InvariantCulture" for case sensisitve. CurrentCulture (default is culture string is not recognised) and CurrentCultureIgnoreCase is also supported
+
+Compare(d/s,d/s): compare number or string. Return -1 first is less than second, 0 equal, 1 first is greater than second
+
+Substring(s,start-i,length-i): return part of string, starting at start, or length characters.  if start < 0 or >= length returns empty string. Length may be bigger than string length and will return rest.
+
+IndexOf(s,p-s [,index-i [,culture-s]) : Find index of p-s in s, given a optional start index and optional culture. if index < or >= length returns -1.
+
 
 ## Journal event Properties
 
