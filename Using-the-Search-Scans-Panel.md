@@ -47,31 +47,31 @@ Floating point numbers, integers (to 64 bit precision), "string" and 'char' are 
 
 Expressions support the following inbuilt functions:
 
-Maths functions: Abs(d), Acos(d), Asin(d), Atan(d), Ceiling(d), Cos(d), Cosh(d) ,Exp(d),Floor(d), Log(d), Log10(d) , Sin(d), Sinh(d), Sqrt(d), Tan(d) , Tanh(d) , Truncate(d): see c# Math class
+* Maths functions: Abs(d), Acos(d), Asin(d), Atan(d), Ceiling(d), Cos(d), Cosh(d) ,Exp(d),Floor(d), Log(d), Log10(d) , Sin(d), Sinh(d), Sqrt(d), Tan(d) , Tanh(d) , Truncate(d): see c# Math class
 
-Character functions: IsControl(i), IsDigit(i), IsLetter(i), IsLower(i), IsNumber(i), IsPunctuation(i), IsSeparator(i), IsSurrogate(i), IsSymbol(i), IsUpper(i), IsWhiteSpace(i): see c# Char class. A numberic character code
+* Character functions: IsControl(i), IsDigit(i), IsLetter(i), IsLower(i), IsNumber(i), IsPunctuation(i), IsSeparator(i), IsSurrogate(i), IsSymbol(i), IsUpper(i), IsWhiteSpace(i): see c# Char class. A numberic character code
 
-String functions:  ToLower(s/i), ToUpper(s/i) : Converted with invariant culture. Either a string or an integer character code.
+* String functions:  ToLower(s/i), ToUpper(s/i) : Converted with invariant culture. Either a string or an integer character code.
 
-More Maths: Max(d,d), Min(di,d), Pow(d,d), Sign(d)
+* More Maths: Max(d,d), Min(di,d), Pow(d,d), Sign(d)
 
-Round(d [,i] ): see c# Round, second digit is precision to round to.
+* Round(d [,i] ): see c# Round, second digit is precision to round to.
 
-Fp(d), double(d), float(d) : convert integer to floating point
+* Fp(d), double(d), float(d) : convert integer to floating point
 
-eval(s) : evaluate string s and return the result.
+* eval(s) : evaluate string s and return the result.
 
-ToString(s,format-s): Convert number to string, using c# format-s (such as N1. #.##)
+* ToString(s,format-s): Convert number to string, using c# format-s (such as N1. #.##)
 
-Unicode(i) : Convert unicode character given by i to string
+* Unicode(i) : Convert unicode character given by i to string
 
-Contains(s,p-s [,culture-s]) : Does string s contain p-s.  Standard comparision is InvariantCultureIgnoreCase. Use "InvariantCulture" for case sensisitve. CurrentCulture (default is culture string is not recognised) and CurrentCultureIgnoreCase is also supported
+* Contains(s,p-s [,culture-s]) : Does string s contain p-s.  Standard comparision is InvariantCultureIgnoreCase. Use "InvariantCulture" for case sensisitve. CurrentCulture (default is culture string is not recognised) and CurrentCultureIgnoreCase is also supported
 
-Compare(d/s,d/s): compare number or string. Return -1 first is less than second, 0 equal, 1 first is greater than second
+* Compare(d/s,d/s): compare number or string. Return -1 first is less than second, 0 equal, 1 first is greater than second
 
-Substring(s,start-i,length-i): return part of string, starting at start, or length characters.  if start < 0 or >= length returns empty string. Length may be bigger than string length and will return rest.
+* Substring(s,start-i,length-i): return part of string, starting at start, or length characters.  if start < 0 or >= length returns empty string. Length may be bigger than string length and will return rest.
 
-IndexOf(s,p-s [,index-i [,culture-s]) : Find index of p-s in s, given a optional start index and optional culture. if index < or >= length returns -1.
+* IndexOf(s,p-s [,index-i [,culture-s]) : Find index of p-s in s, given a optional start index and optional culture. if index < or >= length returns -1.
 
 
 ## Journal event Properties
