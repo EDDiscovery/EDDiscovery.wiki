@@ -73,6 +73,19 @@ Expressions support the following inbuilt functions:
 
 * IndexOf(s,p-s [,index-i [,culture-s]) : Find index of p-s in s, given a optional start index and optional culture. if index < or >= length returns -1.
 
+For the searchs we support functions which search across bodies in the system
+
+* BodiesPropertyCount(propertyname)
+ Search across all bodies in the system for this boolean property name taken from the Scan (see below, and example is IsLandable) to be true and return the number of bodies which has this true.
+
+* StarBodiesPropertyCount(propertyname)
+ As above but just for bodies under the same star as this body
+
+* BodiesExprCount(expr)
+ Search all bodies and count which ones this expression is true for. For example BodiesExprCount(nMassEM>=0.8 && nMassEM<=1.2 && IsPlanet) counds all bodies which has this mass range and is a planet
+
+* StarBodiesExprCount(expr)
+ As above but just for bodies under the same star as this body
 
 ## Journal event Properties
 
@@ -98,7 +111,7 @@ These work with journal scans only:
 
 * For a body orbiting a barycentre, you can check its doing that using IsOrbitingBarycentre. You can obtain the parameters of the Barycentre using Parents[1].Barycentre.* variables.  You can see other barycentres in their respective positions in the parents array which list the bodyids and types for each body above the scanned body, with the Parents[1].Type being "Star" "Planet", "PlanetaryRing", "StellarRing", "Station" or "null" (barycentre)
 
-You can use automatic iteration variables Iter1 and Iter2 to iterate through arrays.  Use such as Child[Iter1].IsTerraformable causes the expression to iterate through all children.  if Iter2 is used, it iterates as the inner loop, with Iter1 as the outer loop.
+You can use automatic iteration variables Iter1, Iter2, Iter3 etc to iterate through arrays.  Use such as Child[Iter1].IsTerraformable causes the expression to iterate through all children.  if Iter2 is used, it iterates as the inner loop, with Iter1 as the outer loop.
 
 ## Sorting
 
