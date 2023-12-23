@@ -1,4 +1,4 @@
-The 3D Map shows a view of the galaxy with your travel history, EDSM known bodies, Marx known nebula and EDSM Stars.
+The 3D Map shows a view of the galaxy with your travel history, EDSM known bodies, GEC Catalogm, Marx known nebula and stars from your system database.
 
 [[/images/3dmap1.png|]]
 
@@ -8,7 +8,7 @@ You can open more than one 3d map panel at a time. Each retains its own settings
 
 Note that if too many are open, EDD may exit suddenly due to the openGL graphics system running out of memory and causing a shutdown without warning.  Best practise is to open only a single one and ensure stability on your system before trying one 3d or local map at a time.
 
-## Use
+# Use
 
 The 3dmap shows you the galaxy.  You have two positions to control:
 
@@ -72,9 +72,9 @@ Shift doubles the speed when combined.
 Others:
 * Ctrl M = Change Y hold mode
 
-### EDSM Stars
+## Galaxy Stars
 
-When you zoom in so the lookat to eye distance is less than 400 ly, and the Galaxy Stars is enabled, then the program will attempt to load EDSM stars from your system DB.
+When you zoom in so the lookat to eye distance is less than 400 ly, and the Galaxy Stars is enabled, then the program will attempt to load stars from your system DB.
 
 You need to have the system DB populated with stars in the area of the lookat position for this to work. See the Settings panel.
 
@@ -84,13 +84,13 @@ A database icon on the bottom right lights up to show you the database is being 
 
 If too many stars are loaded (see the Galaxy stars display limit) then the oldest loaded stars are discarded.
 
-## Galaxy Menu
+# Galaxy Menu
 
 [[/images/3dmap2.png|]]
 
 The menu allows you to control the look of the galaxy map.
 
-### Configure map
+## Configure map
 
 * Select between 3D (perspective) or 2D (orthographic) projections
 * Select between elite movement (Hold Y when translating X/Z) or full 3D movement
@@ -100,7 +100,7 @@ The menu allows you to control the look of the galaxy map.
 * Display the Nav route
 * Display bookmarks
 
-### Galaxy Stars
+## Galaxy Stars
 
 Configure how the map displays any stars loaded from EDSM in your system database:
 
@@ -108,23 +108,26 @@ Configure how the map displays any stars loaded from EDSM in your system databas
 * Show names of stars
 * Determine how many stars are displayed. There are four settings. The more you select, the more graphics memory is used. If your selection exceeds your graphics card capability, then EDD may terminate sudden
  due to out of graphics memory. Use Low or Medium as a preference.  See above for notes about how you can run out of memory using too many panels.
+* Select the scaling of stars as you move away from them. Keeping this high makes the stars more visible at a distance
 
-### Travel Path
+## Travel Path
 
 Configure how your travel path is shown:
 
-* Enable/Disable
-* Show names of stars
+* Enable/Disable the Path
+* Enable/Disable the Star
+* Enable/Disable the showing of star names
 * Select start/end date of travel path shown.
  
-### Galaxy Objects
+## Galaxy Objects
 
 Configure which galaxy objects (nebula, black holes, etc) are shown:
 
 * First button turns on/off all objects
 * Further buttons turn on/off each class of objects.  Hover over and the tooltip will tell you the type.
+* Select the scaling of objects as you move away from them. Keeping this high makes the objects more visible at a distance
 
-### EDSM Regions
+## EDSM Regions
 
 Configure if EDSM Region boundaries are shown (these were defined before Elite introduced regions). Mutually exclusive to Elite Regions:
 
@@ -133,7 +136,7 @@ Configure if EDSM Region boundaries are shown (these were defined before Elite i
 * Enable/Disable shading of regions
 * Enable/Disable name of regions
 
-### Elite Regions
+## Elite Regions
 
 Configure if Elite Region boundaries are shown. Mutually exclusive to EDSM Regions:
 
@@ -142,7 +145,20 @@ Configure if Elite Region boundaries are shown. Mutually exclusive to EDSM Regio
 * Enable/Disable shading of regions
 * Enable/Disable name of regions
 
-## Bookmarks
+## Overlay Images
+
+Overlay images, from EDAstro, any HTTP address, bitmaps on your drive, or EDD Icons, can be places on the map at any position, scaling, rotation and with configurable look at rotation and alpha.
+
+The buttons:
+
+* Enable/Disable galaxy images
+* Add/Remove images from the map
+
+## Bookmark Scaling
+
+Select the scaling of bookmark markers as you move away from them. Keeping this high makes the objects more visible at a distance
+
+# Bookmarks
 
 Clicking on bookmark button along the top of the screen shows you the bookmark grid:
 
