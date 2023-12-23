@@ -1,8 +1,10 @@
 EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
-* Downloading details of stars from the EDSM Database. 
+* Downloading details of stars from the EDSM Database.
 
-  EDD uses EDSM to obtain details on star systems.  It checks after each EDD start and downloads new star data from EDSM when required.  This is all done automatically.
+  EDD can use EDSM to obtain details on star systems.  It can also use Spansh.
+
+  EDD checks after each program start and downloads new star data from EDSM or Spansh when required.  This is all done automatically.
 
   **We strongly advise only to store this data on a SSD.  Not on a HDD. The data set is too large now for HDD.** Make sure you select an SSD location for application data in the installer, or use safe mode to select a custom location for the system DB.
 
@@ -35,13 +37,13 @@ EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
 A useful guide by Redfox is here at [Guide for Exploration Sharing](https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs/Exploration-Guide-for-sharing-v2.pdf) which gives you a background on why you would want to use EDSM integration.
 
-Make sure that you have an account on [www.edsm.net](http://www.edsm.net). In EDSM go to the user drop down and select 'My API Key'  
+Make sure that you have an account on [www.edsm.net](http://www.edsm.net). In EDSM go to the user drop down and select 'My API Key'
 
 [[/images/EDSMAPIKey.png|]]
 
-Now copy the numbers and and letters from the API Key  
+Now copy the numbers and and letters from the API Key
 
 [[/images/EDSMAPIKey2.png|]]
- 
+
 Go to the settings panel, select the commander and hit Edit.  In the EDSM section, set your EDSM commander name (it may be different to your ED name, if not you can leave it blank) and the EDSM API you obtained.
 

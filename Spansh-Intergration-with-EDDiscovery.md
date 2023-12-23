@@ -1,1 +1,38 @@
-EDD supports, on the [[Ships/Loadout panel|Using the Ships Load Out Panel]] and the [[Sysinfo|Using the system information panel]] integration with Spansh.  Click on the button to see information on your system or station from the Spansh web pages.
+EDD integrates with [[Spansh|https://www.spansh.co.uk/]] in the following manner:
+
+* Downloading details of stars from the Spansh Database.
+
+  EDD can use Spansh to obtain details on star systems.  It can also use EDSM.
+
+  EDD checks after each program start and downloads new star data from EDSM or Spansh when required.  This is all done automatically.
+
+  **We strongly advise only to store this data on a SSD.  Not on a HDD. The data set is too large now for HDD.** Make sure you select an SSD location for application data in the installer, or use safe mode to select a custom location for the system DB.
+
+  Downloading data from this service for star database takes bandwidth and disk space. Here you can limit this.
+
+  *  Turn on/off star data download : If disabled, no EDSM downloads takes place
+
+  *  Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM. This will limit your disk space usage.
+
+  An example is to download the whole data from Spansh say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc.
+
+  You can control the download of this data via the [[settings panel|Using the Settings Panel]] to limit data bandwidth used.
+
+* Route Finder Panel
+
+  [[Route Finder Panel|Using the Route Panel]]
+
+  Spansh buttons on this panel allows you to find routes from the website.
+
+* Spansh Station Panel
+
+  [[Spansh Station Panel|Using the Spansh Station Panel]]
+
+  This presents a view of the stations in a system, or across systems, known to Spansh.
+
+* Spansh Panel
+
+  [[Spansh Web View|Using the WebView Panels]]
+
+  A browerable version of Spansh presented in a EDD panel.  Downloading a route from this panel in CSV format automatically fills that route into the Expedition panel
+  
