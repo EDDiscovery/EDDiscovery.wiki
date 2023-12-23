@@ -154,6 +154,10 @@ The buttons:
 * Enable/Disable galaxy images
 * Add/Remove images from the map
 
+[[/images/3dmap-4.png|]]
+
+See the video https://youtu.be/ki8ECcmEkn4 for details on how to add/remove items from the image list.
+
 ## Bookmark Scaling
 
 Select the scaling of bookmark markers as you move away from them. Keeping this high makes the objects more visible at a distance
