@@ -1,6 +1,6 @@
 EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
-* Downloading details of stars from the EDSM Database.
+# Downloading details of stars from the EDSM Database.
 
   EDD can use EDSM to obtain details on star systems.  It can also use Spansh.
 
@@ -18,7 +18,7 @@ EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
   You can control the download of this data via the [[settings panel|Using the Settings Panel]] to limit data bandwidth used.
 
-* Sending your flight logs and other details to EDSM so you can see your progress on the EDSM website.
+# Sending your flight logs and other details to EDSM so you can see your progress on the EDSM website.
 
   Your enter your EDSM name and API Key in the commander settings dialog on the [[settings panel|Using the Settings Panel]] to enable this option, and click the "Sync To" option.  EDD will then send relevant journal entries to EDSM to allow it to keep track of you. See below for how to obtain the API key.
 
@@ -28,10 +28,9 @@ EDD integrates with [[EDSM|https://www.edsm.net/]] in the following manner:
 
   You can choose to send all, send none, send from a date, or defer the decision.  All entries before the date you choose to send are marked as sent, so you won't be bothered again.  All entries after that date are sent to EDSM.
 
-* Downloading flight logs from EDSM into EDD
+# Downloading flight logs from EDSM into EDD
 
   With a valid EDSM API key entered, click on "Sync From" and EDD will check your flight log on EDSM and create FSD entries for any missing jumps that EDSM has but are not in EDD.
-
 
 # Getting the EDSM API Key
 
