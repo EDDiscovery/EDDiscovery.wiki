@@ -1,6 +1,6 @@
 EDD integrates with [[Spansh|https://www.spansh.co.uk/]] in the following manner:
 
-* Downloading details of stars from the Spansh Database.
+# Downloading details of stars from the Spansh Database.
 
   EDD can use Spansh to obtain details on star systems.  It can also use EDSM.
 
@@ -18,21 +18,26 @@ EDD integrates with [[Spansh|https://www.spansh.co.uk/]] in the following manner
 
   You can control the download of this data via the [[settings panel|Using the Settings Panel]] to limit data bandwidth used.
 
-* Route Finder Panel
+# Route Finder Panel
 
   [[Route Finder Panel|Using the Route Panel]]
 
   Spansh buttons on this panel allows you to find routes from the website.
 
-* Spansh Station Panel
+# Spansh Station Panel
 
   [[Spansh Station Panel|Using the Spansh Station Panel]]
 
   This presents a view of the stations in a system, or across systems, known to Spansh.
 
-* Spansh Panel
+# Spansh Panel
 
   [[Spansh Web View|Using the WebView Panels]]
 
   A browerable version of Spansh presented in a EDD panel.  Downloading a route from this panel in CSV format automatically fills that route into the Expedition panel
+  
+# Right Click Options
+
+  Various panels have the right click option to open the system view on Spansh of the system selected
+  
   
