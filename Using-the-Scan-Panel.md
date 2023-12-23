@@ -1,6 +1,6 @@
 The scan panel shows you the known stars and planets of a system, due to a system scan of it, for the system selected by the [[history window cursor|Using the History Grid Panel]].
 
-[[/panelimages/scanpanel.png|]]
+[[/images/scanpanel.png|]]
 
 ### Panel Control
 

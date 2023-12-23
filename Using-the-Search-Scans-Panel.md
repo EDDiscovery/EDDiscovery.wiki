@@ -1,6 +1,6 @@
 This sub panel of the search panel allows you to perform searches for interesting objects in your scans.  Open the search panel from the selector and select the globe icon to get to this sub panel.
 
-[[/panelimages/searchscans.png|Scan Finder]]
+[[/images/searchscans.png|Scan Finder]]
 
 The icon bar allows you to set up a search. From the left:
 

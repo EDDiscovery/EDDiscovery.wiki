@@ -1,6 +1,6 @@
 The combat panel provides information on bounties and other combat related events between two time periods
 
-[[/panelimages/combatpanel.png|]]
+[[/images/combatpanel.png|]]
 
 Use the drop down selector to select a campaign.  A campaign consists of a period of time, and optionally a faction you are targetting.  You can select some default campaigns (last dock, today, 24h, 7 days, All) or use New Campaign to set up a custom campaign, in which case the campaign dialog appears (see later).
 
@@ -25,7 +25,7 @@ At the bottom is the grid showing combat related events (kills, rewards etc) ove
 
 The campaign dialog, which appears if you make a new campaign or edit an existing one, is shown below:
 
-[[/panelimages/combatpanelcampaign.png|]]
+[[/images/combatpanelcampaign.png|]]
 
 You can select the name, the faction you are campaign against, and the time period of the campaign.
 

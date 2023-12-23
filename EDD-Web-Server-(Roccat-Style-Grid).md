@@ -29,7 +29,7 @@ For the grid buttons to work EDD and Elite have to be running on the same device
 # History Page
 This shows the journal view and the current status (like the history panel).
 
-[[/panelimages/website1.png|]]
+[[/images/website1.png|]]
 
 The journal view can be scrolled up and down. Clicking the icon of an event sets the history to that point in time and the info on the right side get updated.
 
@@ -39,7 +39,7 @@ Using the hamburger menu you can set the width of the history grid.
 
 This page shows an image of the system you're currently in (like the scan panel).
 
-[[/panelimages/website2.png|]]
+[[/images/website2.png|]]
 
 Using the hamburger menu you're able to customise the things that are shown. The "Valueable Limit" of this page is independent from the one in the scan panel of EDD and can be set in this menu.
 
@@ -47,7 +47,7 @@ Using the hamburger menu you're able to customise the things that are shown. The
 
 This page shows a grid of the scanned bodies in a system and their most important stats (like the scan grid panel).
 
-[[/panelimages/website3.png|]]
+[[/images/website3.png|]]
 
 Using the hamburger menu you can select if you want materials and values to be shown.
 
@@ -57,26 +57,26 @@ The left side of this page shows a summary of your current status. The right sid
 
 NOTE: You won't see status icons until Elite is running, as it bases the icons shown on Elite's current game state.
 
-[[/panelimages/website4.png|]]
+[[/images/website4.png|]]
 
 The icons change dependent on the game mode.
 
 ## In Supercruise:
-[[/panelimages/website4-1.png|]]
+[[/images/website4-1.png|]]
 
 Indicators: Docked, Landed, Shields, In Wing, Fuel Scooping, Low Fuel, Heat Damage, In Danger, Being Interdicted, Charging FSD, FSD Cooldown
 
 Actions: Lights, Hardpoints, Supercruise, Supercruise/Jump, Orbit Lines, Previous Target, Next Target, Target Next System in Route, Previous fire group, Next Fire Group, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance Power, Galaxy map, System map, Focus Comms Panel, Quick Comms Panel, Take picture.
 
 ## In SRV:
-[[/panelimages/website4-3.png|]]
+[[/images/website4-3.png|]]
 
 Indicators: Under ship, low fuel, Shields
 
 Actions: Handbrake, Turret, Drive Assist, Lights, Recall Ship, Increase Systems Power, Increase Engine Power, Increase Weapon Power, Balance power, Galaxy map, System map, Take picture.
 
 ## In Normal Space:
-[[/panelimages/website4-2.png|]]
+[[/images/website4-2.png|]]
 
 Indicators: Docked, Landed, Shields, In Wing, Low Fuel, Heat Damage, In Danger, Charging FSD, Mass locked, FSD Cooldown
 
@@ -96,7 +96,7 @@ Line 5: System map, Focus Comms Panel, Quick Comms Panel, Take picture, Silent R
 # Grid Page
 This shows the status icons and action buttons from the status page, but larger, and easier to hit on a tablet. This page acts as a super Roccat style grid with interactivity with the game.
 
-[[/panelimages/website5.png|]]
+[[/images/website5.png|]]
 
 **Additional In Wing Buttons**
 
@@ -108,12 +108,12 @@ You can target wingman 1 to 3, target the wingman's target, and target his next 
 
 This page shows a list of your current and past missions.
 
-[[/panelimages/website6.png|]]
+[[/images/website6.png|]]
 
 # Texts Page
 
 This page shows the in game chat messages.
 
-[[/panelimages/website7anon.png|]]
+[[/images/website7anon.png|]]
 
 Using the hamburger menu you can hide "no fire zone" and "system info" messages.

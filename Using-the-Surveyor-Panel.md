@@ -1,6 +1,6 @@
 The surveyor panel gives you information on the scans you have made in the current system (the one selected by the history cursor) and information on a route (Nav Route or user defined)
 
-[[/panelimages/surveyor.png|]]
+[[/images/surveyor.png|]]
 
 See this [video](https://youtu.be/dcuNn4o7gJ4) for more help!
 
@@ -48,6 +48,6 @@ You configure the surveyor using the buttons along the icon line, from the left:
 
 ## Overlay Mode
 
-[[/panelimages/surveyor2.png|]]
+[[/images/surveyor2.png|]]
 
 By putting this panel into transparent mode (Tf is recommended, requiring a key to activate the window, see [[Settings|Using the Settings Panel]] for configuration of that key) you can overlay the panel over the top of Elite. See [[Panels|Using Panels]]

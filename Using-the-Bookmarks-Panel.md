@@ -1,6 +1,6 @@
 This panel allows you to create system bookmarks and planet bookmarks. These can be used to keep track of places of interest. Planet bookmarks can be used by the Compass panel to land on a specific point of interest
 
-[[/panelimages/bookmarks.png|]]
+[[/images/bookmarks.png|]]
 
 The top section grid allows you to enter or edit system bookmarks.
 
@@ -14,7 +14,7 @@ Enter the name, any description you want.  If you leave the latitude/longitude e
 
 For example:
 
-[[/panelimages/planetbookmark.png|]]
+[[/images/planetbookmark.png|]]
 
 The first entry is a planet bookmark, the second is a specific POI bookmark.
 

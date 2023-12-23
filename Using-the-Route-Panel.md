@@ -1,6 +1,6 @@
 The route panel uses the data collected from EDSM by EDDiscovery and allows you to plot a route throughout the whole galaxy.  
 
-[[/panelimages/routefinderpanel.png|Routing Page]]
+[[/images/routefinderpanel.png|Routing Page]]
 
 You select either a system or galaxy object name (in the From and To Boxes) or enter a X/Y/Z co-ordinate in either if you want to go to an unexplored place.
 

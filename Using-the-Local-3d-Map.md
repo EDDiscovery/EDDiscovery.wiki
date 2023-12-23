@@ -1,6 +1,6 @@
 The local 3D Map shows a view of the stars around your current position with your travel history.
 
-[[/panelimages/local3dmap.png|]]
+[[/images/local3dmap.png|]]
 
 The map is opened by using the panel selector (+) in either a tab or as a standalone panel.
 
@@ -38,7 +38,7 @@ See the [[3d map|Using the 3d map#Mouse Control]].
 
 ## Galaxy Menu
 
-[[/panelimages/local3dmap-2.png|]]
+[[/images/local3dmap-2.png|]]
 
 The menu allows you to control the look of the galaxy map.
 

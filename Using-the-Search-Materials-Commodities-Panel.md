@@ -1,6 +1,6 @@
 This sub panel of the search panel allows you to perform searches for materials and commodities.  Open the search panel from the selector and select the materials icon to get to this sub panel.
 
-[[/panelimages/searchmats.png|Material Finder]]
+[[/images/searchmats.png|Material Finder]]
 
 You can search your history for places where you found a material/commodity. You can AND or OR up to two items
 

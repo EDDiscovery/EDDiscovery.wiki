@@ -1,6 +1,6 @@
 The captains log panel allows you to enter diary entries of your travels.
 
-[[/panelimages/captainslogdiary.png]]
+[[/images/captainslogdiary.png]]
 
 The captains log by default shows you a diary page of a selected month. The two top icons on the left allow you to select between the diary page and the entries page.
 
@@ -12,7 +12,7 @@ You can also click on the entry icon to switch to the entry page, in which case 
 
 The entry page shows:
 
-[[/panelimages/captainslogentries.png]]
+[[/images/captainslogentries.png]]
 
 The Start/End date selectors can be adjusted to show different date ranges.
 

@@ -1,6 +1,6 @@
 This panel consits of multiple sub panels, selectable by the icons on the top row:
 
-[[/panelimages/SearchPanel.png|Search Panel]]
+[[/images/SearchPanel.png|Search Panel]]
 
 Here is is shown with the EDSM sub panel selected (the default)
 

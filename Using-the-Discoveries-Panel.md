@@ -1,6 +1,6 @@
 The discoveries observer panel allows you to see all the interesting bodies you have found with your scans. Many different types of searches are built in, and more can be user defined using the search scan sub panel. The observer lists all the bodies which match the searches you indicate you want to execute.
 
-[[/panelimages/Discoveries.png|Discoveries panel]]
+[[/images/Discoveries.png|Discoveries panel]]
 
 This panel uses searched defined by [[search scans sub panel|Using the Search Scans Panel]] to find interesting bodies in your scan data. A large set of built in searches is available, such as finding moons nears rings, large landable planets, etc.  You can also define user searches, either based on an existing built in search, or fully developed by you. 
 

@@ -1,6 +1,6 @@
 The engineering panel allows you to plan your material collection, showing you how many upgrade rolls you can make, and what you need to collect to get to your goal.
 
-[[/panelimages/Engineering.png|Engineering panel]]
+[[/images/Engineering.png|Engineering panel]]
 
 The grid shows a list of the engineer receipes Elite Dangerous defines and gives you information about how many rolls you can make.
 

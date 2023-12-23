@@ -15,7 +15,7 @@ You can manually delete a commander. Note if a new journal file is scanned and i
 
 Clicking on Edit or Add will take you to the settings screen
 
-[[/panelimages/commandersettings.png|]]
+[[/images/commandersettings.png|]]
 
 Here you can configure:
 

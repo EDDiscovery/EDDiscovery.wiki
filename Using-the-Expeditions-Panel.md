@@ -1,6 +1,6 @@
 The expedition panel allows you to create a route through the galaxy, with waypoints, from a defined time and date to an end date.
 
-[[/panelimages/expedition.png|Route and Expeditions]]
+[[/images/expedition.png|Route and Expeditions]]
 
 The expedition lists the systems in order.
 
@@ -8,11 +8,11 @@ Then you can enter systems manually into the System Name Column. As you enter th
 
 Note that systems from the history grid can be exported to this grid by right clicking and then Add to | Expedition.
 
-[[/panelimages/expeditionentry.png|Route and Expeditions]]
+[[/images/expeditionentry.png|Route and Expeditions]]
 
 Right clicking on an entry in the grid allows you copy, paste, insert and remove row entries. Using this you can re-order the route.
 
-[[/panelimages/expeditionrightclick.png|Route and Expeditions]]
+[[/images/expeditionrightclick.png|Route and Expeditions]]
 
 You can reorder the systems by left clicking on a row header, and then drag up/down to move that row to the place you selected.  Release the left button to reorder.
 

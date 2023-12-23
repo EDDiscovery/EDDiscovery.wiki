@@ -1,6 +1,6 @@
 The scan panel shows you the same data as the scan panel, but in a grid instead of icons.
 
-[[/panelimages/scangrid.png|Scan grid]]
+[[/images/scangrid.png|Scan grid]]
 
 This lists the stars in the system selected in the travel history grid, and gives detailed information on each body.  
 
