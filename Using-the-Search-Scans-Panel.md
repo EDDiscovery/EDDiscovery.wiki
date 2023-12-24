@@ -21,11 +21,11 @@ The excel button outputs the contents of the current grid results.
 The final search details help button will allow you to debug the search. Click once to enable debugging, then click find. Then click again to see the report on the search.  It will list errors and results in text.
 It will show up variables not found, which may be due to a mistype of the name in the search condition, or it is probably due to the journal event not having the variable. Skill is needed to decode this.
 
-## Grid
+# Grid
 
 The grid results support right clicking on a row, giving you the options to see the system on EDSM, go to it on the 3dMap, or view data on entry as a scan display.
 
-## Search Expressions
+# Search Expressions
 
 Conditions consists of a set of conditional expressions And or Or together, then groups of expressions which are And then ORed together.
 
@@ -39,13 +39,28 @@ Using the drop down button on the left expression gives you a list of properties
 
 The method is to pick your parameter from the drop down list in the condition. You then choose the operation to perform (Equals, Less, greater than etc, and if its a string/numeric comparison) and then enter the value your comparing again.  The tooltip can give you hints on the unit values of the parameter.
 
-## Evaluator
+# Evaluator
 
-You can use full C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.
+You can use C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.
+
+Operators in order are:
+
+Unary Integer/Double/"String"/'c' (char)/(bracketed expression)/variable/function(parameters..)/array[expr index]
+! ~ Logical Not/Binary Not
+* / Times/Divide
++ - Add/Subract
+<< >> binary shift left/right
+< > <= >= Greater/Less
+!= == Not Equals/Equals
+& binary AND
+^ binary EOR
+| binary Or
+&& (and)
+|| (or)
 
 Floating point numbers, integers (to 64 bit precision), "string" and 'char' are supported.  'char' is converted to its integer equivalent.
 
-Expressions support the following inbuilt functions:
+Expressions support the following inbuilt functions where d = integer/double, i = integer, s = "string":
 
 * Abs(d), Acos(d), Asin(d), Atan(d), Ceiling(d), Cos(d), Cosh(d) ,Exp(d),Floor(d), Log(d), Log10(d) , Sin(d), Sinh(d), Sqrt(d), Tan(d) , Tanh(d) , Truncate(d): see c# Math class
 
@@ -53,7 +68,7 @@ Expressions support the following inbuilt functions:
 
 * ToLower(s/i), ToUpper(s/i) : Converted with invariant culture. Either a string or an integer character code.
 
-* Max(d,d), Min(di,d), Pow(d,d), Sign(d) : More maths
+* Max(i/d,i/d), Min(i/d,i/d), Pow(d,d), Sign(d) : More maths
 
 * Round(d [,i] ): see c# Round, second digit is precision to round to.
 
@@ -69,9 +84,9 @@ Expressions support the following inbuilt functions:
 
 * Compare(d/s,d/s): compare number or string. Return -1 first is less than second, 0 equal, 1 first is greater than second
 
-* Substring(s,start-i,length-i): return part of string, starting at start, or length characters.  if start < 0 or >= length returns empty string. Length may be bigger than string length and will return rest.
+* Substring(s,start-i,length-i): return part of string, starting at zero based start, for length characters.  if start < 0 or >= length returns empty string. Length may be bigger than string length and will return rest.
 
-* IndexOf(s,p-s [,index-i [,culture-s]) : Find index of p-s in s, given a optional start index and optional culture. if index < or >= length returns -1.
+* IndexOf(s,p-s [,index-i [,culture-s]) : Find zero based index of p-s in s, given a optional start index and optional culture. if index < or >= length, or string not found, it returns -1. 
 
 For the searchs we support functions which search across bodies in the system
 
@@ -87,7 +102,7 @@ For the searchs we support functions which search across bodies in the system
 * StarBodiesExprCount(expr)
  As above but just for bodies under the same star as this body
 
-## Journal event Properties
+# Journal event Properties
 
 Using the variables listed in the drop down button will refer to the current journal event being searched.
 
@@ -97,7 +112,7 @@ These work with journal scans only:
 
 * You can refer to the properties of a grandfather body by: Parent.Parent.attribute, such as Parent.Parent.IsStar, Parent.Parent.IsPlanet
 
-* You can refer to the properties of a sibling object by: Sibling[number,1..].attribute, such as Sibling[1].IsTerraformable
+* You can refer to the properties of a sibling object by: Sibling[number,1..].attribute, such as Sibling[1].IsTerraformable. 
 
 * You can refer to the properties of a child object by: Child[number,1..].attribute, such as Child[1].IsTerraformable
 
@@ -107,11 +122,17 @@ These work with journal scans only:
 
 * You can refer to the properties of its second star above a body with Star.Star.attribute
 
+* You can find properties of other bodies in the system using Bodies[number,1..].attribute, such as Bodies[1].IsTerraformable.  
+
+* You can find properties of other bodies under the same star as the body you are checking using StarBodies[number,1..].attribute, such as StarBodies[1].IsLandable.
+
 * You can find the level of the body in the system using Level (0 = star, 1 = planet, 2 = moon, 3 = sub moon), Parent.Level and Parent.Parent.Level
 
 * For a body orbiting a barycentre, you can check its doing that using IsOrbitingBarycentre. You can obtain the parameters of the Barycentre using Parents[1].Barycentre.* variables.  You can see other barycentres in their respective positions in the parents array which list the bodyids and types for each body above the scanned body, with the Parents[1].Type being "Star" "Planet", "PlanetaryRing", "StellarRing", "Station" or "null" (barycentre)
 
-You can use automatic iteration variables Iter1, Iter2, Iter3 etc to iterate through arrays.  Use such as Child[Iter1].IsTerraformable causes the expression to iterate through all children.  if Iter2 is used, it iterates as the inner loop, with Iter1 as the outer loop.
+You can use automatic iteration variables Iter1, Iter2, Iter3 etc to iterate through arrays.  Use such as Child[Iter1].IsTerraformable causes the expression to iterate through all children.  
+
+if Iter2,3,4 etc are used, it iterates the highest number Iter first, then proceeds down to Iter1 as outer loops.
 
 ## Sorting
 
