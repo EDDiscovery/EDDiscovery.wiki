@@ -49,8 +49,8 @@ Operators in highest priority order are:
 
 * Unary Integer/Double/"String"/'c' (char)/(bracketed expression)/variable/function(parameters..)/array[expr index]
 * ! ~ Logical Not/Binary Not
-* ** / Times/Divide
-* ++ - Add/Subract
+* Times * Divide /
+* Add + Subtract -
 * << >> binary shift left/right
 * < > <= >= Greater/Less
 * != == Not Equals/Equals
