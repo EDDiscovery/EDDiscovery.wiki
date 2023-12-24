@@ -43,22 +43,26 @@ The method is to pick your parameter from the drop down list in the condition. Y
 
 You can use C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.
 
-Operators in order are:
+## Operator precedence
 
-Unary Integer/Double/"String"/'c' (char)/(bracketed expression)/variable/function(parameters..)/array[expr index]
-! ~ Logical Not/Binary Not
-* / Times/Divide
-+ - Add/Subract
-<< >> binary shift left/right
-< > <= >= Greater/Less
-!= == Not Equals/Equals
-& binary AND
-^ binary EOR
-| binary Or
-&& (and)
-|| (or)
+Operators in highest priority order are:
+
+* Unary Integer/Double/"String"/'c' (char)/(bracketed expression)/variable/function(parameters..)/array[expr index]
+* ! ~ Logical Not/Binary Not
+* * / Times/Divide
+* + - Add/Subract
+* << >> binary shift left/right
+* < > <= >= Greater/Less
+* != == Not Equals/Equals
+* & binary AND
+* ^ binary EOR
+* | binary Or
+* && (and)
+* || (or)
 
 Floating point numbers, integers (to 64 bit precision), "string" and 'char' are supported.  'char' is converted to its integer equivalent.
+
+## Built In Functions
 
 Expressions support the following inbuilt functions where d = integer/double, i = integer, s = "string":
 
@@ -106,7 +110,7 @@ For the searchs we support functions which search across bodies in the system
 
 Using the variables listed in the drop down button will refer to the current journal event being searched.
 
-These work with journal scans only:
+These work with journal scans only.
 
 * You can refer to the properties of its parent body by: Parent.attribute, such as Parent.IsStar, Parent.IsLandable
 
@@ -134,14 +138,14 @@ You can use automatic iteration variables Iter1, Iter2, Iter3 etc to iterate thr
 
 if Iter2,3,4 etc are used, it iterates the highest number Iter first, then proceeds down to Iter1 as outer loops.
 
-## Sorting
+# Sorting
 
 Expressions in sort are limited to just the current scan results and Child.Count.  It uses left. and right. member qualifiers to distinguish between the two items your comparing with.
 
 The expression is normally Compare(left.variable,right.variable).  Pick on of the Scan variables below to sort on.
 
 
-## Properties
+# Properties
 
 The list of properties are:
 
