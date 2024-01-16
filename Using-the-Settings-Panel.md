@@ -75,11 +75,13 @@ See [[reducing memory usage|Reducing Memory usage]] for more information.
 
 # System DB Control
 
-Downloading data for the star database takes bandwidth and disk space.  Here you can limit this.
+Downloading data for the star database takes bandwidth and disk space.  Here you can limit the disk space usage by limiting the galaxy areas that are saved in the DB.
 
 * Turn on/off star data download : If disabled, no EDSM/Spansh download takes place
 
 * Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM/Spansh.  This will limit your disk space usage, but not the size of the download.
+
+* Reload Star Database: In case your database got corrupted or if you want to change the data source to EDSM/Spansh you can delete the whole DB by pressing this. This will trigger a complete rebuild, so only use it if you're absolutely sure.
 
 You can download the whole data from EDSM/Spansh say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc. This will stop database updates, so you'd need to turn it on when you're using an unlimited connection again to get the data updated.
 
