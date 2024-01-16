@@ -14,7 +14,7 @@ EDD integrates with [[Spansh|https://www.spansh.co.uk/]] in the following manner
 
   *  Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM/Spansh. This will limit your disk space usage, but not the download size.
 
-  An example is to download the whole data from Spansh say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc.
+  You can download the whole data from EDSM/Spansh say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc. This will stop database updates, so you'd need to turn it on when you're using an unlimited connection again to get the data updated.
 
   You can control the download of this data via the [[settings panel|Using the Settings Panel]] to limit data bandwidth used.
 
