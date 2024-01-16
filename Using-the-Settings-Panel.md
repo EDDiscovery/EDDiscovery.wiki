@@ -1,6 +1,6 @@
 The settings panel configures operation of EDDiscovery.
 
-[[panelimages/settings.png|Settings Page]]
+[[images/settings.png|Settings Page]]
 
 The page is split into the following sections.
 
