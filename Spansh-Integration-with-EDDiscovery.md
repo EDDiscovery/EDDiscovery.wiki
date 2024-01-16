@@ -10,9 +10,9 @@ EDD integrates with [[Spansh|https://www.spansh.co.uk/]] in the following manner
 
   Downloading data from this service for star database takes bandwidth and disk space. Here you can limit this.
 
-  *  Turn on/off star data download : If disabled, no EDSM downloads takes place
+  *  Turn on/off star data download : If disabled, no EDSM/Spansh downloads takes place
 
-  *  Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM. This will limit your disk space usage.
+  *  Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM/Spansh. This will limit your disk space usage, but not the download size.
 
   An example is to download the whole data from Spansh say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc.
 
@@ -22,19 +22,19 @@ EDD integrates with [[Spansh|https://www.spansh.co.uk/]] in the following manner
 
   [[Route Finder Panel|Using the Route Panel]]
 
-  Spansh buttons on this panel allows you to find routes from the website.
+  Spansh buttons on this panel allow you to find routes using the Spansh API.
 
 # Spansh Station Panel
 
   [[Spansh Station Panel|Using the Spansh Station Panel]]
 
-  This presents a view of the stations in a system, or across systems, known to Spansh.
+  This presents a view of the stations in a system, or across systems, which are known to Spansh.
 
 # Spansh Panel
 
   [[Spansh Web View|Using the WebView Panels]]
 
-  A browerable version of Spansh presented in a EDD panel.  Downloading a route from this panel in CSV format automatically fills that route into the Expedition panel
+  A browsable version of Spansh presented in an EDD panel. Downloading a route from this panel in CSV format automatically fills that route into the Expedition panel.
   
 # Right Click Options
 
