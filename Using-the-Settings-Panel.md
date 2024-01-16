@@ -45,7 +45,7 @@ Here you can configure:
 
 * ED Astro Integration: If you want to automatically send FSS information to ED Astro, you need to tick the box to allow this data to be sent (not shown as new).
 
-* Commander specific options.  Where your home system is, where to open the map map on, the default zoom of the map, and the default colour to use for 3d map route traces.
+* Commander specific options.  Where your home system is and the default colour to use for 3d map route traces.
 
 # Theme
 
