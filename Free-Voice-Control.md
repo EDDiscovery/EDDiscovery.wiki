@@ -27,7 +27,7 @@ Currently the voice pack supports only the default recording device, set this in
 
 You can control the voice recognition using Add-Ons | Free Voice Control Configuration dialog:
 
-[[panelimages/freevoicecontrolconfig.png|Config]]
+[[images/freevoicecontrolconfig.png|Config]]
 
 * The minimum confidence allows you to control the threshold to recognise a phrase.  The lower the figure, the more likely it is to be recognised, but the more false positives will be allowed through.  Adjust to get the best performance.
 
