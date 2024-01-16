@@ -11,6 +11,8 @@ It also allows you to edit the configuration of a commander and add or delete co
 
 See the topic [[How EDDiscovery Works|How EDDiscovery Works]] for information on how EDDiscovery discovers and creates new commanders. You can add a new commander manually, but that is not normally required any longer as EDDiscovery will make a new commander if it sees one in your journal logs.
 
+If you're playing in legacy mode EDDiscovery detects it and creates a new commander with `(Legacy)` added to its name. This legacy commander reads the old history of the main commander until the date of the galaxy split and differs from the main commander from that time on.
+
 You can manually delete a commander. Note if a new journal file is scanned and it finds that commander again, it will be auto recreated.
 
 Clicking on Edit or Add will take you to the settings screen
