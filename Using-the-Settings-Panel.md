@@ -21,7 +21,7 @@ Here you can configure:
 
 * Commander Name: Only if you are adding a new commander.
 
-   * For PC users, commanders are normally automatically found by reading the journal records, found in c:\Users\<user>\Saved Games\.., so you don't normally add them manually. Only if you are running EDD on a second PC where you want that PC to read journals from the Elite PC would you manually add a commander, with the same name as your game account.
+   * For PC users, commanders are normally automatically found by reading the journal records, found in c:\Users\\<user>\Saved Games\Frontier Developments\Elite Dangerous, so you don't normally add them manually. Only if you are running EDD on a second PC where you want that PC to read journals from the Elite PC would you manually add a commander, with the same name as your game account.
    * For Console commanders, you would use this to give an EDD specific name to the commander, see below
 
 * Journal Location: PC users only. You should normally leave the journal location set to the default saved games folder which it will fill in from finding your commander in the default journal location (see above). You should only change this if EDD is running on a second computer, and you need to point EDD at a share so it can see the journal files on the Elite computer.
