@@ -1,6 +1,6 @@
 Trilateration from a system consists of measuring distances between stars using the ED Galaxy map, and then inputting these distances into ED Discovery.  Once enough distances have been measured a star position can be calculated.
 
-[[panelimages/trilateration.png|Trilateration]]
+[[images/trilateration.png|Trilateration]]
 
 Since Elite Dangerous 2.1, trilateration (finding the system co-ordinates by using other known systems) is no longer required.  
 
