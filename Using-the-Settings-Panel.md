@@ -21,7 +21,7 @@ Here you can configure:
 
 * Commander Name: Only if you are adding a new commander.
 
-   * For PC users, commanders are normally automatically found by reading the journal records, found in c:\Users\\\<user>\Saved Games\Frontier Developments\Elite Dangerous, so you don't normally add them manually. Only if you are running EDD on a second PC where you want that PC to read journals from the Elite PC would you manually add a commander, with the same name as your game account.
+   * For PC users, commanders are normally automatically found by reading the journal records, found in c:\Users\\\<user>\Saved Games\Frontier Developments\Elite Dangerous, so you don't normally add them manually. Only if you are running EDD on a second PC where you want that PC to read journals from the Elite PC would you manually add a commander, with the same name as your game account (or you can use the [[Command Line Options|Command Line Options]] to change the default journal folder to the network folder.
    * For Console commanders, you would use this to give an EDD specific name to the commander, see below
 
 * Journal Location: PC users only. You should normally leave the journal location set to the default saved games folder which it will fill in from finding your commander in the default journal location (see above). You should only change this if EDD is running on a second computer, and you need to point EDD at a share so it can see the journal files on the Elite computer.
@@ -45,9 +45,6 @@ Here you can configure:
 
 * ED Astro Integration: If you want to automatically send FSS information to ED Astro, you need to tick the box to allow this data to be sent (not shown as new).
 
-* IGAU Integration: If you want to automatically send codex information to IGAU, you need to tick the box to allow this data to be sent.
-
-
 * Commander specific options.  Where your home system is, where to open the map map on, the default zoom of the map, and the default colour to use for 3d map route traces.
 
 # Theme
@@ -58,7 +55,7 @@ See [[configuring ED theme|Configuring the look of EDDiscovery]] for how to chan
 
 * Number Rows by Date Ascending: By default 1 is the latest entry. If you prefer it the other way around, click this.
 
-* Display Game time instead of local time: Display UTC game time instead of your local time.
+* Time: Choose whether the time displays is your local time, UTC or the in game time (UTC in year 33XY).
 
 # Web Server
 
@@ -76,15 +73,15 @@ See [[configuring ED theme|Configuring the look of EDDiscovery]] for how to chan
 
 See [[reducing memory usage|Reducing Memory usage]] for more information.
 
-# EDSM Control
+# System DB Control
 
-Downloading data from this service for star database takes bandwidth and disk space.  Here you can limit this.
+Downloading data for the star database takes bandwidth and disk space.  Here you can limit this.
 
-* Turn on/off star data download : If disabled, no EDSM downloads takes place
+* Turn on/off star data download : If disabled, no EDSM/Spansh download takes place
 
-* Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM.  This will limit your disk space usage.
+* Galaxy Select : Indicate which areas of the galaxy to store from data obtained from EDSM/Spansh.  This will limit your disk space usage, but not the size of the download.
 
-An example is to download the whole data from EDSM say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc.
+You can download the whole data from EDSM/Spansh say on Wifi then turn off the data feed if using a bandwidth limited service (4G) etc. This will stop database updates, so you'd need to turn it on when you're using an unlimited connection again to get the data updated.
 
 # Window Options
 
