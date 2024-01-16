@@ -6,7 +6,7 @@ Note we also produce [[EDDLite|https://github.com/EDDiscovery/EDDLite/wiki]] - E
 
 To get the latest release, click on [[Download the latest version|https://github.com/EDDiscovery/EDDiscovery/releases/latest]] and scroll down to the bottom of the page, and download the .exe installer version (unless you want to have your program and data in the same place, in which case you can just unzip the .zip version into your chosen folder).
 
-See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for the release history. 
+See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for the release history.
 
 [[Click here for an install video on how to install EDD|https://youtu.be/gQZCNC5Amn0]]
 
@@ -21,9 +21,9 @@ Problems running it? Crashing? Too much Memory? See the [[FAQ|FAQ]] and [[Reduce
 
 # EDDiscovery - What is it?
 
-You play Elite Dangerous and have heard of EDDiscovery - and ended up here.  So what _is_ it?  
-  
-In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc. 
+You play Elite Dangerous and have heard of EDDiscovery - and ended up here.  So what _is_ it?
+
+In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc.
 
 EDD works on the PC.  You can install it on your Elite PC, or on another laptop and use a share to obtain journal information from your Elite PC.  For Console commanders, you can run it on a laptop and configure it to download journal information from the Frontier servers (see See [[Settings Panel|Using the Settings Panel]]).
 
@@ -36,7 +36,7 @@ EDDiscovery gives you the following major features:
 * [[Plan your Expeditions|Using the Expeditions Panel]]
 * [[Plan your Exploration|Using the Exploration Panel]]
 * [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
-* [[2D map|Using the 2D Map]] 
+* [[2D map|Using the 2D Map]]
 * [[Roccat Style grid/Web browser support|EDD-Web-Server-(Roccat-Style-Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
 * From 12.0, we support Console Players by downloading the journal information from Frontier servers. See [[Settings Panel|Using the Settings Panel]]
 
@@ -44,7 +44,7 @@ EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you t
 
 * [[Vocalise Elite Events as they are received |Voice Packs]]
 * [[Control EDD using your voice using the Free Voice Control pack|Free Voice Control]]
-* [[Keyboard shortcuts to control EDD|Using key packs]] 
+* [[Keyboard shortcuts to control EDD|Using key packs]]
 * Read and vocalise [[joystick inputs|Using the JKM Pack]]
 * Place information on [[OBS|Using the OBS Pack]]
 * Play [[MP3s when an event occurs using the soundblaster pack|Using the SoundBlaster Pack]], plus others.
@@ -57,12 +57,12 @@ EDDiscovery integrates with our partner Elite 3rd party developer tools:
 
 * [[EDSM|EDSM integration with EDDiscovery]]
 * [[Inara|Inara integration with EDDiscovery]]
-* [[Spansh|Spansh Intergration with EDDiscovery]]
+* [[Spansh|Spansh Integration with EDDiscovery]]
 * [[IGAU|IGAU integration with EDDiscovery]]
 * [[Coriolis|Coriolis integration with EDDiscovery]]
 * [[ED Shipyard|ED Shipyard integration with EDDiscovery]]
 * [ED Astro](https://edastro.com)
-* [[EDDN Network|EDDN-Integration-with-EDDiscovery]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, EDDB, etc). 
+* [[EDDN Network|EDDN-Integration-with-EDDiscovery]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, EDDB, etc).
 * Cannon community.
 
 Use [[the Settings Panel|Using the Settings Panel]] to configure these options.
@@ -76,7 +76,7 @@ The main user interface of ED consists of (from top):
 # Menu Bar
 [[Menu Options|Menu Options]] for some quick access functions and to run housekeeping functions which seldom need executing.
 
-# The Toolbar.  
+# The Toolbar.
 * Commander: use to select which commander to display information about, or Hidden for entries you have hidden.
 * Refresh: causes EDDiscovery to recheck the journal files
 * [[Profile|Profiles]]: Change to another profile or define new profiles. A profile holds all your setup of EDD such as which panels and pop outs, and their configuration settings.
