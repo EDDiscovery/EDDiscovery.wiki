@@ -22,7 +22,11 @@ Each event may be enabled/disabled using the little arrow drop down by the colum
 
 See the [[Action pack Edit|Using the edit Add On Action Files Menu]] for more information.
 
-More voices can be purchased online.  Ivona voices which are commonly used since they are compatible with SAPI 5 interface and can be purchased from www.textaloud.com individually.  Voices must be SAPI 5 compatible to be used with EDDiscovery.
+More voices can be purchased online.  Voices must be SAPI 5 compatible to be used with EDDiscovery.
+
+Ivona voices which are commonly used since they are compatible with SAPI 5 interface. AT&T Natural voices are also available.
+
+See www.textaloud.com for availability or the rest of the internet. 
 
 Beware free sound packs - they come in .exe installers and who knows what else is being loaded.
 
