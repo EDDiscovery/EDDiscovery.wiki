@@ -59,3 +59,12 @@ You should see the new voice under Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsof
 
 This now should be available to EDD.  Run EDD, and with the speech pack installed, click on Add-Ons and click on NPC Voice Select.  Click to enable it as an NPC voice. Or use Add-Ons Voice Synthesis Configuration to make it your default speech engine.
 
+
+Batch mode:
+
+regedit /e voices.reg HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech_OneCore\Voices\Tokens
+
+Edit with notepad++ and replace _OneCore with ""
+
+Run regedit in admin mode and import voices.reg
+
