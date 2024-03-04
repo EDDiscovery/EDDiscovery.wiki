@@ -55,7 +55,7 @@ Use notepad/notepad++ to edit the .reg file, and edit any occurrence of Speech_O
 
 Import back into the registry - File | Import | point and import the file.
 
-You should see the new voice under Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech_OneCore\Voices\Tokens\
+You should see the new voice under Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\
 
 This now should be available to EDD.  Run EDD, and with the speech pack installed, click on Add-Ons and click on NPC Voice Select.  Click to enable it as an NPC voice. Or use Add-Ons Voice Synthesis Configuration to make it your default speech engine.
 
