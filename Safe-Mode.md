@@ -9,9 +9,15 @@ From here, you can:
 * Remove all action packs
 * Reset the language back to English - use this if the language pack you are using has errors which cause program crash.
 
-* [[Move the databases|Move databases]] to another location
-* Remove all journal entries keeping all user settings (15.0)
 * Rebuild the system database (does not effect user settings)
+* Rebuild the user database (does not effect system DB settings)
+
+* Remove all journal entries keeping all user settings (15.0)
+* Remove all journals and commanders
+
+* [[Move the databases|Move databases]] to another location
+* Backup the database
+* Reset the storage location of the DB
 
 * Run the program
 * Cancel running the program
