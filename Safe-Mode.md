@@ -11,8 +11,8 @@ From here, you can:
 
 ***
 
-* Rebuild the system database (does not effect user settings)
-* Rebuild the user database (does not effect system DB settings)
+* Rebuild the system database (does not affect user settings)
+* Rebuild the user database (does not affect the system DB)
 
 ***
 
