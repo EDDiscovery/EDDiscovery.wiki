@@ -13,7 +13,8 @@ See the topic [[How EDDiscovery Works|How EDDiscovery Works]] for information on
 
 If you're playing in legacy mode EDDiscovery detects it and creates a new commander with `(Legacy)` added to its name. This legacy commander reads the old history of the main commander until the date of the galaxy split and differs from the main commander from that time on.
 
-You can manually delete a commander. Note if a new journal file is scanned and it finds that commander again, it will be auto recreated.
+You can manually delete a commander. Doing this detaches the commanders journal entries from the commander, they are visible in the "hidden log" commander afterwards and can be moved to a different commander if needed.
+Note if a new journal file is scanned and it finds that commander again, it will be auto recreated. Completely deleting all commanders and their events from the DB can be done using the safe mode.
 
 Clicking on Edit or Add will take you to the settings screen
 
