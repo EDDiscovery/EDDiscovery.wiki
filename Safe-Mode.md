@@ -16,7 +16,7 @@ From here, you can:
 
 ***
 
-* Remove all journal entries keeping all user settings (15.0)
+* Remove all journal entries keeping all user settings
 * Remove all journals and commanders
 
 ***
