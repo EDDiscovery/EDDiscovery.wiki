@@ -17,6 +17,8 @@ The toolbar allows you to:
 * Export bookmark and surface list to CSV format files (for excel etc).
 * Import bookmark and surface list from CSV.
 
+You can right click on an entry to show the system display of the star, see it on EDSM or Spansh, or show it in the 3D MAP.
+
 In the bottom section, for the system selected in the upper grid, it showns the planet bookmarks which are associated with the highlighted bookmark.
 
 To create a new bookmark, click on the down arrow on the first cell (Planetary body) and pick one of the known planets/moons in the system.  If no known moons are known about, right click and manually add a planet, and then select it in the drop down.
