@@ -66,7 +66,7 @@ Or a Batch mode:
 
 * regedit /e voices.reg HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech_OneCore\Voices\Tokens
 
-* Edit with notepad++ and replace _OneCore with ""
+* Edit with notepad++ and replace _OneCore with no text - eg. Remove all instances of this text.
 
 * Run regedit in admin mode and import voices.reg
 
