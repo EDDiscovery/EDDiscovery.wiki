@@ -34,7 +34,6 @@ EDDiscovery gives you the following major features:
 * [[Shows your ED History|Using the History Tab]]
 * [[Shows your current Materials State|Using the Materials Panel]], [[Commodity State|Using the Commodities Panel]], [[Mission Lists|Using the Missions Panel]] and many other [[panels|Using Panels]] exist to provide other information
 * [[Plan your Expeditions|Using the Expeditions Panel]]
-* [[Plan your Exploration|Using the Exploration Panel]]
 * [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
 * [[2D map|Using the 2D Map]]
 * [[Roccat Style grid/Web browser support|EDD-Web-Server-(Roccat-Style-Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
