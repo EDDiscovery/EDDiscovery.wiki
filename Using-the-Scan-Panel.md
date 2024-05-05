@@ -32,8 +32,6 @@ You can select what is shown by using the toolbar along the top:
 
   * Show distance of body to start point
 
-  * Show system and value in display below toolbar
-
 * [[/images/EarthPlanet.png|]] Planet size: multiple sizing options are given
 
 * [[/images/EDSM.png|]] EDSM: Grab EDSM data on the system to supplement your own data
