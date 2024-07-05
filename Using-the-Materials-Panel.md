@@ -27,4 +27,4 @@ In transparent mode, only the wanted list is shown, not the grid, so you can pos
 
 * You can import the wanted column contents using an CSV spreadsheet.  The spreadsheet should have a column called "Qty" or "Amount" or "Quantity" or "Count", which gives the count, and another column which has a english material name.
 
-
+[[/images/edsy-export-of-materials.png|EDSY Export]]
