@@ -25,8 +25,9 @@ The tool bar also has buttons for:
 
 * Configure the user supplied data on the ship:
 
-** Fuel warning level for the trip panel, in % terms, for use in various panels.
-** Force sell of a ship. The force sell of a ship is useful if you have ships in the list you know you've sold, but for some reason the journal entry is missing from the journal to tell EDD that you've sold it.  It will write a new Shipyard Sell record for that ship now.
+  - Fuel warning level for the trip panel, in % terms, for use in various panels.
+  
+  - Force sell of a ship. The force sell of a ship is useful if you have ships in the list you know you've sold, but for some reason the journal entry is missing from the journal to tell EDD that you've sold it.  It will write a new Shipyard Sell record for that ship now.
 
 * Export the grid to excel, or write a SLEF JSON loadout to a file, or show the JSON loadout in a pop out window.
 
@@ -36,7 +37,7 @@ The tool bar also has buttons for:
 
 * Delete the current saved loadout file. Only shown if your showing a saved loadout.
 
-Below the toolbar, for a ship only (not shown for modules) is the ship statistics for armour, shields, weapons, thrust, FSD, cost and mass.  These should be the same values as shown on EDSY. You can roll up this panel using the pin button on the right (shown when you hover over the panel) if required.
+Below the toolbar, for a ship only (not shown for modules) is the ship statistics for armour, shields, weapons, thrust, FSD, cost and mass.  These should be the same values as shown on EDSY. You can roll up this panel using the pin button on the right (shown when you hover over the panel) if required.  If you don't have weapons or shields the relevant entry will be replaced by '-'.
 
 Finally the grid shows each module, with the following columns:
 
