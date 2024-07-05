@@ -29,6 +29,6 @@ In transparent mode, only the wanted list is shown, not the grid, so you can pos
 
 The spreadsheet should have a column called "Qty" or "Amount" or "Quantity" or "Count", which gives the count, and another column which has a english material name.
 
-The export can be generated from EDSY by generating an retrofit report and clicking on expore retrofit report, then copying the Materials spreadsheet (second box) to the clipboard, and then pasting the table into the EDD import dialog.
+The export can be generated from EDSY by generating an retrofit report and clicking on export retrofit report, then copying the Materials spreadsheet (second box) to the clipboard, and then pasting the table into the EDD import dialog.
 
 [[/images/edsy-export-of-materials.png|EDSY Export]]
