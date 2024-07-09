@@ -39,6 +39,8 @@ The tool bar also has buttons for:
 
 Below the toolbar, for a ship only (not shown for modules) is the ship statistics for armour, shields, weapons, thrust, FSD, cost and mass.  These should be the same values as shown on EDSY. You can roll up this panel using the pin button on the right (shown when you hover over the panel) if required.  If you don't have weapons or shields the relevant entry will be replaced by '-'.
 
+The amount of power allocated to Systems, Engines and Weapons can be changed and the stats will change to reflect the selected power levels.
+
 Finally the grid shows each module, with the following columns:
 
 * Type: The module type
