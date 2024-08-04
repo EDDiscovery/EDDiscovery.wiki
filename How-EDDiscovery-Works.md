@@ -9,6 +9,7 @@ If you have got a non standard setup, or are using EDD on another computer to th
 # Journal Entries
 
 There are 100s of types of entry, containing data about your ED game.  Most of the data the user needs is in these entries.
+The journals containing those entries are written by ED to `shell:SavedGames\Frontier Developments\Elite Dangerous`. EDDiscovery reads all of them on the first start and new ones on subsequent starts (or when a new file is reported by Windows while EDDiscovery is running).
 
 # Commander Creation
 
@@ -21,6 +22,11 @@ If you already have a commander, the current commander chosen is not changed.
 **Make sure you have the right commander chosen**. The first selector on the toolbar shows you the current commander.
 
 The journal entries in the file are then associated with a commander. You won't see them unless you've selected that commander. Use the [[settings panel|Using the Settings Panel]] to see which commanders you have. Use the toolbar commander selection at the top to change the commander.
+
+# Panel interaction
+
+Most panels get their info from the history grid on the [[main panel|Using the History Tab]]. Filtering entries on this main history panel might cause other panels to malfunction.
+If you open a [[grid|Using the Grid]] or a [[splitter|Using the Splitter]] panel and put a history panel in that grid/splitter all other panels also placed into that grid/splitter get their info from that history grid instead of the main one.
 
 # Reading old pre 2.2 log files.
 
