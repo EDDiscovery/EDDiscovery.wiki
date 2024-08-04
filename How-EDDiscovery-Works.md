@@ -8,7 +8,7 @@ If you have got a non standard setup, or are using EDD on another computer to th
 
 # Journal Entries
 
-There are 100s of types of entry, containing data about your ED game.  Most of the data the user needs is in these entries.
+There are 100s of types of entries, containing data about things happening in your ED game sessions.  Most of the data the user needs is in those entries.
 The journals containing those entries are written by ED to `shell:SavedGames\Frontier Developments\Elite Dangerous`. EDDiscovery reads all of them on the first start and new ones on subsequent starts (or when a new file is reported by Windows while EDDiscovery is running).
 
 # Commander Creation
