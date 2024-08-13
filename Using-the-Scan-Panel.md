@@ -84,7 +84,9 @@ On the left of each moon/planet is shown icons showing the state of the body:
 
 * [[/images/DiscoveredByOthers.png|]] If the planet has been discovered by others
 
-* [[/images/ScanOrganic.png|]] If the planet has organic signals
+* [[/images/OrganicIncomplete.png|]] If the planet has organic signals and you have not scanned them all
+
+* [[/images/ScanOrganic.png|]] If the planet has organic signals and you have scanned them all
 
 ### Other Visual elements
 
