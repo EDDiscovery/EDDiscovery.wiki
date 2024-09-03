@@ -76,7 +76,7 @@ On the left of each moon/planet is shown icons showing the state of the body:
 
 * [[/images/HighValue.png|]] If a planet has high estimated value (value configurable via the $ button)
 
-* [[/images/Signals.png|]] If a planet has signals
+* [[/images/Signals.png|]] If a planet has signals (other than biological or geological)
 
 * [[/images/Mapped.png|]] If the planet has been mapped by you
 
@@ -84,9 +84,15 @@ On the left of each moon/planet is shown icons showing the state of the body:
 
 * [[/images/DiscoveredByOthers.png|]] If the planet has been discovered by others
 
-* [[/images/OrganicIncomplete.png|]] If the planet has organic signals and you have not scanned them all
+* [[/images/SignalsGeo.png|]] If the planet has geological signals
 
-* [[/images/ScanOrganic.png|]] If the planet has organic signals and you have scanned them all
+* [[/images/SignalsBio.png|]] If the planet has biological signals
+
+* [[/images/SignalsGeoBio.png|]] If the planet has geological and biological signals
+
+* [[/images/OrganicIncomplete.png|]] If the planet has organic signals and you have not analysed them all
+
+* [[/images/ScanOrganic.png|]] If the planet has organic signals and you have analysed them all
 
 ### Other Visual elements
 
