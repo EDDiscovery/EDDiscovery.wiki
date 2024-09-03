@@ -90,7 +90,7 @@ On the left of each moon/planet is shown icons showing the state of the body:
 
 * [[/images/SignalsGeoBio.png|]] If the planet has geological and biological signals
 
-* [[/images/OrganicIncomplete.png|]] If the planet has organic signals and you have not analysed them all
+* [[/images/OrganicIncomplete.png|]] If the planet has organic signals and you have analysed at least one of them, but not all
 
 * [[/images/ScanOrganic.png|]] If the planet has organic signals and you have analysed them all
 
