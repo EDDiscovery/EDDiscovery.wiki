@@ -6,7 +6,7 @@ The system information panel uses the entry selected by its associated journal o
 
 The panel shows information on the system, your credits, your journal notes, the target selection (and allows you to set it), ship information, materials, data and commodity counts at that point in your history.  If you've set up a start and stop points, it will show accumulated travel information.  It will also show game mode and group.  It provides buttons to jump to EDSM, Inara, Spansh etc.
 
-Clicking on any of the text boxes automatically copies the text to the clipboard, which is a fast way of copying information between EDD and Elite, such as the system name.
+Clicking on any of the text boxes automatically copies the text to the clipboard, which is a fast way of copying information between EDD and Elite, such as the system name (from 18.1 you can turn this off if you have an aversion to this useful feature). 
 
 If you are sending data to EDSM (see the commanders form on the settings page) and EDSM indicates that the system you just jumped into is unknown to it, you will see a star next to the name of the system showing you discovered the system for EDSM!  This is different to the Frontier first discovered, which occurs when you sell the data to a station.
 
