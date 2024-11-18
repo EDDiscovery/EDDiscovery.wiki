@@ -95,7 +95,7 @@ These are strings in the format used by [[string.format|https://docs.microsoft.c
 
 Examples are:
  
-TravelHistoryFilter.Hours: "{0} hours" @
+TravelHistoryFilter.Hours: "{0} hours" @  
 .Fine: " Fine {0:N0}" => "Bien {0:N0}" 
 
 You need to keep the {N:format} entries in as is (may be {0} {1} etc) but you may move them around to fix your translated text around them.
@@ -103,7 +103,7 @@ You need to keep the {N:format} entries in as is (may be {0} {1} etc) but you ma
 ## Field Builder format for non boolean values:
 
 Examples are:
-JournalEntry.Capacity: "Capacity:;;0.0" @
+JournalEntry.Capacity: "Capacity:;;0.0" @  
 JournalFuelScoop.Total: "Total:;t;0.0" @
 
 The format is:
@@ -115,7 +115,7 @@ You need to respect this.  Put your translated text in the prefix/postfix parts.
 
 Example are:
 
-JournalEntry.NotLanded: "Not Landed;Landed" @
+JournalEntry.NotLanded: "Not Landed;Landed" @  
 JournalEntry.Wanted: ";(Wanted)" @
 
 The format is:
