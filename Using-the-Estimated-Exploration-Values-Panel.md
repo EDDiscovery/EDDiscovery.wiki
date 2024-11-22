@@ -16,4 +16,5 @@ The 'First Mapped' column shows the estimated value of already discovered bodies
 The 'First Discovered Mapped' column shows the estimated value of undiscovered and unmapped bodies after you map them.
 
 The estimated values are often shown as `x / y` where x is efficient mapping and y is basic mapping (using more probes than the efficient amount shown in game.)  
+There is no 'First Discovered' column because its value would be automatically your current value the moment you scan it.  
 As in every panel using a grid you can right click and drag the header cell of a column to move the column to a different position.
