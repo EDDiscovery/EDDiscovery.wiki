@@ -10,4 +10,4 @@ The compass is normally over-layed on the Elite Dangerous screen while ED is in 
 
 The update speed is governed by the rate Elite writes position data to the journal.
 
-When a target is near, and the glide slope is negative (your facing it), the compass will print next to the up arrow distance to go and glide slope information.  Left and right arrows will appear if your too far right or left in heading.
+When a target is near, and the glide slope is negative (you're facing it), the compass will print next to the up arrow distance to go and glide slope information.  Left and right arrows will appear if your too far right or left in heading.
