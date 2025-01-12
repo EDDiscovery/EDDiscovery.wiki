@@ -34,7 +34,7 @@ You can select what is shown by using the toolbar along the top:
 
 * [[/images/EarthPlanet.png|]] Planet size: multiple sizing options are given
 
-* [[/images/EDSM.png|]] EDSM: Grab EDSM data on the system to supplement your own data
+* [[/images/EDSMSpansh.png|]] EDSMSpansh: Grab EDSM or Spansh data on the system to supplement your own data
 
 * [[/images/HighValue.png|]] Configure value limit for the $ value icon
 
