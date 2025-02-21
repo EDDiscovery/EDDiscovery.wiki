@@ -185,22 +185,87 @@ Calls to the panel run in the main UI thread of EDD so keep it short!
 
 The interface has a set of panel lifetime functions which are called during panel creation (as defined in the UCCB contract https://github.com/EDDiscovery/EDDiscovery/blob/master/EDDiscovery/UserControls/UserControlCommonBase.cs):
 
-* Initialise
-* SetTransparency
-* LoadLayout
-* InitialDisplay
-* AllowClose
-* Closing
+### Initialise(EDDPanelCallbacks callbacks, int displayid, string themeasjson, string configuration)
+
+Called during UCCB:Init, gives you a display id (unique ID of the panel), the theme (in JSON saved as per themes are saved as) and a configuration (currently empty string not implemented).
+
+It also gives you a set of panel call backs you can execute.
+
+### SetTransparency(bool ison, Color curcol)
+
+As per the UCCB contract, current transparency setting. Called when it changes and during start up.
+
+### LoadLayout()
+
+Gives the panel a chance to adjust your layout.  For a pop out form, called in OnShown. For a tab, called after tab creation.
+
+### InitialDisplay
+
+The panel should fill your controls with data.  For a pop out form, called in OnShown. For a tab, called after tab creation.
+
+### AllowClose()
+
+Gives the panel a chance to cancel close.
+
+### Closing()
+
+Panel is closing down.  Disable all timers, and clean up.
+
+### void ControlTextVisibleChange(bool on);
+
+Control text visibility has changed for a pop out form
+
+###  void TransparencyModeChanged(bool on);
+
+Transparency mode has changed.
+
+The panel also provides information:
+
+### bool SupportTransparency { get; }
+
+Does the panel support transparency?
+
+### bool DefaultTransparent { get; }
+
+Is the panel transparent as a default
+### string HelpKeyOrAddress();
+
+Give a URL to help.
 
 And a set of interfaces which provide details on journal and UI events
 
-* HistoryChanged
-* NewUnfilterdJournal
-* NewFilteredJournal
-* NewUIEvent
+### void HistoryChange(int count, string commander, bool beta, bool legacy);
 
-These duplicate the EDD interfaces above, but provide a more panel orientated method of obtaining the data.
+History has loaded
 
-Other interfaces as detailed in the EDDDLLInterfaces.cs file.
+### void CursorChanged(JournalEntry je);  
+
+History cursor has changed position (user or new entry).
+
+### void NewUnfilteredJournal(JournalEntry je);
+
+New journal entry unfiltered
+
+### void NewFilteredJournal(JournalEntry je);
+
+Filtered journal entry now in history
+
+### void NewUIEvent(string jsonui); 
+
+New UI Event
+
+### void NewTarget(Tuple<string, double, double, double> target);  
+
+New target set
+
+###  void ScreenShotCaptured(string file, Size s);
+
+New screenshot
+
+###  void ThemeChanged(string themeasjson);
+
+User changed theme after loading.
 
 A callback interface set is provided using panel Initialise so data and status may be requested, and persistent data for the panel saved into EDD (using PanelSave* functions).
+
+
