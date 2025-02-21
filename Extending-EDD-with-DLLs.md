@@ -41,7 +41,7 @@ The interface DLL is referenced in the TestHarness and CSharpDLL projects under 
 
 Has the same interfaces as per the standard C# DLL, but implements a Winforms.UserControl DemonstrationUserControl, implementing the IEDDPanelExtension defined in EDDDLLInterfaces.dll. See below.
 
-# EDD/EDDLite DLL interface.
+# EDD DLL interface.
 
 In c#, its defined by the EDDDLLInterfaces project in the EliteDangerousCore.  For C++ DLLs, its defined by the EDInterface.h header. These are calls from EDD to the DLL to initialise, close, configure and provide information.
 
