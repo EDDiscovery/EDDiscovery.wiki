@@ -47,53 +47,57 @@ In c#, its defined by the EDDDLLInterfaces project in the EliteDangerousCore.  F
 
 Calls run in the main UI thread of EDD so keep it short!
 
-* EDDInitialise(string verflags, string dllfolder, EDDCallBacks callbacks)
+### EDDInitialise(string verflags, string dllfolder, EDDCallBacks callbacks)
 
 Called on initialisation. Verflags is a semicolon list of version [;flags]..  See the EDDInterface.cs file in EliteDangerousCore for definitions. 
 
 The callbacks define a structure containing calls the DLL can make back to EDD/EDDLite.
 
-* EDDRefresh(string commander, JournalEntry last_je)
-
-Called when a commander has been loaded.
-
-* EDDNewJournalEntry(JournalEntry last_je)
-
-Called when a new journal entry has been received.  EDD Filtering and merging has been performed on this, see the unfiltered version for the raw journal stream.
-
-* EDDNewUIEvent(string json)
-
-Called when a new UI Event has been received. See EliteDangerousCore\UIEvents for definitions of events.  The JSON string contains the UI events class data.
-
-* EDDActionCommand( string cmdname, string[] parameters) [EDD only]
-
-An EDD action script has asked the DLL to perform a command with parameters
-
-* EDDActionJournalEntry( JournalEntry entry) [EDD only]
-
-An EDD action script has passed a journal entry to the DLL
-
-* EDDTerminate
+### EDDTerminate()
 
 EDD/EDDLite is terminating.
 
-* string EDDConfig (string configin, bool editit) [EDD only]
+### EDDRefresh(string commander, JournalEntry last_je)
+
+Called when a commander has been loaded.
+
+### EDDNewJournalEntry(JournalEntry last_je)
+
+Called when a new journal entry has been received.  EDD Filtering and merging has been performed on this, see the unfiltered version for the raw journal stream.
+
+### string EDDActionCommand( string cmdname, string[] parameters) [EDD only]
+
+An EDD action script has asked the DLL to perform a command with parameters. Return some result to the action script.
+
+### EDDActionJournalEntry( JournalEntry entry) [EDD only]
+
+An EDD action script has passed a journal entry to the DLL
+
+### EDDNewUIEvent(string json)
+
+Called when a new UI Event has been received. See EliteDangerousCore\UIEvents for definitions of events.  The JSON string contains the UI events class data.
+
+Version 5 of the caller added:
+
+### string EDDConfig (string configin, bool editit) [EDD only]
 
 Called after Initialisation, with editit=false, it passes in a configuration string from EDD which was last saved (or "") and then saves the configuration string coming back from the function.  Also called with editit=true if the user has asked via the settings page for a configuration change.
 
 The string can be anything, JSON, discrete text etc.
 
-* EDDNewUnfilteredJournalEntry(JournalEntry je)
+### EDDNewUnfilteredJournalEntry(JournalEntry je)
 
 Passed unfiltered (all journal entries raw from the journal file, unmerged and unfiltered) to the DLL.
 
-* EDDMainFormShown()
+### EDDMainFormShown()
 
 Called when main form is on screen
 
-* EDDDataResult(object requesttag, object usertag, string data)
+Version 7 added:
 
-Called by EDD due to a request for data.
+### EDDDataResult(object requesttag, object usertag, string data)
+
+Called by EDD due to a request for data by a call back function.
 
 # Callbacks: 
 
@@ -101,54 +105,75 @@ The EDDInitialise provides a callback pointer, which can be used to request data
 
 Data is sent to the panel in some calls in JSON, extracted from the EDD structures using serialization. Note the .cs comment on being defensive about these- they may change if absolutely required.
 
-* RequestHistory(long index, bool isjid, out JournalEntry f) [EDD only]
+### RequestHistory(long index, bool isjid, out JournalEntry f) [EDD only]
 
 Request journal entry index (either 1..total records or the jid of the record) 
 
-* RunAction(string name, string paralist) [EDD only]
+### RunAction(string name, string paralist) [EDD only]
 
 Generate an action event name, with the parameters given (in the form x=value,y=value). The loaded action scripts will be presented with the event for them to process.
 
-* GetShipLoadout(string name) [EDD only]
+Version 2 added:
+
+### GetShipLoadout(string name) [EDD only]
 
 Get the current ship loadout as JSON (name = blank) or a named ship (by type or user ident)
 
-* AddPanel(string id, Type paneltype, string wintitle, string refname, string description, System.Drawing.Image img) [EDD c# DLL only]
+Version 3 added:
+
+### AddPanel(string id, Type paneltype, string wintitle, string refname, string description, System.Drawing.Image img) [EDD c# DLL only]
 
 Add a panel. Must be called during EDDInitialise only.
 
-* GetTarget [EDD Only]
+### GetTarget [EDD Only]
 
 Get target as JSON
 
-* WriteToLog [EDD only]
-* WriteToLogHighlight [EDD only]
+### WriteToLog(string text) [EDD only]
 
 Write to log window  [EDD only]
 
-* RequestScanData(object requesttag, object usertag, string system, bool edsmlookup) [EDD c# DLL only]
+### WriteToLogHighlight(string text) [EDD only]
+
+Write to log window  [EDD only]
+
+### RequestScanData(object requesttag, object usertag, string system, bool spanshthenedsmlookup) [EDD c# DLL only]
 
 Request scan data. Data will be returned by EDDDataResult call.
 
-* GetSuitsWeaponsData [EDD only]
+### GetSuitsWeaponsData() [EDD only]
 
 Return json of this data
 
-* GetCarrierData [EDD only]
+### GetCarrierData() [EDD only]
 
 Return json of this data
 
-* GetVisitedList [EDD only]
+### GetVisitedList(int number) [EDD only]
 
-Return json of visited stars list, in visit order
+Return json of visited stars list, in visit order, limited to last number of entries.
 
-* GetShipyards [EDD only]
+### GetShipyards() [EDD only]
 
 Return json of shipyard info
 
-* GetOutfitting [EDD only]
+### GetOutfitting() [EDD only]
 
 Return json of outfitting info
+
+Version 4 added:
+
+### GetGMOs(string requesttype) [EDD only]
+
+Return information on known galaxy objects: Request type is (case insensitive) 'all', 'visible','name=name', 'systemname=name'.
+
+### RequestScanDataExt(object requesttag, object usertag, [MarshalAs(UnmanagedType.BStr)] string system, long systemaddress, int weblookup, [MarshalAs(UnmanagedType.BStr)] string otheroptions)
+
+Request scan data extended. The data will be returned in EDDDataResult with request tag, usertag and a JSON string of data.  See the DLL for options on the system address/system/weblookup options.
+
+### RequestSpanshDump(object requesttag, object usertag, [MarshalAs(UnmanagedType.BStr)] string system, long systemaddress, bool weblookup, bool cacheloopup, [MarshalAs(UnmanagedType.BStr)] string otheroptions)
+
+Request a raw spansh dump file. The data will be returned in EDDDataResult with request tag, usertag and a JSON string of data.  See the DLL for options on the system address/system/weblookup/cachelookup options.
 
 # EDD Panel Interface
 
@@ -179,15 +204,3 @@ These duplicate the EDD interfaces above, but provide a more panel orientated me
 Other interfaces as detailed in the EDDDLLInterfaces.cs file.
 
 A callback interface set is provided using panel Initialise so data and status may be requested, and persistent data for the panel saved into EDD (using PanelSave* functions).
-
-
-# Running a Python Plugin
-
-The obsolete now EDMC harness demonstrates a python plugin.  A C# DLL is written, as in [[here|https://github.com/EDDiscovery/EDD-EDMC/tree/master/PythonHarness]] which implements the c# interface to EDD.
-
-On EDDInitialise, the code searches for the python plugin and runs it, using the python that it can find on the machine.  PythonLauncher.cs shows how the code finds python.   
-
-The code is complicated by the need to be able to run console, windows, run the python .exe or run from script (controlled by runfrom.txt).  A system which just ran python scripts would be simpler.
-
-EDD Refresh, New Journal Entry, UI events etc are fed through to the python plugins via file writes as its transfer medium.
-
