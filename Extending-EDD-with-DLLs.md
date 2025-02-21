@@ -266,6 +266,60 @@ New screenshot
 
 User changed theme after loading.
 
-A callback interface set is provided using panel Initialise so data and status may be requested, and persistent data for the panel saved into EDD (using PanelSave* functions).
+# Panel Callbacks
+
+A panel callback interface set is provided using panel Initialise so data and status may be requested, and persistent data for the panel saved.
+
+### Save* and Get* Interfaces
+
+Allowing the panel to save and get values from the EDD Database.  On a per panel basis
+
+### PanelSaveGridLayout(object grid, string auxkey = "") and PanelLoadGridLayout(object grid, string auxkey = "");
+
+Given a DGV, save or load its column widths, visibility.  If you have more than one, use auxkey to key them.
+
+### SetControlText(string)
+
+Set the control text in the form title bar
+
+### bool HasControlTextArea()
+
+Does the panel have a control text area (pop outs do)
+
+### bool IsControlTextVisible()
+
+Is it visible?
+
+### bool IsTransparentModeOn()
+
+Is it transparent?
+
+### bool IsFloatingWindow()
+
+Is it a pop out?
+
+### bool IsClosed()
+
+Have we closed but your asynchronous to the code (async). Use to check you've not been closed before your code returned.
+
+### DGVTransparent(object grid, bool on, Color curcol);
+
+Theme a DGV with transparency, or not, dependent on on (use during SetTransparency)
+
+### bool RequestTravelGridPosition()
+
+Request the travel grid position (will return true).  The position will be reported back via CursorChanged
+
+### PushStars(string panelname, System.Collections.Generic.List<string> stars)
+
+Push this list of stars to a panel.  Panels are "triwanted", "trisystems" else its expedition.
+
+### PushCSVToExpedition(string filename)
+
+Push a CSV file to the expedition panel
+
+
+
+
 
 
