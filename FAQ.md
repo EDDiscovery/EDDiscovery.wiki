@@ -6,11 +6,16 @@ If you're putting the program on a Hard Disk Drive (not an SDD), select a smalle
 
 # Moving EDD to a new computer
 
-* Install and run EDD on the new computer, don't select any stars to load
-* Once it's settled, quit EDD.
-* Go to %LOCALAPPDATA%\EDDISCOVERY on your original computer in Windows explorer
-* Copy the EDDSystems.sqlite and EDDUser.sqlite files to your new computer in the same location - overwrite the ones there.
-* If you're not running Elite on the same computer as EDD, you'll need to go to the settings panel, edit your commander, and point the journal path (normally empty) to the share (on your Elite computer) which has the Elite journal files in it. 
+* Install EDD on the new computer, but don't start it.
+* If you didn't copy the journal files of Elite to your new PC:
+    - Go to `%localappdate%\EDDiscovery` (or your custom data directory if you specified one during installation) on your original computer in Windows explorer
+    - Copy the EDDSystems.sqlite and EDDUser.sqlite files to your new computer in the same location.
+* If you copied the journal files of Elite to your new PC:
+    - Start EDD on your old PC
+    - Go to the settings panel and click on the `Safe Mode` button
+    - On the safe mode menu click `Remove Journals`, then click `Abort` (Whatever you do, don't start EDD after doing this or it will reread the journals.)
+    - Go to `%localappdate%\EDDiscovery` (or your custom data directory if you specified one during installation) on your original computer in Windows explorer
+    - Copy the EDDSystems.sqlite and EDDUser.sqlite files to your new computer in the same location.
 
 # SQLite problems
 * When it shows an error with SQLite in the text, it's most likely caused by a fault in the databases held by EDD in your appdata folder.  This can sometime occur if EDD was not shut down properly, or the computer crashed, etc
