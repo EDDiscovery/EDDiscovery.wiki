@@ -17,6 +17,8 @@ If you're putting the program on a Hard Disk Drive (not an SDD), select a smalle
     - Go to `%localappdate%\EDDiscovery` (or your custom data directory if you specified one during installation) on your original computer in Windows explorer
     - Copy the EDDSystems.sqlite and EDDUser.sqlite files to your new computer in the same location.
 
+It might be that various pop-outs and other things are missing or looking bad on the new PC if the screen setup is different. In this case you can reset the window positions using the Safe Mode menu.
+
 # SQLite problems
 * When it shows an error with SQLite in the text, it's most likely caused by a fault in the databases held by EDD in your appdata folder.  This can sometime occur if EDD was not shut down properly, or the computer crashed, etc
 * Sometimes it's due to the user DB. But generally its a system DB problem.  They are both stored in your %LOCALAPPDATA%\EDDiscovery folder for a default install.  You can delete the system DB by holding down shift during launch and using the safe mode menu.  Deleting the system DB triggers a re-download from EDSM and you don't lose any personal data
