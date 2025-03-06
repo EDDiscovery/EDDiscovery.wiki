@@ -15,7 +15,8 @@ If you're putting the program on a Hard Disk Drive (not an SDD), select a smalle
     - Go to the settings panel and click on the `Safe Mode` button
     - On the safe mode menu click `Remove Journals`, then click `Abort` (Whatever you do, don't start EDD after doing this or it will reread the journals.)
     - Go to `%localappdate%\EDDiscovery` (or your custom data directory if you specified one during installation) on your original computer in Windows explorer
-    - Copy the EDDSystems.sqlite and EDDUser.sqlite files to your new computer in the same location.
+    - Open EDDiscovery on the new PC once to create the required apddata folders, then close it. (You don't have to wait for everything to be read and/or created.)
+    - Copy the EDDSystems.sqlite and EDDUser.sqlite files to your new computer in the same location, overwriting the .sqlite files existing there.
     - If you manually entered a custom journal folder in your commanders settings on the old PC update that path in the settings on your new PC.
 
 It might be that various pop-outs and other things are missing or looking bad on the new PC if the screen setup is different. In this case you can reset the window positions using the Safe Mode menu.
