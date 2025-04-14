@@ -8,7 +8,7 @@ If you're putting the program on a Hard Disk Drive (not an SDD), select a smalle
 
 * Install EDD on the new computer, but don't start it.
 * If you didn't copy the journal files of Elite to your new PC:
-    - Go to `%localappdate%\EDDiscovery` (or your custom data directory if you specified one during installation) on your original computer in Windows explorer
+    - Go to `%localappdata%\EDDiscovery` (or your custom data directory if you specified one during installation) on your original computer in Windows explorer
     - Copy the EDDSystems.sqlite and EDDUser.sqlite files to your new computer in the same location.
 * If you copied the journal files of Elite to your new PC:
     - Start EDD on your old PC
