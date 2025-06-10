@@ -30,7 +30,7 @@ See www.textaloud.com for availability or the rest of the internet.
 
 Beware free sound packs - they come in .exe installers and who knows what else is being loaded.
 
-# Adding more Windows 10 core voices to EDD:
+# Adding more Windows 10 core voices to EDD (pre 19.0 EDD, 19.0+ EDD shows these voices)
 
 This is a registry hack - ** use at your own peril. ** This enables core voices to be shown in SAPI clients like EDD.
 
