@@ -37,7 +37,6 @@ EDDiscovery gives you the following major features:
 * [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
 * [[2D map|Using the 2D Map]]
 * [[Roccat Style grid/Web browser support|EDD-Web-Server-(Roccat-Style-Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
-* From 12.0, we support Console Players by downloading the journal information from Frontier servers. See [[Settings Panel|Using the Settings Panel]]
 
 EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you the ability to:
 
@@ -48,7 +47,9 @@ EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you t
 * Place information on [[OBS|Using the OBS Pack]]
 * Play [[MP3s when an event occurs using the soundblaster pack|Using the SoundBlaster Pack]], plus others.
 * Get commands from the Elite local Chat interface using the [[Chat Console|Using the Chat Console]]
-* Integrate with [[3rd party DLLs|3rd Party DLL Support]]
+
+EDDiscovery supports extending its operation using [[3rd party DLL's|Extending EDD with DLLs: Creating User Panels]]
+EDDiscovery supports [[Python plugins|Python Plugins: Creating User Panels]]
 
 EDDiscovery has been [[Translated|Translations]] into a few other languages.  You can change the language you want to see on the [[Settings Panel|Using the Settings Panel]].
 
