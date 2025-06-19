@@ -49,7 +49,7 @@ EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you t
 * Get commands from the Elite local Chat interface using the [[Chat Console|Using the Chat Console]]
 
 EDDiscovery supports extending its operation using [[3rd party DLL's|Extending EDD with DLLs: Creating User Panels]]
-EDDiscovery supports [[Python plugins|Python Plugins: Creating User Panels]]
+EDDiscovery supports [[Python plugins|Python Plugins ‐ Creating User Panels]]
 
 EDDiscovery has been [[Translated|Translations]] into a few other languages.  You can change the language you want to see on the [[Settings Panel|Using the Settings Panel]].
 
