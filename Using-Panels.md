@@ -50,6 +50,8 @@ Data about stations:
 
 * [[Spansh Station Panel|Using the Spansh Station Panel]] : From Spansh, a list of stations in the system
 
+* [[Colonisation panel|Using the Colonisation Panel]] : Information on your and others colonisation systems you've visited.
+
 Engineering/Synthesis:
 
 * [[Synthesis|Using the Synthesis Panel]] : Plan synthesis and find out what your missing
