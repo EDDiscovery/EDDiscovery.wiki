@@ -8,9 +8,55 @@ From EDD 19.0, EDD supports python plugins allow a python program to be a standa
 
 Python support is added through EDD knowing how to launch and provision a python program. EDD and the python program communicate via the ZMQ protocol and exchange messages to convey information to the Python program and receive commands back from the program to affect UI elements.
 
+A Demonstration Python Plugin is provided via the Add-On menu which demonstrates how this works.
+
+A plugin consists of:
+
+* A Action .act file for installation in the ACTION folder of APPDATA. This guides the installation of the plugin into the APPDATA\EDDiscovery\Plugins folder and allows the plugin to be visible to the Edit | Addons system
+
+* In the APPDATA\EDDiscovery\Plugins\<pluginname> folder a set of files
+
+** config.json Contains configuration for how to launch the plugin.
+
+** <name>.act config.json names an .act file which creates the UI
+
+** *.py A set of python files named by config.json to run the python plug in.
 
 
-Demonstration Python Plugin
+ 
+
+In ActionFiles\V1 you need a action file for this plugin, which is the file which appears on the Manage Add on Dialogs, and describes this python plugin.
+
+This action file needs to have the following statement types (with updated data):
+
+ACTIONFILE V4
+ENABLED True
+INSTALL LongDescription="Description.."
+INSTALL ShortDescription="Short name"
+INSTALL Version=0.1.0.0
+INSTALL MinEDVersion=18.1.0.0
+INSTALL Location=Actions
+
+REM Here we declare the plugin panel to EDD.  First is a unique key used by EDD to recognise a specific panel, unique to the plugin
+REM then followed by the type which must be at present be EDDiscovery.UserControls.UserControlZMQPanel
+REM then wintitle, refname (for DB), Description, icon filename (relative to plugin folder), Plugin Folder in AppData structure where config.json is located, Pop Out Only (True/False)
+
+INSTALL PlugInPanel=DemoPythonPanelUniqueNameKey,EDDiscovery.UserControls.UserControlZMQPanel,"Demo Python Addon Panel",DemoPythonv1,"Demonstration of a python script interacting with EDD","snake.png","Plugins\DemoPlugin",false
+
+REM We need to download the plugin, so from this github folder, download all files found in it to Plugins/...
+INSTALL DownloadFolder=Plugins/DemoPlugin;Plugins\DemoPlugin
+
+Then optionally OnStartup/OnInstall statements to present info to the user.
+
+The plugin cannot call programs in this V1 action file, or any main action files, as noted above.
+
+ZMQ Interface is documented in UserControlZMQPanel ZMQInterface.txt
+
+
+
+
+
+
 
 This Folder contains:
 
@@ -85,36 +131,4 @@ Visual Studio Debugging files
 
 Additional Action File Required in the standard Appdata\Actions Folder
 -------------------------------------------------------------
-
-In ActionFiles\V1 you need a action file for this plugin, which is the file which appears on the Manage Add on Dialogs, and describes this python plugin.
-
-This action file needs to have the following statement types (with updated data):
-
-ACTIONFILE V4
-ENABLED True
-INSTALL LongDescription="Description.."
-INSTALL ShortDescription="Short name"
-INSTALL Version=0.1.0.0
-INSTALL MinEDVersion=18.1.0.0
-INSTALL Location=Actions
-
-REM Here we declare the plugin panel to EDD.  First is a unique key used by EDD to recognise a specific panel, unique to the plugin
-REM then followed by the type which must be at present be EDDiscovery.UserControls.UserControlZMQPanel
-REM then wintitle, refname (for DB), Description, icon filename (relative to plugin folder), Plugin Folder in AppData structure where config.json is located, Pop Out Only (True/False)
-
-INSTALL PlugInPanel=DemoPythonPanelUniqueNameKey,EDDiscovery.UserControls.UserControlZMQPanel,"Demo Python Addon Panel",DemoPythonv1,"Demonstration of a python script interacting with EDD","snake.png","Plugins\DemoPlugin",false
-
-REM We need to download the plugin, so from this github folder, download all files found in it to Plugins/...
-INSTALL DownloadFolder=Plugins/DemoPlugin;Plugins\DemoPlugin
-
-Then optionally OnStartup/OnInstall statements to present info to the user.
-
-The plugin cannot call programs in this V1 action file, or any main action files, as noted above.
-
-ZMQ Interface is documented in UserControlZMQPanel ZMQInterface.txt
-
-
-
-
-
 
