@@ -83,7 +83,7 @@ The "Panel" section is used to configure the EDD form.
 * Hidden : True/False (False if not Present): If set true, hide the EDD pop out window when python connects.
   You must have PopOutOnly True set below in PlugInPanel ACT file in the V1 folder (see below). This allows a headless EDD panel to run a python plugin in GUI/Text mode, instead of using the EDD panel as the UI.
 
-Python Scripts
+## Python Scripts
 
 * DemoPython.py is the start script, mentioned in config.json, which gets executed at start.
 
