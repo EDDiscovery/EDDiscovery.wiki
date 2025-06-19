@@ -1,1 +1,1 @@
-(C) 2015-2023 EDDiscovery Team
+(C) 2015-2025 EDDiscovery Team
