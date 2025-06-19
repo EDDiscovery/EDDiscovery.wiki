@@ -24,8 +24,7 @@ In the APPDATA\EDDiscovery\Plugins\<pluginname> folder a set of files as follows
 
 Together these allow a python plugin to run, and act either as a EDD user panel or as a standalone plugin.
 
-
- 
+# Installation Action File
 
 In ActionFiles\V1 you need a action file for this plugin, which is the file which appears on the Manage Add on Dialogs, and describes this python plugin.
 
@@ -52,85 +51,83 @@ Then optionally OnStartup/OnInstall statements to present info to the user.
 
 The plugin cannot call programs in this V1 action file, or any main action files, as noted above.
 
-ZMQ Interface is documented in UserControlZMQPanel ZMQInterface.txt
+# Plugin Files
 
+In the plugin folder named in the INSTALL act file (Plugins\DemoPlugin in the example above) is a set of files which consitutes the plugin.
 
+## config.json
 
+This file contains configuration on  how to launch the plugin:
 
+### The "Python" section is used to tell it that the panel is python and the launch parameters, and what modules should be installed if checkmodules.py fails:
 
+* Version: "3.13" : Force this version of python to be used. Optional
 
+* ModulesCheck: "modulecheck.py" : Run this module check script before running the python main program.
 
-This Folder contains:
+* Modules: [ "module1", "module2"] : If modules check fail, install this list of modules
 
-config.json
------------
+* Start: "DemoPlugin.py" : Start this script
 
-Contains configuration for how to launch the plugin.  
-    The "Python" section is used to tell it that the panel is python and the launch parameters, and what modules should be installed if checkmodules.py fails.
-        Version: "3.13" : Force this version of python to be used. Optional
-        ModulesCheck: "modulecheck.py" : Run this module check script before running the python main program.
-        Modules: [ "module1", "module2"] : If modules check fail, install this list of modules
-        Start: "DemoPlugin.py" : Start this script
-        CreateNoWindow : true/false : If true, no python window is created.  Default is false
+* CreateNoWindow : true/false : If true, no python window is created.  Default is false
 
-    The "Panel" section is used to configure the EDD form.
-        SupportTransparency : True/False (Default false if not Present) 
-        DefaultTransparent : True/False (Default false if not Present)
-        Hidden : True/False (False if not Present):
-            If set true, hide the EDD pop out window when python connects. You must have PopOutOnly True set below in PlugInPanel ACT file in the V1 folder (see below)
-            This allows a headless EDD panel to run a python plugin in GUI/Text mode, instead of using the EDD panel as the UI.
+### The "Panel" section is used to configure the EDD form.
 
-Python Scripts
---------------
+* SupportTransparency : True/False (Default false if not Present)
 
-DemoPython.py is the script, mentioned in config.json, which gets executed at start.
-    This should hook up using ZMQ to EDD using the port given in argv[1] then run.
-    argv[2] gives a unique instance integer, which you could use if you want to save config for the panel instance outside of the EDDIF.Config system
+* DefaultTransparent : True/False (Default false if not Present)
 
-edd.py is the interface which connects python with EDD. It has many functions in it to get data and control the UI set up by UIInterface.act
-    The API is described at the top of the file, followed by helper functions to perform the interface calls
+* Hidden : True/False (False if not Present): If set true, hide the EDD pop out window when python connects. You must have PopOutOnly True set below in PlugInPanel ACT file in the V1 folder (see below). This allows a headless EDD panel to run a python plugin in GUI/Text mode, instead of using the EDD panel as the UI.
 
-checkmodules.py is mentioned by config.json as the python file to run before edd.py, and allows you to check modules present before running.  If it fails, you have the means
-    to install modules using entries in config.json. Import all the modules across the whole project to check
+## Python Scripts
 
-gridfill.py is a helper to demopython.py
+* DemoPython.py is the start script, mentioned in config.json, which gets executed at start.
 
-Action Scripts
---------------
+  This should hook up using ZMQ to EDD using the port given in argv[1] then run.
+  argv[2] gives a unique instance integer, which you could use if you want to save config for the panel instance outside of the EDDIF.Config system
 
-Plugins use Action scripts to set up the UI.  You can have as many .act files as you want.  
+* edd.py is the interface which connects python with EDD. It has many functions in it to get data and control the UI set up by UIInterface.act
 
-One of them should have the EVENT onStartup, onStartup, "", Condition AlwaysTrue set up.
+  The API is described at the top of the file, followed by helper functions to perform the interface calls
+
+* checkmodules.py is mentioned by config.json as the python file to run before edd.py, and allows you to check modules present before running.
+
+  If it fails, you have the means to install modules using entries in config.json. Import all the modules across the whole project to check
+
+* gridfill.py is a helper to demopython.py
+
+## UI Action Scripts
+
+Plugins use Action scripts to set up the UI.  You can have as many .act files as you want. One of them should have the EVENT onStartup, onStartup, "", Condition AlwaysTrue set up.
 
 Action scripts for a plugin run in their own controller instance and do not interact with the standard action system or with each other.
 
-UIInterface.act
-    This must be present.
-    This has the OnStartup Action script which gets run as the panel is created, so you can create the UI using action. See the action doc.
-    Also has helper programs for the python interface to produce various UI elements
+* UIInterface.act must be present. This has the OnStartup Action script which gets run as the panel is created, so you can create the UI using action. See the action doc.  Also has helper programs for the python interface to produce various UI elements
 
-UIDialogExample.act
-    This is an example Action dialog which the demoplug.py demonstrates using
+* UIDialogExample.act this is an example Action dialog which the demoplug.py demonstrates using
 
 
-Graphics Files
---------------
+## Graphics Files
 
 Put as many graphics in as you want.  The Action dialog can pick them up for buttons etc.
 
-snake.png - panel icon, referred to by the INSTALL PlugInPanel = option in the ACT file which describes the plugin
-    Also refered by the UIInterface.act to generate a graphic button
+snake.png - panel icon, referred to by the INSTALL PlugInPanel = option in the ACT file which describes the plugin. Also refered by the UIInterface.act to generate a graphic button
 
-Visual Studio Debugging files
------------------------------
+# Visual Studio Debugging files
 
-*.sln and *.pyproj allow you to debug in VS the plugin
-    In EDD, using -zmqport 5000 to force a debug port on the plugin and stop it autolaunching the plugin (ports <10000 do not autolaunch)
-    Open the sln in visual studio 2022+ (make sure its the latest).
-    Run EDD
-        create the python panel, it will wait until the python program connects
-    Run the python program in visual studio.  The program will connect to EDD and you can debug the plugin
+In the demo plugin example, you'll find some visual studio debugging files used with VS2022 to allow it to debug the python plugin interactively.
 
-Additional Action File Required in the standard Appdata\Actions Folder
--------------------------------------------------------------
+The *.sln and *.pyproj allow you to debug in VS the plugin
+
+The prodedure is:
+
+* In EDD, using -zmqport 5000 to force a debug port on the plugin and stop it autolaunching the plugin (ports <10000 do not autolaunch)
+
+* Open the sln in visual studio 2022+ (make sure its the latest).
+
+* Run EDD
+
+* Make the python panel in the + panel selector, it will wait until the python program connects
+
+* Run the python program in visual studio.  The program will connect to EDD and you can debug the plugin
 
