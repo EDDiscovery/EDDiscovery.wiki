@@ -10,7 +10,7 @@ Python support is added through EDD knowing how to launch and provision a python
 
 A Demonstration Python Plugin is provided via the Add-On menu which demonstrates how this works.
 
-# A plugin consists of:
+# Plugin Files
 
 * An Action .act file for installation in the ACTION folder of APPDATA. This guides the installation of the plugin into the APPDATA\EDDiscovery\Plugins folder and allows the plugin to be visible to the Edit | Addons system
 
@@ -31,20 +31,29 @@ In ActionFiles\V1 you need a action file for this plugin, which is the file whic
 This action file needs to have the following statement types (with updated data):
 
 ACTIONFILE V4
+
 ENABLED True
+
 INSTALL LongDescription="Description.."
+
 INSTALL ShortDescription="Short name"
+
 INSTALL Version=0.1.0.0
+
 INSTALL MinEDVersion=18.1.0.0
+
 INSTALL Location=Actions
 
 REM Here we declare the plugin panel to EDD.  First is a unique key used by EDD to recognise a specific panel, unique to the plugin
+
 REM then followed by the type which must be at present be EDDiscovery.UserControls.UserControlZMQPanel
+
 REM then wintitle, refname (for DB), Description, icon filename (relative to plugin folder), Plugin Folder in AppData structure where config.json is located, Pop Out Only (True/False)
 
 INSTALL PlugInPanel=DemoPythonPanelUniqueNameKey,EDDiscovery.UserControls.UserControlZMQPanel,"Demo Python Addon Panel",DemoPythonv1,"Demonstration of a python script interacting with EDD","snake.png","Plugins\DemoPlugin",false
 
 REM We need to download the plugin, so from this github folder, download all files found in it to Plugins/...
+
 INSTALL DownloadFolder=Plugins/DemoPlugin;Plugins\DemoPlugin
 
 Then optionally OnStartup/OnInstall statements to present info to the user.
@@ -59,7 +68,7 @@ In the plugin folder named in the INSTALL act file (Plugins\DemoPlugin in the ex
 
 This file contains configuration on  how to launch the plugin:
 
-### The "Python" section is used to tell it that the panel is python and the launch parameters, and what modules should be installed if checkmodules.py fails:
+The "Python" section is used to tell it that the panel is python and the launch parameters, and what modules should be installed if checkmodules.py fails:
 
 * Version: "3.13" : Force this version of python to be used. Optional
 
@@ -71,15 +80,16 @@ This file contains configuration on  how to launch the plugin:
 
 * CreateNoWindow : true/false : If true, no python window is created.  Default is false
 
-### The "Panel" section is used to configure the EDD form.
+The "Panel" section is used to configure the EDD form.
 
 * SupportTransparency : True/False (Default false if not Present)
 
 * DefaultTransparent : True/False (Default false if not Present)
 
-* Hidden : True/False (False if not Present): If set true, hide the EDD pop out window when python connects. You must have PopOutOnly True set below in PlugInPanel ACT file in the V1 folder (see below). This allows a headless EDD panel to run a python plugin in GUI/Text mode, instead of using the EDD panel as the UI.
+* Hidden : True/False (False if not Present): If set true, hide the EDD pop out window when python connects.
+  You must have PopOutOnly True set below in PlugInPanel ACT file in the V1 folder (see below). This allows a headless EDD panel to run a python plugin in GUI/Text mode, instead of using the EDD panel as the UI.
 
-## Python Scripts
+Python Scripts
 
 * DemoPython.py is the start script, mentioned in config.json, which gets executed at start.
 
@@ -96,7 +106,7 @@ This file contains configuration on  how to launch the plugin:
 
 * gridfill.py is a helper to demopython.py
 
-## UI Action Scripts
+UI Action Scripts
 
 Plugins use Action scripts to set up the UI.  You can have as many .act files as you want. One of them should have the EVENT onStartup, onStartup, "", Condition AlwaysTrue set up.
 
@@ -106,18 +116,15 @@ Action scripts for a plugin run in their own controller instance and do not inte
 
 * UIDialogExample.act this is an example Action dialog which the demoplug.py demonstrates using
 
-
 ## Graphics Files
 
 Put as many graphics in as you want.  The Action dialog can pick them up for buttons etc.
 
-snake.png - panel icon, referred to by the INSTALL PlugInPanel = option in the ACT file which describes the plugin. Also refered by the UIInterface.act to generate a graphic button
+In the demo example snake.png is used as a panel icon, referred to by the INSTALL PlugInPanel = option in the ACT file which describes the plugin. Also refered by the UIInterface.act to generate a graphic button
 
 # Visual Studio Debugging files
 
-In the demo plugin example, you'll find some visual studio debugging files used with VS2022 to allow it to debug the python plugin interactively.
-
-The *.sln and *.pyproj allow you to debug in VS the plugin
+In the demo plugin example, you'll find some visual studio debugging files used with VS2022 to allow it to debug the python plugin interactively. The *.sln and *.pyproj allow you to debug in VS the plugin
 
 The prodedure is:
 
