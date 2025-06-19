@@ -96,7 +96,7 @@ The "Panel" section is used to configure the EDD form.
 
 * checkmodules.py is mentioned by config.json as the python file to run before edd.py, and allows you to check modules present before running.
 
-  If it fails, you have the means to install modules using entries in config.json. Import all the modules across the whole project to check
+  If it fails, you have the means to install modules using entries in config.json. Import all the modules across the whole project to check.  Use to ensure your python has the right modules.
 
 * gridfill.py is a helper to demopython.py
 
@@ -115,6 +115,20 @@ Action scripts for a plugin run in their own controller instance and do not inte
 Put as many graphics in as you want.  The Action dialog can pick them up for buttons etc.
 
 In the demo example snake.png is used as a panel icon, referred to by the INSTALL PlugInPanel = option in the ACT file which describes the plugin. Also refered by the UIInterface.act to generate a graphic button
+
+# Interaction between the Python plug in and EDD
+
+The ZMQ protocol is used between python and EDD to exchange messages. The demo plug in file edd.py has the python side of the ZMQ protocol, with functions that allow the plugin to start communicating with EDD and to receive data and send commands to it.
+
+The ZMQ protocol is described in https://github.com/EDDiscovery/EDDiscovery/blob/master/EDDiscovery/UserControls/ExtPanel/ZMQInterface.txt
+
+This edd.py should be used as is in your plugin.
+
+The demoplugin.py shows the edd.py being called.  It starts by creating an EDD interface element, with the argv[1] containing the port to talk to EDD on.
+
+Then it uses the SendStart to ask for comms to EDD, passing its version number.  Then the demo plugin shows how to add a UI element, set some elements, then run the GUI.
+
+The actual GUI is defined in UIInterface.act using the Action language. The action language dialog statements are described in https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs
 
 # Visual Studio Debugging files
 
