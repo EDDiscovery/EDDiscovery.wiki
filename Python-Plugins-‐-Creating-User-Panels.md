@@ -10,9 +10,9 @@ Python support is added through EDD knowing how to launch and provision a python
 
 A Demonstration Python Plugin is provided via the Add-On menu which demonstrates how this works.
 
-A plugin consists of:
+# A plugin consists of:
 
-* A Action .act file for installation in the ACTION folder of APPDATA. This guides the installation of the plugin into the APPDATA\EDDiscovery\Plugins folder and allows the plugin to be visible to the Edit | Addons system
+* An Action .act file for installation in the ACTION folder of APPDATA. This guides the installation of the plugin into the APPDATA\EDDiscovery\Plugins folder and allows the plugin to be visible to the Edit | Addons system
 
 In the APPDATA\EDDiscovery\Plugins\<pluginname> folder a set of files as follows:
 
@@ -21,6 +21,8 @@ In the APPDATA\EDDiscovery\Plugins\<pluginname> folder a set of files as follows
 * <name>.act config.json names an .act file which creates the UI
 
 * *.py A set of python files named by config.json to run the python plug in.
+
+Together these allow a python plugin to run, and act either as a EDD user panel or as a standalone plugin.
 
 
  
