@@ -28,11 +28,13 @@ The following sections describes the structure of the plugin.
 
 # Plugin Files
 
-* An Action .act file for installation in the ACTION folder of APPDATA. This guides the installation of the plugin into the APPDATA\EDDiscovery\Plugins folder and allows the plugin to be visible to the Edit | Addons system
+In the ACTION folder of APPDATA (normally loaded from the EDD server) is an installation action .act file for the plugin.
 
-In the APPDATA\EDDiscovery\Plugins\<pluginname> folder a set of files as follows:
+This guides the installation of the plugin into the APPDATA\EDDiscovery\Plugins folder and allows the plugin to be visible to the Edit | Addons system
 
-*  config.json Contains configuration for how to launch the plugin.
+In the APPDATA\EDDiscovery\Plugins\<pluginname> folder is a set of files as follows:
+
+* config.json Contains configuration for how to launch the plugin.
 
 * <name>.act config.json names an .act file which creates the UI
 
