@@ -10,6 +10,22 @@ Python support is added through EDD knowing how to launch and provision a python
 
 A Demonstration Python Plugin is provided via the Add-On menu which demonstrates how this works.
 
+# Interaction between the Python plug in and EDD
+
+The ZMQ protocol is used between python and EDD to exchange messages. The demo plug in file edd.py has the python side of the ZMQ protocol, with functions that allow the plugin to start communicating with EDD and to receive data and send commands to it.
+
+The ZMQ protocol is described in https://github.com/EDDiscovery/EDDiscovery/blob/master/EDDiscovery/UserControls/ExtPanel/ZMQInterface.txt
+
+You should not need to understand the ZMQ protocol as edd.py wraps it into python.
+
+This edd.py should be used as is in your plugin.
+
+The demoplugin.py shows how edd.py can be called.  It starts by creating an EDD interface element, with the argv[1] containing the port to talk to EDD on. Then it uses the SendStart to ask for comms to EDD, passing its version number.  Then the demo plugin shows how to add a UI element, set some elements, then run the GUI.
+
+The actual GUI is defined in UIInterface.act using the Action language. The action language dialog statements are described in https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs  Pick the latest version.
+
+The following sections describes the structure of the plugin.
+
 # Plugin Files
 
 * An Action .act file for installation in the ACTION folder of APPDATA. This guides the installation of the plugin into the APPDATA\EDDiscovery\Plugins folder and allows the plugin to be visible to the Edit | Addons system
@@ -116,19 +132,6 @@ Put as many graphics in as you want.  The Action dialog can pick them up for but
 
 In the demo example snake.png is used as a panel icon, referred to by the INSTALL PlugInPanel = option in the ACT file which describes the plugin. Also refered by the UIInterface.act to generate a graphic button
 
-# Interaction between the Python plug in and EDD
-
-The ZMQ protocol is used between python and EDD to exchange messages. The demo plug in file edd.py has the python side of the ZMQ protocol, with functions that allow the plugin to start communicating with EDD and to receive data and send commands to it.
-
-The ZMQ protocol is described in https://github.com/EDDiscovery/EDDiscovery/blob/master/EDDiscovery/UserControls/ExtPanel/ZMQInterface.txt
-
-This edd.py should be used as is in your plugin.
-
-The demoplugin.py shows the edd.py being called.  It starts by creating an EDD interface element, with the argv[1] containing the port to talk to EDD on.
-
-Then it uses the SendStart to ask for comms to EDD, passing its version number.  Then the demo plugin shows how to add a UI element, set some elements, then run the GUI.
-
-The actual GUI is defined in UIInterface.act using the Action language. The action language dialog statements are described in https://github.com/EDDiscovery/EDDiscovery/tree/master/Docs
 
 # Visual Studio Debugging files
 
