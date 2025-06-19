@@ -1,12 +1,14 @@
-EDD will run in Linux, with reservations.  
+EDD will run in Linux, with reservations.
 
 [[/images/linux.png|]]
 
-# Known issues
+There is a new version (March 25) of mono supported by Wine-Mono https://gitlab.winehq.org/mono/mono/-/releases
+
+# Known issues from Mono-project.com 6.8/6.12 (No information if 6.14+ has these issues)
 
 * Sorting always sorts alphabetically - this is a MONO issue as the sort comparitor is not being called.
 * Moving the tabs around makes them disappear - obv a difference between windows and MONO adding/removing controls
-* No speech is available. 
+* No speech is available.
 * No web browers are available (SPANSH EDSM etc)
 * Some UI elements may be a little different in visual appearance.
 * Reordering tabs in main window is disabled as it does not work reliably.
