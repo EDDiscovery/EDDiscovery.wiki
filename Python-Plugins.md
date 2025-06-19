@@ -30,31 +30,25 @@ In ActionFiles\V1 you need a action file for this plugin, which is the file whic
 
 This action file needs to have the following statement types (with updated data):
 
+```
 ACTIONFILE V4
 
 ENABLED True
 
 INSTALL LongDescription="Description.."
-
 INSTALL ShortDescription="Short name"
-
 INSTALL Version=0.1.0.0
-
 INSTALL MinEDVersion=18.1.0.0
-
 INSTALL Location=Actions
 
 REM Here we declare the plugin panel to EDD.  First is a unique key used by EDD to recognise a specific panel, unique to the plugin
-
 REM then followed by the type which must be at present be EDDiscovery.UserControls.UserControlZMQPanel
-
 REM then wintitle, refname (for DB), Description, icon filename (relative to plugin folder), Plugin Folder in AppData structure where config.json is located, Pop Out Only (True/False)
-
 INSTALL PlugInPanel=DemoPythonPanelUniqueNameKey,EDDiscovery.UserControls.UserControlZMQPanel,"Demo Python Addon Panel",DemoPythonv1,"Demonstration of a python script interacting with EDD","snake.png","Plugins\DemoPlugin",false
 
 REM We need to download the plugin, so from this github folder, download all files found in it to Plugins/...
-
 INSTALL DownloadFolder=Plugins/DemoPlugin;Plugins\DemoPlugin
+```
 
 Then optionally OnStartup/OnInstall statements to present info to the user.
 
