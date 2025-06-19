@@ -106,7 +106,7 @@ Python Scripts
 
 * gridfill.py is a helper to demopython.py
 
-UI Action Scripts
+## UI Action Scripts
 
 Plugins use Action scripts to set up the UI.  You can have as many .act files as you want. One of them should have the EVENT onStartup, onStartup, "", Condition AlwaysTrue set up.
 
