@@ -1,4 +1,4 @@
-The ledger panel shows your current set of suits and weapons
+The suits and weapons panel shows your current set of suits and weapons
 
 [[/images/suitsweapons.png|suit weapons]]
 
