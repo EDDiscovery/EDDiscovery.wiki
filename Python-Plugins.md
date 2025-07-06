@@ -10,6 +10,8 @@ Python support is added through EDD knowing how to launch and provision a python
 
 A Demonstration Python Plugin is provided via the Add-On menu which demonstrates how this works.
 
+[[/images/demopython.png|]]
+
 # Interaction between the Python plug in and EDD
 
 The ZMQ protocol is used between python and EDD to exchange messages. The demo plug in file edd.py has the python side of the ZMQ protocol, with functions that allow the plugin to start communicating with EDD and to receive data and send commands to it.
