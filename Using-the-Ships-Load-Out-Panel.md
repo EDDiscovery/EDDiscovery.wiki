@@ -1,17 +1,21 @@
-The ships/load out panel shows you the list of ships you own and the load out of either:
+The ships/load out panel will show you: either the list of ships you own, or all ship types, or the modules on a particular ship.
 
 * The ship at the current selected travel history entry
-* List of stored modules
+* A list of all owned ships
+* A list of all ship types
+* A list of stored modules
 * All modules you own, across all ships
 * All known modules known to EDD
-* Lists all ships currently owned (first) and sold (at bottom) and allows you to view the last loadout of the ship.
+* A specific ship from the list of all ships currently owned (first) and sold (at bottom) and allows you to view the last loadout of the ship.
 * A saved loadout from a file. You can create a saved loadout either from a loadout you are displaying or from one imported from EDSY via the Import dialog.
 
 The drop down at the top (after ship) allows you to select what is viewed.
 
 [[/images/shiploadout.png|]]
 
-The tool bar also has buttons for:
+# Module list view
+
+For a list of modules, the toolbar has buttons for:
 
 * Configure the display
 **  Show full blueprint information (the modifiers)
@@ -26,7 +30,7 @@ The tool bar also has buttons for:
 * Configure the user supplied data on the ship:
 
   - Fuel warning level for the trip panel, in % terms, for use in various panels.
-  
+
   - Force sell of a ship. The force sell of a ship is useful if you have ships in the list you know you've sold, but for some reason the journal entry is missing from the journal to tell EDD that you've sold it.  It will write a new Shipyard Sell record for that ship now.
 
 * Export the grid to excel, or write a SLEF JSON loadout to a file, or show the JSON loadout in a pop out window.
@@ -54,6 +58,17 @@ Finally the grid shows each module, with the following columns:
 
 You can sort the columns, or right click on a column and reorder (by dragging) or enabling/disabling each column.
 
+# Ship list view
+
+[[/images/shipsmodulesowned.png|]]
+
+For a list of ships, the toolbar has buttons for:
+
+* Word wrap on/off
+
+* Export the grid to excel, or write a SLEF JSON loadout to a file, or show the JSON loadout in a pop out window.
+
+The grid shows the list of ships, either owned, or all ships in Elite.  Hover over the image for a larger version.
 
 
 
