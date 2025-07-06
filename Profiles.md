@@ -34,7 +34,7 @@ You can enter in the dialog box a new set of conditions to trigger on.
 
 To build a trigger, you use a set of AND/OR conditions to setup up the trigger, using the variables defined by EDD on each event to determine if the profile should trigger.
 
-When a journal event is triggered, it sets up a set of variables which the profile trigger can use to determine if to activate.  Each journal event sets up the same core set of variables, plus a variable set (EventClass*) of them dependent on the event. Documentation on the core set can be found in [Action Documentation](https://github.com/EDDiscovery/EDDiscovery/wiki/Using-Actions).
+When a journal event is triggered, it sets up a set of variables which the profile trigger can use to determine if to activate.  Each journal event sets up the same core set of variables, plus a variable set (EventClass*) of them dependent on the event. Documentation on the core set can be found in [Action Documentation](https://github.com/EDDiscovery/EDDiscovery/wiki/Action-Language).
 
 For a journal event, the documentation in "New journal event received" (3.1.3 currently) states that TriggerName and TriggerType is set up.  Trigger name is the journal entry name, as seen in column 3 of the travel history, without spaces (ShipyardSell for instance).
 
