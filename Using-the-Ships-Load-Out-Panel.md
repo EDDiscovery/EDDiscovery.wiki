@@ -11,9 +11,9 @@ The ships/load out panel will show you: either the list of ships you own, or all
 
 The drop down at the top (after ship) allows you to select what is viewed.
 
-[[/images/shiploadout.png|]]
-
 # Module list view
+
+[[/images/shiploadout.png]]
 
 For a list of modules, the toolbar has buttons for:
 
