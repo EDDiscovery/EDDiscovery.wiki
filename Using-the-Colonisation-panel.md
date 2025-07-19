@@ -1,4 +1,4 @@
-The suits and weapons panel shows your current set of suits and weapons
+The Colonisation panel shows all visited systems that have been colonized by players
 
 [[/images/colonisation1.png|Colonisation]]
 
