@@ -106,3 +106,8 @@ Assuming you're running E:D under Steam, you can try one of:
 ~/.steam/debian-installation/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous
 ~/.local/share/Steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous
 ```
+
+# CAPI
+
+To get CAPI running using WINE follow [these](https://github.com/EDDiscovery/EDDiscovery/issues/3746#issuecomment-3513882825) steps.
+
