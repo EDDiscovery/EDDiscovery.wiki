@@ -27,7 +27,7 @@ The grid results support right clicking on a row, giving you the options to see 
 
 # Search Expressions
 
-Conditions consists of a set of conditional expressions And or Or together, then groups of expressions which are And then ORed together.
+Conditions consists of a set of conditional expressions which are 'And' or 'Or' together, then groups of expressions which are themselves 'And' or 'Or' together.
 
 You build the expression by adding new items using the + button, either the + at the end of a group to add a new entry to the group, or the + at the bottom to add a new group.
 
@@ -39,9 +39,11 @@ Using the drop down button on the left expression gives you a list of properties
 
 The method is to pick your parameter from the drop down list in the condition. You then choose the operation to perform (Equals, Less, greater than etc, and if its a string/numeric comparison) and then enter the value your comparing again.  The tooltip can give you hints on the unit values of the parameter.
 
+Both the left and right side of the condition uses the C style evaluator allowing complex sub expressions.
+
 # Evaluator
 
-You can use C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.
+You can use C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.  You can use expressions such as BodiesExprCount(PlanetTypeID=="Metal_rich_body") to check how many bodies in a system match a particular type.  Note the evaluator uses a different set of condition symbolds than the main comparision system used in this panel and others.
 
 ## Operator precedence
 
@@ -101,7 +103,7 @@ For the searchs we support functions which search across bodies in the system
  As above but just for bodies under the same star as this body
 
 * BodiesExprCount(expr)
- Search all bodies and count which ones this expression is true for. For example BodiesExprCount(nMassEM>=0.8 && nMassEM<=1.2 && IsPlanet) counds all bodies which has this mass range and is a planet
+ Search all bodies and count which ones this expression is true for. For example BodiesExprCount(nMassEM>=0.8 && nMassEM<=1.2 && IsPlanet) counts all bodies which has this mass range and is a planet. Or for enumerations, use the form BodiesExprCount(PlanetTypeID=="Metal_rich_body") using a quote around the enumeration name (as it is represented as a string)
 
 * StarBodiesExprCount(expr)
  As above but just for bodies under the same star as this body
