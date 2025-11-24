@@ -43,7 +43,7 @@ Both the left and right side of the condition uses the C style evaluator allowin
 
 # Evaluator
 
-You can use C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.  You can use expressions such as BodiesExprCount(PlanetTypeID=="Metal_rich_body") to check how many bodies in a system match a particular type.  Note the evaluator uses a different set of condition symbolds than the main comparision system used in this panel and others.
+You can use C style expressions (==, &&, || >> << etc) on either side of the equation, such as nRadius*5, or (nRadius+10)*5.  You can use expressions such as BodiesExprCount(PlanetTypeID=="Metal_rich_body") to check how many bodies in a system match a particular type.  Note the evaluator uses a different set of operator symbols than the main comparison system used in this panel and others so as to match C's set of operators.
 
 ## Operator precedence
 
@@ -94,7 +94,7 @@ Expressions support the following inbuilt functions where d = integer/double, i 
 
 * IndexOf(s,p-s [,index-i [,culture-s]) : Find zero based index of p-s in s, given a optional start index and optional culture. if index < or >= length, or string not found, it returns -1. 
 
-For the searchs we support functions which search across bodies in the system
+For search we support functions which search across bodies in the system:
 
 * BodiesPropertyCount(propertyname)
  Search across all bodies in the system for this boolean property name taken from the Scan (see below, and example is IsLandable) to be true and return the number of bodies which has this true.
