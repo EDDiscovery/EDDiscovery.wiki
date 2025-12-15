@@ -8,7 +8,7 @@ The panel shows information on the system, your credits, your journal notes, the
 
 Clicking on any of the text boxes automatically copies the text to the clipboard, which is a fast way of copying information between EDD and Elite, such as the system name (from 18.1 you can turn this off if you have an aversion to this useful feature). 
 
-If you are sending data to EDSM (see the commanders form on the settings page) and EDSM indicates that the system you just jumped into is unknown to it, you will see a star next to the name of the system showing you discovered the system for EDSM!  This is different to the Frontier first discovered, which occurs when you sell the data to a station.
+Next to the system name may be a star, which indicates that Frontier has indicated that the system is not already discovered (i.e another user has sold data to a station and formally discovered it).
 
 Right click on a blank area to get the configuration drop down menu:
 
