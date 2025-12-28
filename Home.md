@@ -38,7 +38,7 @@ EDDiscovery gives you the following major features:
 * [[2D map|Using the 2D Map]]
 * [[Roccat Style grid/Web browser support|EDD-Web-Server-(Roccat-Style-Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
 
-EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you the ability to:
+EDDiscovery supports [[add-ons|1.3.2 Manage Add Ons]], which give you the ability to:
 
 * [[Vocalise Elite Events as they are received |2.1 Voice Packs]]
 * [[Control EDD using your voice using the Free Voice Control pack|2.2 Free Voice Control]]
