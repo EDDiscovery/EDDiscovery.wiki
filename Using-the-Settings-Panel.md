@@ -9,7 +9,7 @@ This grid shows you information on the list of commanders that EDDiscovery has s
 
 It also allows you to edit the configuration of a commander and add or delete commanders.
 
-See the topic [[How EDDiscovery Works|1.How EDDiscovery Works]] for information on how EDDiscovery discovers and creates new commanders. You can add a new commander manually, but that is not normally required any longer as EDDiscovery will make a new commander if it sees one in your journal logs.
+See the topic [[How EDDiscovery Works|1 How EDDiscovery Works]] for information on how EDDiscovery discovers and creates new commanders. You can add a new commander manually, but that is not normally required any longer as EDDiscovery will make a new commander if it sees one in your journal logs.
 
 If you're playing in legacy mode EDDiscovery detects it and creates a new commander with `(Legacy)` added to its name. This legacy commander reads the old history of the main commander until the date of the galaxy split and differs from the main commander from that time on.
 
