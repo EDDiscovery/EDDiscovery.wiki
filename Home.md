@@ -12,7 +12,7 @@ See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for th
 
 [[Get help and advice on our Discord|https://discord.gg/uBq3UHq]]
 
-For the adventurous, you can find out how to [[Build EDDiscovery yourself|Building-and-developing-EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
+For the adventurous, you can find out how to [[6.1 Build EDDiscovery yourself|Building-and-developing-EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
 
 Quick link for panel help is [[here|1.1 Panels]].
 
@@ -49,7 +49,7 @@ EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you t
 * Get commands from the Elite local Chat interface using the [[Chat Console|Using the Chat Console]]
 
 EDDiscovery supports extending its operation using [[3rd party DLL's|5.1 Extending EDD with DLLs]]
-EDDiscovery supports [[Python plugins|Python Plugins ‐ Creating User Panels]]
+EDDiscovery supports [[Python plugins|5.2 Python Plugins]]
 
 EDDiscovery has been [[Translated|Translations]] into a few other languages.  You can change the language you want to see on the [[Settings Panel|Using the Settings Panel]].
 
