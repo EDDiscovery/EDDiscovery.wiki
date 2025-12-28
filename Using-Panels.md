@@ -38,6 +38,12 @@ Current Stats:
 
 * [[Micro Resources panel|Using the Micro Resources Panel]] : Your current (or past) micro resources status
 
+* New! [[Power Play Merits|Using the Power Play Merits Panel]] : Your power play merits grouped by various methods
+
+* [[Carrier Panel|Using the Carrier Panel]] : The state of your fleet carrier, from journal records and optionally via CAPI
+
+* New! [[Squadron Panel|Using the Squadron Panel]] : The state of your squadron, from journal records and optionally via CAPI
+
 Data From where you've been:
 
 * [[Market Data|Using the Market Data Panel]] : A stations commodity market data
