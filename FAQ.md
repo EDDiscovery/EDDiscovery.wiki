@@ -34,10 +34,10 @@ It might be that various pop-outs and other things are missing or looking bad on
 * Hold down the Shift key when starting EDDiscovery and a safe mode dialog will appear.  Choose the option to not load the theme, then click run. The EDD windows will load their default windows theme.  Command line option -notheme does the same.
 
 # Can't see a pop out... 
-* See [[Menu Options|Menu Options]] for options under Tools to reset your panel visibility.
+* See [[Menu Options|1.3 Menu Options]] for options under Tools to reset your panel visibility.
 
 # Command Line Options
-* Check out [[Command Line Options|Command Line Options]] for options that you can configure EDDiscovery on start up.
+* Check out [[Command Line Options|1.5 Command Line Options]] for options that you can configure EDDiscovery on start up.
 
 # Geo/Bio Signals
 * Can EDDiscovery show details of geological/biological signals reported by the FSS?  If you're using Horizons 4.0 or Odyssey: Yes, Frontier updated their code and so did we. If you're using any Elite version below 4.0: No, Frontier didn't backport the required changes to the old game versions.

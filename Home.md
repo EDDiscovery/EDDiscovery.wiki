@@ -74,12 +74,12 @@ Here's an example of the history page using the [[ED Theme Elite Verdana|1.2 Con
 The main user interface of ED consists of (from top):
 
 # Menu Bar
-[[Menu Options|Menu Options]] for some quick access functions and to run housekeeping functions which seldom need executing.
+[[Menu Options|1.3 Menu Options]] for some quick access functions and to run housekeeping functions which seldom need executing.
 
 # The Toolbar.
 * Commander: use to select which commander to display information about, or Hidden for entries you have hidden.
 * Refresh: causes EDDiscovery to recheck the journal files
-* [[Profile|Profiles]]: Change to another profile or define new profiles. A profile holds all your setup of EDD such as which panels and pop outs, and their configuration settings.
+* [[Profile|1.4 Profiles]]: Change to another profile or define new profiles. A profile holds all your setup of EDD such as which panels and pop outs, and their configuration settings.
 * [[2D Maps|Using the 2D Map]], [[3D Map|Using the 3D Map]]: open maps
 * EDSM Sync: (Removed in 11.10 as now not needed). If you've configured EDSM sync in [[Settings|Using the Settings Panel]] then this causes EDDiscovery to upload logs to EDSM.
 * Panel Selection Icon/List : Pop out a panel to another window
@@ -106,7 +106,7 @@ Using right clicks to configure grids in panels is common on panels.  Not all pa
 
 # Other Information
 
-[[Command Line Options|Command Line Options]] exist to control how EDDiscovery starts and where data is stored.
+[[Command Line Options|1.5 Command Line Options]] exist to control how EDDiscovery starts and where data is stored.
 
 You can learn how [[EDDiscovery works with Elite Dangerous|1 How EDDiscovery Works]] here.
 
