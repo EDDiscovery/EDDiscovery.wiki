@@ -4,7 +4,7 @@ The scan panel in non transparent mode with caption on looks like this:
 
 [[/images/summarypanelnormal.png|non transparent]]
 
-The icons along the top configure the look - see [[Using Panels|Panels]]
+The icons along the top configure the look - see [[Using Panels|1.Panels]]
 
 With transparent on and caption off you get this:
 

@@ -21,4 +21,4 @@ Left clicking on the pop out icon (first one) pops out the current view to a new
 Left clicking on any other icon changes the view to that data panel. Right clicking on any other icon gives you the option to pop out that data panel to a new window.
 
 # Panel Views and Pop Outs
-See [[Panels|Panels]]
+See [[Panels|1.Panels]]

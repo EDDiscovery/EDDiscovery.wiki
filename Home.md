@@ -14,7 +14,7 @@ See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for th
 
 For the adventurous, you can find out how to [[Build EDDiscovery yourself|Building-and-developing-EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
 
-Quick link for panel help is [[here|Panels]].
+Quick link for panel help is [[here|1.Panels]].
 
 # Troubleshooting
 Problems running it? Crashing? Too much Memory? See the [[FAQ|FAQ]] and [[Reduce Memory Usage|Reducing memory usage]]
@@ -32,7 +32,7 @@ EDD also works (with limitations) on Linux using Mono (see [[Linux and EDD|Linux
 EDDiscovery gives you the following major features:
 
 * [[Shows your ED History|Using the History Tab]]
-* [[Shows your current Materials State|Using the Materials Panel]], [[Commodity State|Using the Commodities Panel]], [[Mission Lists|Using the Missions Panel]] and many other [[panels|Panels]] exist to provide other information
+* [[Shows your current Materials State|Using the Materials Panel]], [[Commodity State|Using the Commodities Panel]], [[Mission Lists|Using the Missions Panel]] and many other [[panels|1.Panels]] exist to provide other information
 * [[Plan your Expeditions|Using the Expeditions Panel]]
 * [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
 * [[2D map|Using the 2D Map]]
@@ -89,7 +89,7 @@ The main user interface of ED consists of (from top):
 The toolbar can be instructed to roll up or stay expanded. When the mouse hovers over the toolbar, a pin on the far right (not shown) will show and you can either pin or unpin the toolbar.
 
 # Panels
-[[Panels|Panels]] are the basic UI building block of EDDiscovery. There are many (>50) panels, each one dedicated to a specific task or information display. Panels can be displayed in a tab, as part of the [[History Tab|Using the History Tab]] or popped out in a stand alone window (see the toolbar).  A [[Grid|Using the Grid]] or [[Splitter|Using the Splitter]] panel can contain other panels to allow you to set up a configurable set of panels.  See [[Panels|Panels]] for help on how to control the transparency of some panels.
+[[Panels|1.Panels]] are the basic UI building block of EDDiscovery. There are many (>50) panels, each one dedicated to a specific task or information display. Panels can be displayed in a tab, as part of the [[History Tab|Using the History Tab]] or popped out in a stand alone window (see the toolbar).  A [[Grid|Using the Grid]] or [[Splitter|Using the Splitter]] panel can contain other panels to allow you to set up a configurable set of panels.  See [[Panels|1.Panels]] for help on how to control the transparency of some panels.
 
 # Tab Pages
 A set of tab pages are shown below the toolbar.  You can add or remove tabs (containing a panel) to the program by right clicking on the menu toolbar and selecting or removing a tab. You can rename tabs. The only mandatory tab is the [[History Tab|Using the History Tab]] as the program must have at least one [[History Grid|Using the History Grid Panel]] present to work.
