@@ -43,10 +43,10 @@ EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you t
 * [[Vocalise Elite Events as they are received |2.1 Voice Packs]]
 * [[Control EDD using your voice using the Free Voice Control pack|2.2 Free Voice Control]]
 * [[Keyboard shortcuts to control EDD|2.3 Using key packs]]
-* Read and vocalise [[joystick inputs|Using the JKM Pack]]
-* Place information on [[OBS|Using the OBS Pack]]
-* Play [[MP3s when an event occurs using the soundblaster pack|Using the SoundBlaster Pack]], plus others.
-* Get commands from the Elite local Chat interface using the [[Chat Console|Using the Chat Console]]
+* Read and vocalise [[joystick inputs|2.4 Using the JKM Pack]]
+* Place information on [[OBS|2.6 Using the OBS Pack]]
+* Play [[MP3s when an event occurs using the soundblaster pack|2.7 Using the SoundBlaster Pack]], plus others.
+* Get commands from the Elite local Chat interface using the [[Chat Console|2.5 Using the Chat Console]]
 
 EDDiscovery supports extending its operation using [[3rd party DLL's|5.1 Extending EDD with DLLs]]
 EDDiscovery supports [[Python plugins|5.2 Python Plugins]]
