@@ -43,7 +43,7 @@ Here you can configure:
 
 * EDDN Integration: Select if you want to send information to the EDDN network (which you probably do if you like using the websites since they rely on our data feeds)
 
-* EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
+* EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|3.5 EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
 
 * Inara Integration: To integrate EDD with [[Inara|Inara integration with EDDiscovery]], fill out this section.
 
