@@ -40,7 +40,7 @@ EDDiscovery gives you the following major features:
 
 EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you the ability to:
 
-* [[Vocalise Elite Events as they are received |Voice Packs]]
+* [[Vocalise Elite Events as they are received |2.1 Voice Packs]]
 * [[Control EDD using your voice using the Free Voice Control pack|Free Voice Control]]
 * [[Keyboard shortcuts to control EDD|Using key packs]]
 * Read and vocalise [[joystick inputs|Using the JKM Pack]]
