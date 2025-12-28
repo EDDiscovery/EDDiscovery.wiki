@@ -28,7 +28,7 @@ It might be that various pop-outs and other things are missing or looking bad on
 
 
 # Can't see the main window
-* Hold down the Shift key when starting EDDiscovery and a [[safe mode dialog|Safe Mode]] will appear.  Choose the option to reset positions, then click run. The EDD windows will go to their default positions. Command line option -norepositionwindow does the same.
+* Hold down the Shift key when starting EDDiscovery and a [[safe mode dialog|7.1 Safe Mode]] will appear.  Choose the option to reset positions, then click run. The EDD windows will go to their default positions. Command line option -norepositionwindow does the same.
 
 # You've set the theme colours so you can't see the text! 
 * Hold down the Shift key when starting EDDiscovery and a safe mode dialog will appear.  Choose the option to not load the theme, then click run. The EDD windows will load their default windows theme.  Command line option -notheme does the same.

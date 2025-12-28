@@ -17,7 +17,7 @@ For the adventurous, you can find out how to [[Build EDDiscovery yourself|6.1 Bu
 Quick link for panel help is [[here|1.1 Panels]].
 
 # Troubleshooting
-Problems running it? Crashing? Too much Memory? See the [[FAQ|FAQ]] and [[Reduce Memory Usage|Reducing memory usage]]
+Problems running it? Crashing? Too much Memory? See the [[FAQ|FAQ]] and [[Reduce Memory Usage|7.3 Reducing Memory Usage]]
 
 # EDDiscovery - What is it?
 
@@ -51,7 +51,7 @@ EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you t
 EDDiscovery supports extending its operation using [[3rd party DLL's|5.1 Extending EDD with DLLs]]
 EDDiscovery supports [[Python plugins|5.2 Python Plugins]]
 
-EDDiscovery has been [[Translated|Translations]] into a few other languages.  You can change the language you want to see on the [[Settings Panel|Using the Settings Panel]].
+EDDiscovery has been [[Translated|6.5 Translations]] into a few other languages.  You can change the language you want to see on the [[Settings Panel|Using the Settings Panel]].
 
 EDDiscovery integrates with our partner Elite 3rd party developer tools:
 

@@ -65,7 +65,7 @@ See [[configuring ED theme|1.2 Configuring the look of EDDiscovery]] for how to 
 
 # Web Server
 
-* Settings for the web server.  This allows configuration to enable or disable the web server, to set the TCP port to serve on, and a test button which launches your browser on the web page.  See [[Web Server|EDD Web Server (Roccat Style Grid)]]
+* Settings for the web server.  This allows configuration to enable or disable the web server, to set the TCP port to serve on, and a test button which launches your browser on the web page.  See [[Web Server|2.8 EDD Web Server (Roccat Style Grid)]]
 
 # Interaction
 
@@ -77,7 +77,7 @@ See [[configuring ED theme|1.2 Configuring the look of EDDiscovery]] for how to 
 
 * Define essential items - define what you mean by essential items.  Using nothing means that EDD will only read entries up to the time limit above.  This allows you to limit memory usage.
 
-See [[reducing memory usage|Reducing Memory usage]] for more information.
+See [[reducing memory usage|7.3 Reducing Memory Usage]] for more information.
 
 # System DB Control
 
@@ -105,7 +105,7 @@ You can download the whole data from EDSM/Spansh say on Wifi then turn off the d
 
 # Language
 
-Use to select another EDD language.  Note not all languages have everything translated. See [[Translations|Translations]].
+Use to select another EDD language.  Note not all languages have everything translated. See [[Translations|6.5 Translations]].
 
 # DLLs
 
@@ -116,7 +116,7 @@ See [[DLL Support|3rd Party DLL Support]]
 
 # Advanced
 
-Active the [[Safe Mode|safe mode]] screen to allow special operations.
+Active the [[Safe Mode|7.1 Safe Mode]] screen to allow special operations.
 
 # Screenshots
 See [[Screen Shots|Screen-shots]]
