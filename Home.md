@@ -31,11 +31,11 @@ EDD also works (with limitations) on Linux using Mono (see [[Linux and EDD|6.2 L
 
 EDDiscovery gives you the following major features:
 
-* [[Shows your ED History|Using the History Tab]]
-* [[Shows your current Materials State|Using the Materials Panel]], [[Commodity State|Using the Commodities Panel]], [[Mission Lists|Using the Missions Panel]] and many other [[panels|1.1 Panels]] exist to provide other information
-* [[Plan your Expeditions|Using the Expeditions Panel]]
-* [[Has a 3D map of the galaxy|Using the 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
-* [[2D map|Using the 2D Map]]
+* [[Shows your ED History|4. History Tab]]
+* [[Shows your current Materials State|4. Materials Panel]], [[Commodity State|4. Commodities Panel]], [[Mission Lists|4. Missions Panel]] and many other [[panels|1.1 Panels]] exist to provide other information
+* [[Plan your Expeditions|4. Expeditions Panel]]
+* [[Has a 3D map of the galaxy|4. 3D Map]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
+* [[2D map|4. 2D Map]]
 * [[Roccat Style grid/Web browser support|2.8 EDD Web Server (Roccat Style Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
 
 EDDiscovery supports [[add-ons|2.0.1 Manage Add Ons]], which give you the ability to:
@@ -80,7 +80,7 @@ The main user interface of ED consists of (from top):
 * Commander: use to select which commander to display information about, or Hidden for entries you have hidden.
 * Refresh: causes EDDiscovery to recheck the journal files
 * [[Profile|1.4 Profiles]]: Change to another profile or define new profiles. A profile holds all your setup of EDD such as which panels and pop outs, and their configuration settings.
-* [[2D Maps|Using the 2D Map]], [[3D Map|Using the 3D Map]]: open maps
+* [[2D Maps|4. 2D Map]], [[3D Map|4. 3D Map]]: open maps
 * EDSM Sync: (Removed in 11.10 as now not needed). If you've configured EDSM sync in [[Settings|1.6 Settings Panel]] then this causes EDDiscovery to upload logs to EDSM.
 * Panel Selection Icon/List : Pop out a panel to another window
 * Manage Add-Ons : install new add-ons
@@ -89,12 +89,12 @@ The main user interface of ED consists of (from top):
 The toolbar can be instructed to roll up or stay expanded. When the mouse hovers over the toolbar, a pin on the far right (not shown) will show and you can either pin or unpin the toolbar.
 
 # Panels
-[[Panels|1.1 Panels]] are the basic UI building block of EDDiscovery. There are many (>50) panels, each one dedicated to a specific task or information display. Panels can be displayed in a tab, as part of the [[History Tab|Using the History Tab]] or popped out in a stand alone window (see the toolbar).  A [[Grid|Using the Grid]] or [[Splitter|Using the Splitter]] panel can contain other panels to allow you to set up a configurable set of panels.  See [[Panels|1.1 Panels]] for help on how to control the transparency of some panels.
+[[Panels|1.1 Panels]] are the basic UI building block of EDDiscovery. There are many (>50) panels, each one dedicated to a specific task or information display. Panels can be displayed in a tab, as part of the [[History Tab|4. History Tab]] or popped out in a stand alone window (see the toolbar).  A [[Grid|4. Grid]] or [[Splitter|4. Splitter]] panel can contain other panels to allow you to set up a configurable set of panels.  See [[Panels|1.1 Panels]] for help on how to control the transparency of some panels.
 
 # Tab Pages
-A set of tab pages are shown below the toolbar.  You can add or remove tabs (containing a panel) to the program by right clicking on the menu toolbar and selecting or removing a tab. You can rename tabs. The only mandatory tab is the [[History Tab|Using the History Tab]] as the program must have at least one [[History Grid|Using the History Grid Panel]] present to work.
+A set of tab pages are shown below the toolbar.  You can add or remove tabs (containing a panel) to the program by right clicking on the menu toolbar and selecting or removing a tab. You can rename tabs. The only mandatory tab is the [[History Tab|4. History Tab]] as the program must have at least one [[History Grid|4. History Grid Panel]] present to work.
 
-By default, at first run, EDDiscovery presents the user with a set of tabs containing the following panels: [[History Tab|Using the History Tab]], [[Route Panel|Using the Route Panel]], [[Expedition Panel|Using the Expeditions Panel]], [[Settings|1.6 Settings Panel]]
+By default, at first run, EDDiscovery presents the user with a set of tabs containing the following panels: [[History Tab|4. History Tab]], [[Route Panel|4. Route Panel]], [[Expedition Panel|4. Expeditions Panel]], [[Settings|1.6 Settings Panel]]
 
 The tab you were on is remembered after exiting the program and selected next time you run.  You can have multiple versions of the same panel present on the tab line.
 

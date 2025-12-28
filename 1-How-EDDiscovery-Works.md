@@ -15,7 +15,7 @@ The journals containing those entries are written by ED to `shell:SavedGames\Fro
 
 When EDDiscovery reads the journal files, if it sees a new commander listed in the journals, it will search the commander table in [[settings|1.6 Settings Panel]] for an existing commander.  If does not find a commander of the name given in the journal, it will create a new entry in this table for the commander. 
 
-If your using EDDiscovery for the first time, then the first new commander found becomes your commander and is selected on the [[History Tab|Using the History Tab]] Cmdr entry. 
+If your using EDDiscovery for the first time, then the first new commander found becomes your commander and is selected on the [[History Tab|4. History Tab]] Cmdr entry. 
 
 If you already have a commander, the current commander chosen is not changed.
 
@@ -25,8 +25,8 @@ The journal entries in the file are then associated with a commander. You won't 
 
 # Panel interaction
 
-Most panels get their info from the history grid on the [[main panel|Using the History Tab]]. Filtering entries on this main history panel might cause other panels to malfunction.
-If you open a [[grid|Using the Grid]] or a [[splitter|Using the Splitter]] panel and put a history panel in that grid/splitter all other panels also placed into that grid/splitter get their info from that history grid instead of the main one.
+Most panels get their info from the history grid on the [[main panel|4. History Tab]]. Filtering entries on this main history panel might cause other panels to malfunction.
+If you open a [[grid|4. Grid]] or a [[splitter|4. Splitter]] panel and put a history panel in that grid/splitter all other panels also placed into that grid/splitter get their info from that history grid instead of the main one.
 
 # Reading old pre 2.2 log files.
 
