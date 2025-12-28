@@ -25,7 +25,7 @@ You play Elite Dangerous and have heard of EDDiscovery - and ended up here.  So 
 
 In short it's a 3rd party tool that can track your Elite Dangerous travels, combat, trading, rank etc.
 
-EDD works on the PC.  You can install it on your Elite PC, or on another laptop and use a share to obtain journal information from your Elite PC.  For Console commanders, you can run it on a laptop and configure it to download journal information from the Frontier servers (see See [[Settings Panel|Using the Settings Panel]]).
+EDD works on the PC.  You can install it on your Elite PC, or on another laptop and use a share to obtain journal information from your Elite PC.  For Console commanders, you can run it on a laptop and configure it to download journal information from the Frontier servers (see See [[Settings Panel|1.6 Settings Panel]]).
 
 EDD also works (with limitations) on Linux using Mono (see [[Linux and EDD|6.2 Linux and EDD]])
 
@@ -51,7 +51,7 @@ EDDiscovery supports [[add-ons|Using the manage Add Ons Menu]], which give you t
 EDDiscovery supports extending its operation using [[3rd party DLL's|5.1 Extending EDD with DLLs]]
 EDDiscovery supports [[Python plugins|5.2 Python Plugins]]
 
-EDDiscovery has been [[Translated|6.5 Translations]] into a few other languages.  You can change the language you want to see on the [[Settings Panel|Using the Settings Panel]].
+EDDiscovery has been [[Translated|6.5 Translations]] into a few other languages.  You can change the language you want to see on the [[Settings Panel|1.6 Settings Panel]].
 
 EDDiscovery integrates with our partner Elite 3rd party developer tools:
 
@@ -65,7 +65,7 @@ EDDiscovery integrates with our partner Elite 3rd party developer tools:
 * [[EDDN Network|3.1 EDDN-Integration-with-EDDiscovery]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, EDDB, etc).
 * Cannon community.
 
-Use [[the Settings Panel|Using the Settings Panel]] to configure these options.
+Use [[the Settings Panel|1.6 Settings Panel]] to configure these options.
 
 Here's an example of the history page using the [[ED Theme Elite Verdana|1.2 Configuring the look of EDDiscovery]], EDDiscovery supports themeing the user interface to your specification.
 
@@ -81,7 +81,7 @@ The main user interface of ED consists of (from top):
 * Refresh: causes EDDiscovery to recheck the journal files
 * [[Profile|1.4 Profiles]]: Change to another profile or define new profiles. A profile holds all your setup of EDD such as which panels and pop outs, and their configuration settings.
 * [[2D Maps|Using the 2D Map]], [[3D Map|Using the 3D Map]]: open maps
-* EDSM Sync: (Removed in 11.10 as now not needed). If you've configured EDSM sync in [[Settings|Using the Settings Panel]] then this causes EDDiscovery to upload logs to EDSM.
+* EDSM Sync: (Removed in 11.10 as now not needed). If you've configured EDSM sync in [[Settings|1.6 Settings Panel]] then this causes EDDiscovery to upload logs to EDSM.
 * Panel Selection Icon/List : Pop out a panel to another window
 * Manage Add-Ons : install new add-ons
 * Edit Add-Ons : edit or disable add-ons.
@@ -94,11 +94,11 @@ The toolbar can be instructed to roll up or stay expanded. When the mouse hovers
 # Tab Pages
 A set of tab pages are shown below the toolbar.  You can add or remove tabs (containing a panel) to the program by right clicking on the menu toolbar and selecting or removing a tab. You can rename tabs. The only mandatory tab is the [[History Tab|Using the History Tab]] as the program must have at least one [[History Grid|Using the History Grid Panel]] present to work.
 
-By default, at first run, EDDiscovery presents the user with a set of tabs containing the following panels: [[History Tab|Using the History Tab]], [[Route Panel|Using the Route Panel]], [[Expedition Panel|Using the Expeditions Panel]], [[Settings|Using the Settings Panel]]
+By default, at first run, EDDiscovery presents the user with a set of tabs containing the following panels: [[History Tab|Using the History Tab]], [[Route Panel|Using the Route Panel]], [[Expedition Panel|Using the Expeditions Panel]], [[Settings|1.6 Settings Panel]]
 
 The tab you were on is remembered after exiting the program and selected next time you run.  You can have multiple versions of the same panel present on the tab line.
 
-If you have removed the [[Settings|Using the Settings panel]] by accident or just want it back, you can either right click the menu bar to add it back on, or using the Tools | Settings option.
+If you have removed the [[Settings|1.6 Settings Panel]] by accident or just want it back, you can either right click the menu bar to add it back on, or using the Tools | Settings option.
 
 # Right Clicks
 
