@@ -17,7 +17,7 @@ For the adventurous, you can find out how to [[Build EDDiscovery yourself|6.1 Bu
 Quick link for panel help is [[here|1.1 Panels]].
 
 # Troubleshooting
-Problems running it? Crashing? Too much Memory? See the [[FAQ|FAQ]] and [[Reduce Memory Usage|7.3 Reducing Memory Usage]]
+Problems running it? Crashing? Too much Memory? See the [[FAQ|1.9 FAQ]] and [[Reduce Memory Usage|7.3 Reducing Memory Usage]]
 
 # EDDiscovery - What is it?
 
