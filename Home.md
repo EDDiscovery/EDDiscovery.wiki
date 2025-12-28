@@ -108,7 +108,7 @@ Using right clicks to configure grids in panels is common on panels.  Not all pa
 
 [[Command Line Options|Command Line Options]] exist to control how EDDiscovery starts and where data is stored.
 
-You can learn how [[EDDiscovery works with Elite Dangerous|How EDDiscovery Works]] here.
+You can learn how [[EDDiscovery works with Elite Dangerous|1.How EDDiscovery Works]] here.
 
 See the sidebar to the right for other topics.
 
