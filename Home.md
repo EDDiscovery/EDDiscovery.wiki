@@ -67,7 +67,7 @@ EDDiscovery integrates with our partner Elite 3rd party developer tools:
 
 Use [[the Settings Panel|Using the Settings Panel]] to configure these options.
 
-Here's an example of the history page using the [[ED Theme Elite Verdana|Configuring the look of EDDiscovery]], EDDiscovery supports themeing the user interface to your specification.
+Here's an example of the history page using the [[ED Theme Elite Verdana|1.2 Configuring the look of EDDiscovery]], EDDiscovery supports themeing the user interface to your specification.
 
 [[/images/intropic.png|]]
 
