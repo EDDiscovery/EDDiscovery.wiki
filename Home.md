@@ -55,12 +55,12 @@ EDDiscovery has been [[Translated|Translations]] into a few other languages.  Yo
 
 EDDiscovery integrates with our partner Elite 3rd party developer tools:
 
-* [[EDSM|3.5 EDSM Integration with EDDiscovery]]
-* [[Inara|3.7 Inara integration with EDDiscovery]]
-* [[Spansh|3.2 Spansh Integration with EDDiscovery]]
-* [[IGAU|3.6 IGAU integration with EDDiscovery]]
-* [[Coriolis|3.4 Coriolis integration with EDDiscovery]]
-* [[ED Shipyard|3.3 ED Shipyard integration with EDDiscovery]]
+* [[EDSM|3.5 EDSM Integration]]
+* [[Inara|3.7 Inara integration]]
+* [[Spansh|3.2 Spansh Integration]]
+* [[IGAU|3.6 IGAU integration]]
+* [[Coriolis|3.4 Coriolis integration]]
+* [[ED Shipyard|3.3 ED Shipyard integration]]
 * [ED Astro](https://edastro.com)
 * [[EDDN Network|3.1 EDDN-Integration-with-EDDiscovery]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, EDDB, etc).
 * Cannon community.

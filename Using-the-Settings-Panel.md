@@ -43,9 +43,9 @@ Here you can configure:
 
 * EDDN Integration: Select if you want to send information to the EDDN network (which you probably do if you like using the websites since they rely on our data feeds)
 
-* EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|3.5 EDSM Integration with EDDiscovery]], and choose the sync directions you want to use.
+* EDSM Integration: If you want to send your travel history to EDSM, you need to enter your EDSM Commander name, EDSM API key [[EDSM Integration|3.5 EDSM Integration]], and choose the sync directions you want to use.
 
-* Inara Integration: To integrate EDD with [[Inara|3.7 Inara integration with EDDiscovery]], fill out this section.
+* Inara Integration: To integrate EDD with [[Inara|3.7 Inara integration]], fill out this section.
 
 * Frontier Companion API Integration.  See the 12.0 release video. For PC users, Login to allow EDD to download the market data on a station automatically on docking.  For Console users, Login to allow EDD to download your journals from Frontier.
 
