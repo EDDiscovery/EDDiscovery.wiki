@@ -43,7 +43,7 @@ It might be that various pop-outs and other things are missing or looking bad on
 * Can EDDiscovery show details of geological/biological signals reported by the FSS?  If you're using Horizons 4.0 or Odyssey: Yes, Frontier updated their code and so did we. If you're using any Elite version below 4.0: No, Frontier didn't backport the required changes to the old game versions.
 
 # Voice Recognition Not working?
-See [[Free Voice Control|Free Voice Control]] for tips on how to configure Windows to make it work with voice recognition.
+See [[Free Voice Control|2.2 Free Voice Control]] for tips on how to configure Windows to make it work with voice recognition.
 
 # Using Windows 7?
 All third-party site uploads won't work due to not accepting windows 7 SSL keys. Update to windows 10.
