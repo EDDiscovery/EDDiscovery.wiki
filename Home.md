@@ -12,7 +12,7 @@ See [[Release Notes|https://github.com/EDDiscovery/EDDiscovery/releases]] for th
 
 [[Get help and advice on our Discord|https://discord.gg/uBq3UHq]]
 
-For the adventurous, you can find out how to [[6.1 Build EDDiscovery yourself|Building-and-developing-EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
+For the adventurous, you can find out how to [[Build EDDiscovery yourself|6.1 Building and developing EDDiscovery]] so you can tweak your EDD to your preference or contribute new code to the project.
 
 Quick link for panel help is [[here|1.1 Panels]].
 
