@@ -34,8 +34,8 @@ EDDiscovery gives you the following major features:
 * [[Shows your ED History|1.6 History Tab]]
 * [[Shows your current Materials State|4. Materials Panel]], [[Commodity State|4. Commodities Panel]], [[Mission Lists|4. Missions Panel]] and many other [[panels|1.1 Panels]] exist to provide other information
 * [[Plan your Expeditions|4. Expedition Panel]]
-* [[Has a 3D map of the galaxy|4. Map 3D]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
-* [[2D map|4. Map 2D]]
+* [[Has a 3D map of the galaxy|4. Map 3D Panel]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
+* [[2D map|4. Map 2D Panel]]
 * [[Roccat Style grid/Web browser support|2.8 EDD Web Server (Roccat Style Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
 
 EDDiscovery supports [[add-ons|2.0.1 Manage Add Ons]], which give you the ability to:
@@ -80,7 +80,7 @@ The main user interface of ED consists of (from top):
 * Commander: use to select which commander to display information about, or Hidden for entries you have hidden.
 * Refresh: causes EDDiscovery to recheck the journal files
 * [[Profile|1.4 Profiles]]: Change to another profile or define new profiles. A profile holds all your setup of EDD such as which panels and pop outs, and their configuration settings.
-* [[2D Maps|4. Map 2D]], [[3D Map|4. Map 3D]]: open maps
+* [[2D Maps|4. Map 2D Panel]], [[3D Map|4. Map 3D Panel]]: open maps
 * EDSM Sync: (Removed in 11.10 as now not needed). If you've configured EDSM sync in [[Settings|1.2 Settings Panel]] then this causes EDDiscovery to upload logs to EDSM.
 * Panel Selection Icon/List : Pop out a panel to another window
 * Manage Add-Ons : install new add-ons
