@@ -4,4 +4,8 @@ Most Add Ons are created using the [[Actions Language|5.3 Actions Language]] whi
 
 You can also write Add Ons as a [[C++ or c# DLL|5.1 Extending EDD with DLLs]] or with [[Python snakey language|5.2 Python Plugins]].
 
-Use the [[Manage Add On menu|2.0.1 Manage Add Ons]] to manage these
+Use the [[Manage Add On menu|2.0.1 Manage Add Ons]] to manage these.
+
+Use the [[Edit Add On menu|2.0.2 Edit Add Ons]] to edit existing add-ons and make new ones
+
+* [[Voice Output Pack|2.1 Voice Output Pack]]
