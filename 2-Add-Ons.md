@@ -8,6 +8,8 @@ Use the [[Manage Add On menu|2.0.1 Manage Add Ons]] to manage these.
 
 Use the [[Edit Add On menu|2.0.2 Edit Add Ons]] to edit existing add-ons and make new ones
 
+Currently documented Add-Ons (there are others available!):
+
 * [[Voice Output Pack|2.1 Voice Output Pack]]
 * [[Free Voice Control|2.2 Free Voice Control]]
 * [[Key Pack|2.3 Key Pack]]
