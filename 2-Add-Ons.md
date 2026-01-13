@@ -14,5 +14,5 @@ Use the [[Edit Add On menu|2.0.2 Edit Add Ons]] to edit existing add-ons and mak
 * [[Joystick Mouse Keyboard Pack|2.4 Joystick Mouse Keyboard Pack]]
 * [[Chat|2.5 Chat]]
 * [[OBS Pack|2.6 OBS Pack]]
-* [[Soundblaster Pack|2.7 SoundBlaster Pack ]]
-* [[EDD Web Server (Roccat Style Grid)|2.8 EDD Web Server (Roccat Style Grid]]
+* [[Soundblaster Pack|2.7 SoundBlaster Pack]]
+* [[EDD Web Server (Roccat Style Grid)|2.8 EDD Web Server (Roccat Style Grid)]]
