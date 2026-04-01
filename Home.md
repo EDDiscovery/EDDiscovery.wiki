@@ -31,17 +31,18 @@ EDD also works (with limitations) on Linux using Mono (see [[Linux and EDD|6.2 L
 
 EDDiscovery gives you the following major features:
 
+* 50+ panels of information
 * [[Shows your ED History|1.6 History Tab]]
 * [[Shows your current Materials State|4. Materials Panel]], [[Commodity State|4. Commodities Panel]], [[Mission Lists|4. Missions Panel]] and many other [[panels|1.1 Panels]] exist to provide other information
 * [[Plan your Expeditions|4. Expedition Panel]]
-* [[Has a 3D map of the galaxy|4. Map 3D Panel]] showing travel history and data from EDSM to aid your journey through the Elite Dangerous galaxy.
-* [[2D map|4. Map 2D Panel]]
+* [[Has a 3D map of the galaxy|4. Map 3D Panel]] showing travel history and data from Spansh or EDSM to aid your journey through the Elite Dangerous galaxy.
+* A simple [[2D map|4. Map 2D Panel]]
 * [[Roccat Style grid/Web browser support|2.8 EDD Web Server (Roccat Style Grid)]] - use your tablet to display status and control the ship using a Roccat type grid.
 
 EDDiscovery supports [[add-ons|2.0.1 Manage Add Ons]], which give you the ability to:
 
 * [[Vocalise Elite Events as they are received |2.1 Voice Output Pack]]
-* [[Control EDD using your voice using the Free Voice Control pack|2.2 Free Voice Control]]
+* [[Voice Recognition - Control EDD using your voice using the Free Voice Control pack|2.2 Free Voice Control]]
 * [[Keyboard shortcuts to control EDD|2.3 Key Pack]]
 * Read and vocalise [[joystick inputs|2.4 Joystick Mouse Keyboard Pack]]
 * Place information on [[OBS|2.6 OBS Pack]]
