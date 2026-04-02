@@ -63,7 +63,7 @@ EDDiscovery integrates with our partner Elite 3rd party developer tools:
 * [[Coriolis|3.4 Coriolis integration]]
 * [[ED Shipyard|3.3 ED Shipyard integration]]
 * [ED Astro](https://edastro.com)
-* [[EDDN Network|3.1 EDDN Integration]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, EDDB, etc).
+* [[EDDN Network|3.1 EDDN Integration]] : Run by [EDCD](https://edcd.github.io/), this distributes information on shipyards, markets, stations, scans to the EDCD community (EDSM, Spansh, etc).
 * Canonn Plugin to send and get data from the Canonn player group
 
 Use [[the Settings Panel|1.2 Settings Panel]] to configure these options.
