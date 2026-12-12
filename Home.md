@@ -27,7 +27,7 @@ In short it's a 3rd party tool that can track your Elite Dangerous travels, comb
 
 EDD works on the PC.  You can install it on your Elite PC, or on another laptop and use a share to obtain journal information from your Elite PC.  For Console commanders, you can run it on a laptop and configure it to download journal information from the Frontier servers (see See [[Settings Panel|1.2 Settings Panel]]).
 
-EDD also works (with limitations) on Linux using Mono (see [[Linux and EDD|6.2 Linux and EDD]])
+EDD no longer supports Linux using Mono (see [[Linux and EDD|6.2 Linux and EDD]]).
 
 EDDiscovery gives you the following major features:
 
